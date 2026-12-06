@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
 
 import { api } from "@/lib/client";
+import { sfx } from "@/lib/sfx";
 
 type Prompt = { position: number; prompt: string; course: string; courseCode: string; remainingMs: number };
 type Result = { position: number; typed: string; matched: string | null; points: number; percent: number; late: boolean; finished: boolean };
@@ -20,7 +21,10 @@ export function DiveGame() {
     const [last, setLast] = useState<Result | null>(null);
     const [remaining, setRemaining] = useState(SECONDS * 1000);
     const [error, setError] = useState<string | null>(null);
+    const [miss, setMiss] = useState<string | null>(null);
+    const [shake, setShake] = useState(0);
     const deadline = useRef(0);
+    const lastTick = useRef(0);
     const submitting = useRef(false);
     const answerRef = useRef("");
     answerRef.current = answer;
@@ -39,6 +43,8 @@ export function DiveGame() {
     function showPrompt(p: Prompt) {
         setPrompt(p);
         setAnswer("");
+        setMiss(null);
+        setShake(0);
         deadline.current = Date.now() + p.remainingMs;
         setRemaining(p.remainingMs);
         submitting.current = false;
@@ -54,17 +60,32 @@ export function DiveGame() {
         showPrompt(r.prompt);
     }
 
-    const submit = useCallback(async () => {
+    /** `final` is set when the clock runs out: whatever is typed is recorded as is. */
+    const submit = useCallback(async (final = false) => {
         if (submitting.current) return;
         submitting.current = true;
-        const r = await api<{ ok: boolean; result: Result }>("/api/hopkillion/daily/answer", { body: { answer: answerRef.current } });
+        const r = await api<{ ok: boolean; result?: Result; retry?: boolean; typed?: string }>("/api/hopkillion/daily/answer", {
+            body: { answer: answerRef.current, final },
+        });
         if (!r.ok) {
             setError(r.error ?? "Could not submit.");
             submitting.current = false;
             return;
         }
-        setResults((prev) => [...prev.filter((x) => x.position !== r.result.position), r.result]);
-        setLast(r.result);
+        if (r.retry || !r.result) {
+            // Not on the list: shake, keep the clock running, try again.
+            sfx.wrong();
+            setShake((n) => n + 1);
+            setMiss(`“${r.typed ?? answerRef.current}” isn’t on the list. Try another.`);
+            setAnswer("");
+            submitting.current = false;
+            return;
+        }
+        const result = r.result;
+        if (result.matched) sfx.correct(Math.min(5, 1 + Math.floor(result.points / 220)));
+        else sfx.timeUp();
+        setResults((prev) => [...prev.filter((x) => x.position !== result.position), result]);
+        setLast(result);
         setPhase("feedback");
     }, []);
 
@@ -73,9 +94,14 @@ export function DiveGame() {
         const timer = setInterval(() => {
             const left = deadline.current - Date.now();
             setRemaining(Math.max(0, left));
+            const secs = Math.ceil(left / 1000);
+            if (secs <= 5 && secs > 0 && secs !== lastTick.current) {
+                lastTick.current = secs;
+                sfx.tick(1 - secs / 5);
+            }
             if (left <= 0) {
                 clearInterval(timer);
-                void submit();
+                void submit(true);
             }
         }, 100);
         return () => clearInterval(timer);
@@ -119,8 +145,9 @@ export function DiveGame() {
                 {pips}
                 <p className="prompt">{results.length ? "Pick up where you left off." : "Ready to dive?"}</p>
                 <p className="muted">
-                    {length} prompts · {SECONDS} seconds each · one answer per prompt. Any correct answer scores; rarer answers
-                    score more (up to 1,000). Once a prompt is on screen its clock runs even if you leave.
+                    {length} prompts · {SECONDS} seconds each · one correct answer per prompt. Any correct answer scores; rarer answers
+                    score more (up to 1,000). Not on the list? Keep trying until the clock runs out. Once a prompt is on screen its clock
+                    runs even if you leave.
                 </p>
                 <div>
                     <button className="big" onClick={next}>
@@ -151,7 +178,8 @@ export function DiveGame() {
                     className="stack"
                 >
                     <input
-                        className="answer-input"
+                        key={shake}
+                        className={`answer-input ${shake ? "shake miss" : ""}`}
                         type="text"
                         autoFocus
                         autoComplete="off"
@@ -165,6 +193,7 @@ export function DiveGame() {
                     <div className={`timer ${fraction < 0.25 ? "low" : ""}`}>
                         <div style={{ width: `${fraction * 100}%` }} />
                     </div>
+                    <p className="miss-hint" aria-live="polite">{miss}</p>
                     <button className="big" disabled={!answer.trim()}>
                         Lock it in
                     </button>

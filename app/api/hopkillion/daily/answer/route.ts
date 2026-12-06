@@ -5,7 +5,7 @@ export async function POST(request: Request) {
     if (!sameOrigin(request)) return json({ error: "Bad origin." }, 403);
     const user = await requireUser();
     if (user instanceof Response) return user;
-    const { answer } = await body<{ answer: string }>(request);
-    const result = await recordAnswer(user.id, str(answer, 200));
+    const { answer, final } = await body<{ answer: string; final?: boolean }>(request);
+    const result = await recordAnswer(user.id, str(answer, 200), false, final === true);
     return json(result, result.ok ? 200 : 400);
 }

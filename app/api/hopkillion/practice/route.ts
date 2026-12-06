@@ -11,8 +11,8 @@ export async function GET(request: Request) {
 }
 
 export async function POST(request: Request) {
-    const { questionId, answer } = await body<{ questionId: string; answer: string }>(request);
+    const { questionId, answer, final } = await body<{ questionId: string; answer: string; final?: boolean }>(request);
     const user = await currentUser();
-    const result = await practiceAnswer(str(questionId, 200), str(answer, 200), user?.id ?? null);
+    const result = await practiceAnswer(str(questionId, 200), str(answer, 200), user?.id ?? null, final === true);
     return result ? json(result) : json({ error: "That question can't be practised right now." }, 400);
 }
