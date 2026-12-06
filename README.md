@@ -38,3 +38,7 @@ Host it on something like Render, Railway, Fly or a VPS. Vercel's serverless fun
 ## Adding questions
 
 Add a `p(id, prompt, [a(...), ...], note?)` entry to a course file. After editing, check that every alias still resolves to its own answer.
+
+## Credits
+
+Hopple was written entirely with [Claude Code](https://claude.com/claude-code).
