@@ -48,8 +48,8 @@ export default function Home() {
                     </div>
                     <h2>Wormparty</h2>
                     <p className="muted">
-                        Type a word with the letters on screen before the worm gets you. Pass it on. Last one standing
-                        wins. Bring friends — rooms have a four-letter code.
+                        The early bird gets the worm. Type a word with the letters on screen and grab the worm before it
+                        burrows, then it pops up for the next bird. Last one standing wins. Rooms have a four-letter code.
                     </p>
                     <span className="pill">Multiplayer · no account needed</span>
                 </Link>

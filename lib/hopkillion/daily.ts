@@ -259,6 +259,7 @@ export async function nextPrompt(userId: string): Promise<{ ok: true; prompt: Pr
         }
         const result = await recordAnswer(userId, "", true);
         if (!result.ok) return result;
+        if (!("result" in result)) return { ok: false, error: "Could not skip the expired prompt." };
         skipped = result.result;
         if (result.result.finished) return { ok: true, prompt: null, skipped };
         play = (await playFor(userId, day))!;
@@ -280,11 +281,17 @@ export async function nextPrompt(userId: string): Promise<{ ok: true; prompt: Pr
     };
 }
 
+/**
+ * Answer the prompt on screen. An answer that isn't on the list doesn't end the
+ * prompt: it comes back as `retry` and the clock keeps running. Only a match, an
+ * empty answer, `final` (the client's clock ran out) or a late answer is recorded.
+ */
 export async function recordAnswer(
     userId: string,
     typed: string,
     expired = false,
-): Promise<{ ok: true; result: AnswerResult } | { ok: false; error: string }> {
+    final = false,
+): Promise<{ ok: true; result: AnswerResult } | { ok: true; retry: true; typed: string } | { ok: false; error: string }> {
     const day = today();
     const ids = await diveQuestionIds(day);
     const play = await playFor(userId, day);
@@ -297,6 +304,7 @@ export async function recordAnswer(
     const late = expired || Date.now() > play.servedAt.getTime() + (SECONDS_PER_PROMPT + GRACE_SECONDS) * 1000;
     const raw = typed.trim().slice(0, 120);
     const match = late ? null : matchAnswer(raw, q.answers);
+    if (!match && !late && !final && raw) return { ok: true, retry: true, typed: raw };
     const key = match ? answerKey(match) : null;
     const position = play.current;
     const finished = position + 1 >= ids.length;
@@ -459,13 +467,15 @@ export async function practiceQuestion(courseId: string | null, exclude: string[
     return pool[Math.floor(Math.random() * pool.length)]!;
 }
 
-export async function practiceAnswer(questionId: string, typed: string, userId: string | null) {
+export async function practiceAnswer(questionId: string, typed: string, userId: string | null, final = false) {
     const todays = new Set(await diveQuestionIds(today()));
     if (todays.has(questionId)) return null;
     const q = (await loadQuestions([questionId])).get(questionId);
     if (!q) return null;
     const raw = typed.trim().slice(0, 120);
     const match = matchAnswer(raw, q.answers);
+    // Not on the list: shake it off and keep going until the clock runs out.
+    if (!match && raw && !final) return { retry: true as const, typed: raw };
     const key = match ? answerKey(match) : null;
     const database = await db();
     if (raw) {

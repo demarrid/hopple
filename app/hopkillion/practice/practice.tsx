@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
 
 import { api } from "@/lib/client";
+import { sfx } from "@/lib/sfx";
 
 type Question = { id: string; prompt: string; courseName: string; courseCode: string };
 type Reveal = {
@@ -25,7 +26,10 @@ export function Practice({ courses, initialCourse }: { courses: { id: string; na
     const [seen, setSeen] = useState<string[]>([]);
     const [empty, setEmpty] = useState(false);
     const [total, setTotal] = useState({ points: 0, count: 0 });
+    const [miss, setMiss] = useState<string | null>(null);
+    const [shake, setShake] = useState(0);
     const deadline = useRef(0);
+    const lastTick = useRef(0);
     const answerRef = useRef("");
     answerRef.current = answer;
     const questionRef = useRef<Question | null>(null);
@@ -38,6 +42,8 @@ export function Practice({ courses, initialCourse }: { courses: { id: string; na
             const r = await api<{ question: Question | null }>(`/api/hopkillion/practice?${params}`);
             setReveal(null);
             setAnswer("");
+            setMiss(null);
+            setShake(0);
             if (!r.question) {
                 setQuestion(null);
                 setEmpty(true);
@@ -57,15 +63,27 @@ export function Practice({ courses, initialCourse }: { courses: { id: string; na
         void load(course, []);
     }, [course, load]);
 
-    const submit = useCallback(async () => {
+    const submit = useCallback(async (final = false) => {
         const q = questionRef.current;
         if (!q || busy.current) return;
         busy.current = true;
-        const r = await api<Reveal>("/api/hopkillion/practice", { body: { questionId: q.id, answer: answerRef.current } });
+        const r = await api<Reveal & { retry?: boolean }>("/api/hopkillion/practice", {
+            body: { questionId: q.id, answer: answerRef.current, final },
+        });
         if (r.error) {
             busy.current = false;
             return;
         }
+        if (r.retry) {
+            sfx.wrong();
+            setShake((n) => n + 1);
+            setMiss(`“${r.typed}” isn’t on the list. Try another.`);
+            setAnswer("");
+            busy.current = false;
+            return;
+        }
+        if (r.matched) sfx.correct(Math.min(5, 1 + Math.floor(r.points / 220)));
+        else sfx.timeUp();
         setReveal(r);
         setTotal((t) => ({ points: t.points + r.points, count: t.count + 1 }));
     }, []);
@@ -75,9 +93,14 @@ export function Practice({ courses, initialCourse }: { courses: { id: string; na
         const timer = setInterval(() => {
             const left = deadline.current - Date.now();
             setRemaining(Math.max(0, left));
+            const secs = Math.ceil(left / 1000);
+            if (secs <= 5 && secs > 0 && secs !== lastTick.current) {
+                lastTick.current = secs;
+                sfx.tick(1 - secs / 5);
+            }
             if (left <= 0) {
                 clearInterval(timer);
-                void submit();
+                void submit(true);
             }
         }, 100);
         return () => clearInterval(timer);
@@ -121,7 +144,8 @@ export function Practice({ courses, initialCourse }: { courses: { id: string; na
                             }}
                         >
                             <input
-                                className="answer-input"
+                                key={shake}
+                                className={`answer-input ${shake ? "shake miss" : ""}`}
                                 type="text"
                                 autoFocus
                                 autoComplete="off"
@@ -133,7 +157,8 @@ export function Practice({ courses, initialCourse }: { courses: { id: string; na
                             <div className={`timer ${remaining < SECONDS * 250 ? "low" : ""}`}>
                                 <div style={{ width: `${(remaining / (SECONDS * 1000)) * 100}%` }} />
                             </div>
-                            <button className="big">Lock it in</button>
+                            <p className="miss-hint" aria-live="polite">{miss}</p>
+                            <button className="big" disabled={!answer.trim()}>Lock it in</button>
                         </form>
                     ) : (
                         <div className="stack" style={{ textAlign: "left" }}>
