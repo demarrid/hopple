@@ -1,17 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
-  turbopack: {
-    rules: {
-      "*.css": {
-        loaders: ["@tailwindcss/turbopack"],
-        as: "*.css",
-      },
-    },
-  },
+    // PGlite ships a WASM build and pg has optional native bindings; both are
+    // happier loaded by Node than bundled.
+    serverExternalPackages: ["@electric-sql/pglite", "pg"],
 };
 
 export default nextConfig;

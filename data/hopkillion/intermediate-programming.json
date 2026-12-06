@@ -1,0 +1,3631 @@
+{
+  "course": {
+    "id": "intermediate-programming",
+    "code": "EN.601.220",
+    "name": "Intermediate Programming",
+    "year": "2024-2025",
+    "department": "Computer Science"
+  },
+  "questions": [
+    {
+      "prompt": "Name a function from the C standard library",
+      "answers": [
+        {
+          "text": "printf",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "malloc",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "free",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "scanf",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "calloc",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "realloc",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "fopen",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "fclose",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "fprintf",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "fscanf",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "fgets",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "fputs",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "fread",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "fwrite",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "strlen",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "strcpy",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "strncpy",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "strcmp",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "strncmp",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "strcat",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "strncat",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "strstr",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "strchr",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "strrchr",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "memcpy",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "memmove",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "memset",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "memcmp",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "atoi",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "atof",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "strtol",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "strtod",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "qsort",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "bsearch",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "rand",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "srand",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "exit",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "abort",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "abs",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "sqrt",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "pow",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "sin",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "cos",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "ceil",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "floor",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "fabs",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "exp",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "log",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "toupper",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "tolower",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "isalpha",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "isdigit",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "isspace",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "isupper",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "islower",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "isalnum",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "ispunct",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "getchar",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "putchar",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "puts",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "sprintf",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "snprintf",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "sscanf",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "fseek",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "ftell",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "rewind",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "feof",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "ferror",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "perror",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "time",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "clock",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "assert",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "fgetc",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "fputc",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "getc",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "putc",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "strtok",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "strdup",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "labs",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "difftime",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a C standard header file",
+      "answers": [
+        {
+          "text": "stdio.h",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "stdlib.h",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "string.h",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "math.h",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "assert.h",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "ctype.h",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "stdbool.h",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "time.h",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "limits.h",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "float.h",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "stddef.h",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "stdint.h",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "errno.h",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "stdarg.h",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "signal.h",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "setjmp.h",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "locale.h",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "inttypes.h",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "complex.h",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "wchar.h",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "wctype.h",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "iso646.h",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "tgmath.h",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "fenv.h",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "stdalign.h",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "stdatomic.h",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "stdnoreturn.h",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "threads.h",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "uchar.h",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a C++ standard library container",
+      "answers": [
+        {
+          "text": "vector",
+          "aliases": [
+            "std::vector"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "map",
+          "aliases": [
+            "std::map"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "set",
+          "aliases": [
+            "std::set"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "list",
+          "aliases": [
+            "std::list"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "deque",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "unordered_map",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "unordered_set",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "multimap",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "multiset",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "stack",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "queue",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "priority_queue",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "array",
+          "aliases": [
+            "std::array"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "forward_list",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "unordered_multimap",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "unordered_multiset",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "string",
+          "aliases": [
+            "std::string",
+            "basic_string"
+          ],
+          "commonness": 3
+        }
+      ]
+    },
+    {
+      "prompt": "Name a C++ keyword (contextual keywords like override count)",
+      "answers": [
+        {
+          "text": "class",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "struct",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "public",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "private",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "protected",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "virtual",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "override",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "template",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "typename",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "namespace",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "using",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "new",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "delete",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "const",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "static",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "friend",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "operator",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "this",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "try",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "catch",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "throw",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "auto",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "nullptr",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "bool",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "true",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "false",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "inline",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "explicit",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "mutable",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "enum",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "union",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "typedef",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "return",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "if",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "else",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "for",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "while",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "do",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "switch",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "case",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "break",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "continue",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "default",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "sizeof",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "int",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "double",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "char",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "float",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "long",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "short",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "unsigned",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "signed",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "void",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "extern",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "volatile",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "goto",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "constexpr",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "decltype",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "noexcept",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "static_cast",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "dynamic_cast",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "reinterpret_cast",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "const_cast",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "typeid",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "final",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "wchar_t",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "thread_local",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "static_assert",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "alignas",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "alignof",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "asm",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "export",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "register",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a command-line tool you used in this course",
+      "answers": [
+        {
+          "text": "gcc",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "g++",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "make",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "gdb",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "valgrind",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "git",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "ssh",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "scp",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "ls",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "cd",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "mkdir",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "rm",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "cp",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "mv",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "cat",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "less",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "more",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "grep",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "diff",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "emacs",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "vim",
+          "aliases": [
+            "vi"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "nano",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "man",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "chmod",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "pwd",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "echo",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "touch",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "head",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "tail",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "wc",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "sort",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "tar",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "zip",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "unzip",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "rmdir",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "clang",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "gcov",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "gprof",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "which",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "history",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "xxd",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a git command",
+      "answers": [
+        {
+          "text": "git add",
+          "aliases": [
+            "add"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "git commit",
+          "aliases": [
+            "commit"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "git push",
+          "aliases": [
+            "push"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "git pull",
+          "aliases": [
+            "pull"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "git clone",
+          "aliases": [
+            "clone"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "git status",
+          "aliases": [
+            "status"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "git log",
+          "aliases": [
+            "log"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "git diff",
+          "aliases": [
+            "diff"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "git checkout",
+          "aliases": [
+            "checkout"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "git branch",
+          "aliases": [
+            "branch"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "git merge",
+          "aliases": [
+            "merge"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "git init",
+          "aliases": [
+            "init"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "git fetch",
+          "aliases": [
+            "fetch"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "git reset",
+          "aliases": [
+            "reset"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "git revert",
+          "aliases": [
+            "revert"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "git stash",
+          "aliases": [
+            "stash"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "git rm",
+          "aliases": [
+            "rm"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "git mv",
+          "aliases": [
+            "mv"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "git remote",
+          "aliases": [
+            "remote"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "git tag",
+          "aliases": [
+            "tag"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "git rebase",
+          "aliases": [
+            "rebase"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "git switch",
+          "aliases": [
+            "switch"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "git restore",
+          "aliases": [
+            "restore"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "git show",
+          "aliases": [
+            "show"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "git blame",
+          "aliases": [
+            "blame"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "git cherry-pick",
+          "aliases": [
+            "cherry-pick"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "git config",
+          "aliases": [
+            "config"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "git bisect",
+          "aliases": [
+            "bisect"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "git clean",
+          "aliases": [
+            "clean"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "git reflog",
+          "aliases": [
+            "reflog"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a gcc/g++ command-line flag",
+      "answers": [
+        {
+          "text": "-Wall",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "-Wextra",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "-std=c99",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "-pedantic",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "-g",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "-o",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "-c",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "-O2",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "-O0",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "-O3",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "-lm",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "-I",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "-l",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "-std=c++11",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "-std=c++17",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "-Werror",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "-E",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "-S",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "-D",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "-fsanitize=address",
+          "aliases": [
+            "fsanitize"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "-pg",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "--coverage",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "-fprofile-arcs",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "-ftest-coverage",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "-v",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "-Os",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "-shared",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "-fPIC",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a kind of bug or runtime error common in C/C++",
+      "answers": [
+        {
+          "text": "Segmentation fault",
+          "aliases": [
+            "segfault"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Memory leak",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Buffer overflow",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Null pointer dereference",
+          "aliases": [
+            "null dereference",
+            "dereferencing NULL"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Dangling pointer",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Use after free",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Double free",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Uninitialized variable",
+          "aliases": [
+            "uninitialized value",
+            "uninitialized memory"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Off-by-one error",
+          "aliases": [
+            "off by one"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Infinite loop",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Stack overflow",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Integer overflow",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Division by zero",
+          "aliases": [
+            "divide by zero",
+            "floating point exception"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Bus error",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Invalid read",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Invalid write",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Dangling reference",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Array index out of bounds",
+          "aliases": [
+            "out of bounds access",
+            "index out of bounds"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Invalid free",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Mismatched new/delete",
+          "aliases": [
+            "mismatched free",
+            "delete vs delete[]"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Undefined behavior",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Missing null terminator",
+          "aliases": [
+            "unterminated string"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Format string mismatch",
+          "aliases": [
+            "wrong format specifier"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Shallow copy",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Heap corruption",
+          "aliases": [
+            "memory corruption"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Object slicing",
+          "aliases": [
+            "slicing"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Integer division truncation",
+          "aliases": [
+            "integer division"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Uncaught exception",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Assignment instead of comparison",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a C data type, type qualifier, or type modifier",
+      "answers": [
+        {
+          "text": "int",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "char",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "float",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "double",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "long",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "short",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "unsigned",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "signed",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "void",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "bool",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "size_t",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "long long",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "long double",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "const",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "volatile",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "restrict",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "struct",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "union",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "enum",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "pointer",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "array",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "int8_t",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "int32_t",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "int64_t",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "uint8_t",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "uint32_t",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "uint64_t",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "FILE",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "ptrdiff_t",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "static",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "unsigned char",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name an object-oriented programming concept in C++",
+      "answers": [
+        {
+          "text": "Class",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Object",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Inheritance",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Polymorphism",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Encapsulation",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Abstraction",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Virtual function",
+          "aliases": [
+            "virtual method"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Pure virtual function",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Abstract class",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Constructor",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Destructor",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Copy constructor",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Assignment operator",
+          "aliases": [
+            "copy assignment operator"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Operator overloading",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Function overloading",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Overriding",
+          "aliases": [
+            "method overriding"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Dynamic binding",
+          "aliases": [
+            "dynamic dispatch",
+            "late binding"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Static binding",
+          "aliases": [
+            "early binding"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Access specifiers",
+          "aliases": [
+            "public private protected"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Member function",
+          "aliases": [
+            "method"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Member variable",
+          "aliases": [
+            "field",
+            "data member"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Friend",
+          "aliases": [
+            "friend function",
+            "friend class"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Templates",
+          "aliases": [
+            "template"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Base class",
+          "aliases": [
+            "parent class",
+            "superclass"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Derived class",
+          "aliases": [
+            "child class",
+            "subclass"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Multiple inheritance",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Interface",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "this pointer",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Vtable",
+          "aliases": [
+            "virtual table"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "RAII",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Initializer list",
+          "aliases": [
+            "member initializer list"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Default constructor",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Rule of three",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Getters and setters",
+          "aliases": [
+            "accessors",
+            "mutators"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Composition",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Const member function",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a member function of std::vector",
+      "answers": [
+        {
+          "text": "push_back",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "pop_back",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "size",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "empty",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "clear",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "at",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "front",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "back",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "begin",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "end",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "insert",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "erase",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "resize",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "reserve",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "capacity",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "data",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "emplace_back",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "emplace",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "swap",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "assign",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "rbegin",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "rend",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "cbegin",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "cend",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "shrink_to_fit",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "max_size",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "operator[]",
+          "aliases": [
+            "subscript operator"
+          ],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name an STL algorithm (from <algorithm> or <numeric>)",
+      "answers": [
+        {
+          "text": "sort",
+          "aliases": [
+            "std::sort"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "find",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "find_if",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "count",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "count_if",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "reverse",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "max_element",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "min_element",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "binary_search",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "lower_bound",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "upper_bound",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "copy",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "transform",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "for_each",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "accumulate",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "fill",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "swap",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "unique",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "remove",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "remove_if",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "replace",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "stable_sort",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "partial_sort",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "nth_element",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "equal",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "merge",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "all_of",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "any_of",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "none_of",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "next_permutation",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "shuffle",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "rotate",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "max",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "min",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "iota",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "partition",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "search",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "set_union",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "set_intersection",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "minmax",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "includes",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "inner_product",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a C++ I/O stream object, class, or manipulator",
+      "answers": [
+        {
+          "text": "cout",
+          "aliases": [
+            "std::cout"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "cin",
+          "aliases": [
+            "std::cin"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "cerr",
+          "aliases": [
+            "std::cerr"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "clog",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "endl",
+          "aliases": [
+            "std::endl"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "ifstream",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "ofstream",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "fstream",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "stringstream",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "istringstream",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "ostringstream",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "getline",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "setw",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "setprecision",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "fixed",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "hex",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "boolalpha",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "flush",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "ws",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "left",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "right",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "iostream",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "ostream",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "istream",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "scientific",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "showpoint",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "dec",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "oct",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "setfill",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a concept about memory in C (where or how data lives)",
+      "answers": [
+        {
+          "text": "Stack",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Heap",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Pointer",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Memory address",
+          "aliases": [
+            "address"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Address-of operator",
+          "aliases": [
+            "ampersand"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Dereference",
+          "aliases": [
+            "dereferencing"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Pointer arithmetic",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "NULL",
+          "aliases": [
+            "null pointer"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Dynamic memory allocation",
+          "aliases": [
+            "dynamic allocation"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Stack frame",
+          "aliases": [
+            "activation record"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Call stack",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Static memory",
+          "aliases": [
+            "data segment",
+            "global memory"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Text segment",
+          "aliases": [
+            "code segment"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Endianness",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Little-endian",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Big-endian",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Byte",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Bit",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "sizeof",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Alignment",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Padding",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Void pointer",
+          "aliases": [
+            "void*"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Double pointer",
+          "aliases": [
+            "pointer to pointer"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Array decay",
+          "aliases": [
+            "array to pointer decay"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Memory leak",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Garbage value",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Scope",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Lifetime",
+          "aliases": [
+            "storage duration"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name something that appears in a Makefile or a Make concept",
+      "answers": [
+        {
+          "text": "Target",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Prerequisite",
+          "aliases": [
+            "dependency",
+            "dependencies"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Recipe",
+          "aliases": [
+            "command",
+            "rule command"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Rule",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "CC",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "CFLAGS",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "CXX",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "CXXFLAGS",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "LDFLAGS",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "LDLIBS",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "clean",
+          "aliases": [
+            "make clean"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "all",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": ".PHONY",
+          "aliases": [
+            "phony target"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Automatic variable",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Pattern rule",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Implicit rule",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Default target",
+          "aliases": [
+            "first target"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Object file",
+          "aliases": [
+            ".o file"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Variable",
+          "aliases": [
+            "macro"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Tab character",
+          "aliases": [
+            "tab"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "include",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Timestamps",
+          "aliases": [
+            "file modification times"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Wildcard",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a gdb command",
+      "answers": [
+        {
+          "text": "break",
+          "aliases": [
+            "b",
+            "breakpoint"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "run",
+          "aliases": [
+            "r"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "next",
+          "aliases": [
+            "n"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "step",
+          "aliases": [
+            "s"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "continue",
+          "aliases": [
+            "c"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "print",
+          "aliases": [
+            "p"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "backtrace",
+          "aliases": [
+            "bt",
+            "where"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "list",
+          "aliases": [
+            "l"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "quit",
+          "aliases": [
+            "q"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "display",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "watch",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "info locals",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "info breakpoints",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "delete",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "finish",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "frame",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "up",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "down",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "set var",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "until",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "kill",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "start",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "ptype",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "whatis",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "condition",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "tbreak",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "layout src",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "info registers",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "disable",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "enable",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "info args",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "x",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a member function or operation on std::string",
+      "answers": [
+        {
+          "text": "length",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "size",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "substr",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "find",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "rfind",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "append",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "push_back",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "pop_back",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "c_str",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "compare",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "insert",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "erase",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "replace",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "at",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "empty",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "clear",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "begin",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "end",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "operator+",
+          "aliases": [
+            "concatenation"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "find_first_of",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "find_last_of",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "find_first_not_of",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "getline",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "stoi",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "to_string",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "stod",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "front",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "back",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "swap",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "resize",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a C++ feature that C does not have",
+      "answers": [
+        {
+          "text": "Classes",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "References",
+          "aliases": [
+            "reference variables"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Templates",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Function overloading",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Operator overloading",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Namespaces",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Exceptions",
+          "aliases": [
+            "exception handling",
+            "try/catch"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "new and delete",
+          "aliases": [
+            "new",
+            "delete"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "STL",
+          "aliases": [
+            "standard template library"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Inheritance",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Virtual functions",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Constructors and destructors",
+          "aliases": [
+            "constructors",
+            "destructors"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "iostream",
+          "aliases": [
+            "cout and cin"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "std::string",
+          "aliases": [
+            "string class"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Lambda expressions",
+          "aliases": [
+            "lambdas"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Range-based for loop",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Default arguments",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Access specifiers",
+          "aliases": [
+            "public and private"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Smart pointers",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "RAII",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Member functions",
+          "aliases": [
+            "methods"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Friend functions",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "this pointer",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Move semantics",
+          "aliases": [
+            "rvalue references"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "static_cast",
+          "aliases": [
+            "C++ style casts"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Pass by reference",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Polymorphism",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name an exception class from the C++ standard library",
+      "answers": [
+        {
+          "text": "std::exception",
+          "aliases": [
+            "exception"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "runtime_error",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "logic_error",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "invalid_argument",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "out_of_range",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "length_error",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "domain_error",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "overflow_error",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "underflow_error",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "range_error",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "bad_alloc",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "bad_cast",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "bad_typeid",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "bad_function_call",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "ios_base::failure",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "bad_array_new_length",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "bad_weak_ptr",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "system_error",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "bad_optional_access",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "bad_variant_access",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "future_error",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "regex_error",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "bad_exception",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    }
+  ]
+}

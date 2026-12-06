@@ -1,0 +1,3250 @@
+{
+  "course": {
+    "id": "natural-language-processing",
+    "code": "EN.601.465",
+    "name": "Natural Language Processing",
+    "year": "2026-2027",
+    "department": "Computer Science"
+  },
+  "questions": [
+    {
+      "prompt": "Name a smoothing or estimation method for n-gram language models",
+      "answers": [
+        {
+          "text": "Add-one smoothing",
+          "aliases": [
+            "Laplace smoothing",
+            "add-one",
+            "Laplace"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Add-λ smoothing",
+          "aliases": [
+            "add-lambda",
+            "Lidstone smoothing",
+            "add-k"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Backoff",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Katz backoff",
+          "aliases": [
+            "Katz"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Linear interpolation",
+          "aliases": [
+            "Jelinek-Mercer",
+            "interpolation"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Witten-Bell smoothing",
+          "aliases": [
+            "Witten-Bell"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Kneser-Ney smoothing",
+          "aliases": [
+            "Kneser-Ney",
+            "KN"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Modified Kneser-Ney",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Good-Turing",
+          "aliases": [
+            "Good-Turing discounting"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Absolute discounting",
+          "aliases": [
+            "discounting"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Stupid backoff",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Deleted interpolation",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Held-out estimation",
+          "aliases": [
+            "held-out data"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Maximum likelihood estimate",
+          "aliases": [
+            "MLE",
+            "relative frequency"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Log-linear model with regularization",
+          "aliases": [
+            "log-linear"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Bayesian smoothing",
+          "aliases": [
+            "Dirichlet prior"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Interpolated Kneser-Ney",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Pitman-Yor",
+          "aliases": [
+            "hierarchical Pitman-Yor"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Cross-validation",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Neural language model",
+          "aliases": [
+            "neural LM"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Add-λ with backoff",
+          "aliases": [
+            "add-lambda backoff"
+          ],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a parsing algorithm",
+      "answers": [
+        {
+          "text": "CKY",
+          "aliases": [
+            "CYK",
+            "Cocke-Younger-Kasami"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Earley's algorithm",
+          "aliases": [
+            "Earley",
+            "Earley parser"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Shift-reduce parsing",
+          "aliases": [
+            "shift-reduce"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Chart parsing",
+          "aliases": [
+            "chart parser"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Inside algorithm",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Inside-outside algorithm",
+          "aliases": [
+            "inside-outside"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Viterbi parsing",
+          "aliases": [
+            "probabilistic CKY"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Recursive descent",
+          "aliases": [
+            "top-down parsing"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "LR parsing",
+          "aliases": [
+            "LR"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "LL parsing",
+          "aliases": [
+            "LL"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "GLR parsing",
+          "aliases": [
+            "GLR",
+            "generalized LR"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Eisner's algorithm",
+          "aliases": [
+            "Eisner algorithm"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Chu-Liu/Edmonds",
+          "aliases": [
+            "maximum spanning tree parsing",
+            "MST parser"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Arc-standard",
+          "aliases": [
+            "transition-based parsing"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Arc-eager",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "A* parsing",
+          "aliases": [
+            "A star parsing"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Beam search parsing",
+          "aliases": [
+            "beam search"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Left-corner parsing",
+          "aliases": [
+            "left-corner"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Bottom-up parsing",
+          "aliases": [
+            "bottom-up"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Agenda-based parsing",
+          "aliases": [
+            "agenda"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Packrat parsing",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Unger's algorithm",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Pratt parsing",
+          "aliases": [
+            "operator precedence parsing"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Dependency parsing (graph-based)",
+          "aliases": [
+            "graph-based parsing"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a part-of-speech tag (Penn Treebank or Universal)",
+      "answers": [
+        {
+          "text": "NN",
+          "aliases": [
+            "singular noun",
+            "common noun"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "NNS",
+          "aliases": [
+            "plural noun"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "NNP",
+          "aliases": [
+            "proper noun"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "NNPS",
+          "aliases": [
+            "plural proper noun"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "VB",
+          "aliases": [
+            "base form verb"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "VBD",
+          "aliases": [
+            "past tense verb"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "VBG",
+          "aliases": [
+            "gerund",
+            "present participle"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "VBN",
+          "aliases": [
+            "past participle"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "VBP",
+          "aliases": [
+            "non-3rd person singular present verb"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "VBZ",
+          "aliases": [
+            "3rd person singular present verb"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "JJ",
+          "aliases": [
+            "adjective"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "JJR",
+          "aliases": [
+            "comparative adjective"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "JJS",
+          "aliases": [
+            "superlative adjective"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "RB",
+          "aliases": [
+            "adverb"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "RBR",
+          "aliases": [
+            "comparative adverb"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "RBS",
+          "aliases": [
+            "superlative adverb"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "DT",
+          "aliases": [
+            "determiner"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "IN",
+          "aliases": [
+            "preposition",
+            "subordinating conjunction"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "CC",
+          "aliases": [
+            "coordinating conjunction"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "PRP",
+          "aliases": [
+            "personal pronoun"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "MD",
+          "aliases": [
+            "modal"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "TO",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "CD",
+          "aliases": [
+            "cardinal number"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "UH",
+          "aliases": [
+            "interjection"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "WDT",
+          "aliases": [
+            "wh-determiner"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "WP",
+          "aliases": [
+            "wh-pronoun"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "WRB",
+          "aliases": [
+            "wh-adverb"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "EX",
+          "aliases": [
+            "existential there"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "FW",
+          "aliases": [
+            "foreign word"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "POS",
+          "aliases": [
+            "possessive ending"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "RP",
+          "aliases": [
+            "particle"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "PDT",
+          "aliases": [
+            "predeterminer"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "SYM",
+          "aliases": [
+            "symbol"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "LS",
+          "aliases": [
+            "list item marker"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "NOUN",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "VERB",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "ADJ",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "ADV",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "PRON",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "DET",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "ADP",
+          "aliases": [
+            "adposition"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "NUM",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "CONJ",
+          "aliases": [
+            "CCONJ"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "PRT",
+          "aliases": [
+            "PART"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "X",
+          "aliases": [
+            "other"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "PROPN",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "AUX",
+          "aliases": [
+            "auxiliary"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "INTJ",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "SCONJ",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "PUNCT",
+          "aliases": [
+            "punctuation"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a phrase or constituent label used in grammars of English",
+      "answers": [
+        {
+          "text": "S",
+          "aliases": [
+            "sentence"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "NP",
+          "aliases": [
+            "noun phrase"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "VP",
+          "aliases": [
+            "verb phrase"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "PP",
+          "aliases": [
+            "prepositional phrase"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "ADJP",
+          "aliases": [
+            "adjective phrase",
+            "AP"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "ADVP",
+          "aliases": [
+            "adverb phrase"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "SBAR",
+          "aliases": [
+            "subordinate clause"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "WHNP",
+          "aliases": [
+            "wh-noun phrase"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "WHADVP",
+          "aliases": [
+            "wh-adverb phrase"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "WHPP",
+          "aliases": [
+            "wh-prepositional phrase"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "QP",
+          "aliases": [
+            "quantifier phrase"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "PRT",
+          "aliases": [
+            "particle"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "CONJP",
+          "aliases": [
+            "conjunction phrase"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "FRAG",
+          "aliases": [
+            "fragment"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "INTJ",
+          "aliases": [
+            "interjection"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "UCP",
+          "aliases": [
+            "unlike coordinated phrase"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "SQ",
+          "aliases": [
+            "yes-no question"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "SINV",
+          "aliases": [
+            "inverted sentence"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "SBARQ",
+          "aliases": [
+            "wh-question"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "NX",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "RRC",
+          "aliases": [
+            "reduced relative clause"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Nom",
+          "aliases": [
+            "nominal",
+            "N-bar"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Det",
+          "aliases": [
+            "determiner"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "ROOT",
+          "aliases": [
+            "TOP"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "CP",
+          "aliases": [
+            "complementizer phrase"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "TP",
+          "aliases": [
+            "tense phrase",
+            "IP",
+            "inflectional phrase"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "DP",
+          "aliases": [
+            "determiner phrase"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Verb",
+          "aliases": [
+            "V"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Noun",
+          "aliases": [
+            "N"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name an algorithm or concept for hidden Markov models / sequence labeling",
+      "answers": [
+        {
+          "text": "Viterbi algorithm",
+          "aliases": [
+            "Viterbi"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Forward algorithm",
+          "aliases": [
+            "forward"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Backward algorithm",
+          "aliases": [
+            "backward"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Forward-backward algorithm",
+          "aliases": [
+            "forward-backward"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Baum-Welch",
+          "aliases": [
+            "EM",
+            "expectation-maximization"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Posterior decoding",
+          "aliases": [
+            "minimum Bayes risk decoding",
+            "MBR"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Transition probability",
+          "aliases": [
+            "transition"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Emission probability",
+          "aliases": [
+            "emission"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Trellis",
+          "aliases": [
+            "lattice"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "BOS/EOS tags",
+          "aliases": [
+            "boundary symbols",
+            "BOS",
+            "EOS"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "CRF",
+          "aliases": [
+            "conditional random field"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "BiRNN-CRF",
+          "aliases": [
+            "BiLSTM-CRF"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Beam search",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "MEMM",
+          "aliases": [
+            "maximum entropy Markov model"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Supervised training",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Semi-supervised learning",
+          "aliases": [
+            "unsupervised training"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Log-space computation",
+          "aliases": [
+            "logsumexp"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Stationary model",
+          "aliases": [
+            "stationarity"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Tag dictionary",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Alpha probabilities",
+          "aliases": [
+            "forward probabilities",
+            "alpha"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Beta probabilities",
+          "aliases": [
+            "backward probabilities",
+            "beta"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Markov assumption",
+          "aliases": [
+            "bigram assumption"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Hidden states",
+          "aliases": [
+            "tags"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Structured perceptron",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Underflow",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Smoothing of emissions",
+          "aliases": [
+            "add-lambda emissions"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Partition function Z",
+          "aliases": [
+            "Z"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a concept from probability or information theory used in NLP",
+      "answers": [
+        {
+          "text": "Entropy",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Cross-entropy",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Perplexity",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "KL divergence",
+          "aliases": [
+            "Kullback-Leibler divergence",
+            "relative entropy"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Mutual information",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Pointwise mutual information",
+          "aliases": [
+            "PMI"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Conditional probability",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Joint probability",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Marginal probability",
+          "aliases": [
+            "marginalization"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Chain rule",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Bayes' theorem",
+          "aliases": [
+            "Bayes' rule",
+            "Bayes"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Log probability",
+          "aliases": [
+            "log-likelihood"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Surprisal",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Bits",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Nats",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Likelihood",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Maximum likelihood estimation",
+          "aliases": [
+            "MLE"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Independence",
+          "aliases": [
+            "independence assumption"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Conditional entropy",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Jensen's inequality",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Prior",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Posterior",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Expected value",
+          "aliases": [
+            "expectation"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Variance",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Sampling",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Normalization",
+          "aliases": [
+            "normalizing constant"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Zipf's law",
+          "aliases": [
+            "Zipf"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Law of total probability",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Jensen-Shannon divergence",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a component or concept of log-linear models and their training",
+      "answers": [
+        {
+          "text": "Features",
+          "aliases": [
+            "feature function"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Weights",
+          "aliases": [
+            "parameters",
+            "theta"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Partition function",
+          "aliases": [
+            "Z",
+            "normalizer"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Softmax",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Gradient",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Stochastic gradient descent",
+          "aliases": [
+            "SGD"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "L2 regularization",
+          "aliases": [
+            "ridge",
+            "weight decay"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "L1 regularization",
+          "aliases": [
+            "lasso"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Learning rate",
+          "aliases": [
+            "step size"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Convex objective",
+          "aliases": [
+            "convexity"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Conditional log-likelihood",
+          "aliases": [
+            "log-likelihood"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Feature vector",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Embeddings",
+          "aliases": [
+            "word embeddings"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Observed minus expected feature counts",
+          "aliases": [
+            "observed counts",
+            "expected counts"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Early stopping",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Adam",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "AdaGrad",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Minibatch",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Epoch",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Overfitting",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Dev set",
+          "aliases": [
+            "development set",
+            "held-out set"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Hyperparameter",
+          "aliases": [
+            "regularization coefficient",
+            "C"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Bias feature",
+          "aliases": [
+            "bias"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Gradient ascent",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Learning rate schedule",
+          "aliases": [
+            "decay"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Maximum entropy model",
+          "aliases": [
+            "MaxEnt"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Logistic regression",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Backpropagation",
+          "aliases": [
+            "backprop"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Feature template",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Bilinear model",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a type of formal grammar, automaton, or grammar formalism",
+      "answers": [
+        {
+          "text": "Context-free grammar",
+          "aliases": [
+            "CFG"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Regular grammar",
+          "aliases": [
+            "regular expression",
+            "regex"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Context-sensitive grammar",
+          "aliases": [
+            "CSG"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Unrestricted grammar",
+          "aliases": [
+            "type 0 grammar"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "PCFG",
+          "aliases": [
+            "probabilistic context-free grammar"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Finite-state automaton",
+          "aliases": [
+            "FSA",
+            "finite automaton",
+            "DFA",
+            "NFA"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Finite-state transducer",
+          "aliases": [
+            "FST"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Weighted finite-state automaton",
+          "aliases": [
+            "WFSA",
+            "weighted FSA"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Pushdown automaton",
+          "aliases": [
+            "PDA"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Turing machine",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Combinatory categorial grammar",
+          "aliases": [
+            "CCG",
+            "categorial grammar"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Tree-adjoining grammar",
+          "aliases": [
+            "TAG"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Dependency grammar",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Lexical-functional grammar",
+          "aliases": [
+            "LFG"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "HPSG",
+          "aliases": [
+            "head-driven phrase structure grammar"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Mildly context-sensitive grammar",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Chomsky normal form",
+          "aliases": [
+            "CNF"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Greibach normal form",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Chomsky hierarchy",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Hidden Markov model",
+          "aliases": [
+            "HMM"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Synchronous CFG",
+          "aliases": [
+            "SCFG"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Lexicalized PCFG",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Minimalist grammar",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Feature-based grammar",
+          "aliases": [
+            "unification grammar",
+            "attribute grammar"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a concept from compositional semantics or the lambda calculus",
+      "answers": [
+        {
+          "text": "Lambda abstraction",
+          "aliases": [
+            "lambda term",
+            "lambda"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Function application",
+          "aliases": [
+            "application"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Beta reduction",
+          "aliases": [
+            "β-reduction"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Alpha conversion",
+          "aliases": [
+            "alpha renaming"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Eta reduction",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Free variable",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Bound variable",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Universal quantifier",
+          "aliases": [
+            "for all"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Existential quantifier",
+          "aliases": [
+            "there exists"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Generalized quantifier",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Type raising",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Currying",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Entity type e",
+          "aliases": [
+            "type e"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Truth-value type t",
+          "aliases": [
+            "type t"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Compositionality",
+          "aliases": [
+            "principle of compositionality",
+            "Frege's principle"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Semantic attachment",
+          "aliases": [
+            "semantic attachments"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Logical form",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "First-order logic",
+          "aliases": [
+            "predicate logic",
+            "FOL"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Event semantics",
+          "aliases": [
+            "Davidsonian semantics",
+            "neo-Davidsonian"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Quantifier scope ambiguity",
+          "aliases": [
+            "scope ambiguity",
+            "quantifier scope"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Church numerals",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Predicate",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Negation",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Conjunction",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Model-theoretic semantics",
+          "aliases": [
+            "model theory"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Montague grammar",
+          "aliases": [
+            "Montague semantics"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Higher-order function",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Tense",
+          "aliases": [
+            "Past operator"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Definite description",
+          "aliases": [
+            "iota operator"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Combinators",
+          "aliases": [
+            "combinator"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Y combinator",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a way to represent or learn word vectors",
+      "answers": [
+        {
+          "text": "word2vec",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Skip-gram",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "CBOW",
+          "aliases": [
+            "continuous bag of words"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "GloVe",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "fastText",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "ELMo",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "BERT",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "GPT",
+          "aliases": [
+            "contextual embeddings"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "LSA",
+          "aliases": [
+            "latent semantic analysis"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "One-hot vectors",
+          "aliases": [
+            "one-hot encoding",
+            "one-hot"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "PPMI",
+          "aliases": [
+            "positive pointwise mutual information"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Brown clusters",
+          "aliases": [
+            "Brown clustering"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "SVD",
+          "aliases": [
+            "singular value decomposition"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "doc2vec",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Co-occurrence matrix",
+          "aliases": [
+            "term-document matrix"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "TF-IDF",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Negative sampling",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Distributional semantics",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Embedding layer",
+          "aliases": [
+            "lookup table"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Character embeddings",
+          "aliases": [
+            "character n-grams"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Sentence-BERT",
+          "aliases": [
+            "SBERT"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Random indexing",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a neural network architecture used in NLP",
+      "answers": [
+        {
+          "text": "RNN",
+          "aliases": [
+            "recurrent neural network"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "LSTM",
+          "aliases": [
+            "long short-term memory"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "GRU",
+          "aliases": [
+            "gated recurrent unit"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "BiRNN",
+          "aliases": [
+            "bidirectional RNN"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "BiLSTM",
+          "aliases": [
+            "bidirectional LSTM"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Transformer",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "CNN",
+          "aliases": [
+            "convolutional neural network"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Feed-forward network",
+          "aliases": [
+            "feedforward neural network",
+            "MLP"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Seq2seq",
+          "aliases": [
+            "sequence-to-sequence"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Encoder-decoder",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Attention",
+          "aliases": [
+            "attention mechanism"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Self-attention",
+          "aliases": [
+            "multi-head attention"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "BERT",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "GPT",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "T5",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "ELMo",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Mamba",
+          "aliases": [
+            "state space model",
+            "SSM"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Recursive neural network",
+          "aliases": [
+            "tree-RNN"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Pointer network",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "BiLSTM-CRF",
+          "aliases": [
+            "BiRNN-CRF"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Elman network",
+          "aliases": [
+            "simple recurrent network"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Mixture of experts",
+          "aliases": [
+            "MoE"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Memory network",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Highway network",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Residual network",
+          "aliases": [
+            "residual connections"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name an NLP task or application",
+      "answers": [
+        {
+          "text": "Part-of-speech tagging",
+          "aliases": [
+            "POS tagging"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Named entity recognition",
+          "aliases": [
+            "NER"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Parsing",
+          "aliases": [
+            "syntactic parsing"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Machine translation",
+          "aliases": [
+            "MT"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Sentiment analysis",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Text classification",
+          "aliases": [
+            "document classification"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Spam detection",
+          "aliases": [
+            "spam filtering"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Language modeling",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Question answering",
+          "aliases": [
+            "QA"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Summarization",
+          "aliases": [
+            "text summarization"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Coreference resolution",
+          "aliases": [
+            "coreference"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Word sense disambiguation",
+          "aliases": [
+            "WSD"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Speech recognition",
+          "aliases": [
+            "ASR"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Information extraction",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Relation extraction",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Semantic role labeling",
+          "aliases": [
+            "SRL"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Natural language inference",
+          "aliases": [
+            "NLI",
+            "textual entailment"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Dialogue systems",
+          "aliases": [
+            "chatbots",
+            "dialogue"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Chunking",
+          "aliases": [
+            "shallow parsing"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Morphological analysis",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Tokenization",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Spelling correction",
+          "aliases": [
+            "spell checking"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Text generation",
+          "aliases": [
+            "natural language generation",
+            "NLG"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Paraphrase detection",
+          "aliases": [
+            "paraphrasing"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Language identification",
+          "aliases": [
+            "language ID"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Semantic parsing",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Entity linking",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Topic modeling",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Grammatical error correction",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Text-to-speech",
+          "aliases": [
+            "speech synthesis",
+            "TTS"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Optical character recognition",
+          "aliases": [
+            "OCR"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Transliteration",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Information retrieval",
+          "aliases": [
+            "search"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Lemmatization",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Dependency parsing",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Stance detection",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Event extraction",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a syntactic phenomenon or construction an English grammar must handle",
+      "answers": [
+        {
+          "text": "PP attachment",
+          "aliases": [
+            "prepositional phrase attachment"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Subject-verb agreement",
+          "aliases": [
+            "agreement"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Relative clauses",
+          "aliases": [
+            "relative clause"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Center embedding",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Coordination",
+          "aliases": [
+            "conjunction"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Wh-questions",
+          "aliases": [
+            "wh-movement"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Yes-no questions",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Gapping",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Passive voice",
+          "aliases": [
+            "passive"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Transitivity",
+          "aliases": [
+            "transitive verbs",
+            "intransitive verbs"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Sentential complements",
+          "aliases": [
+            "that-clauses",
+            "complement clauses"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Adjective stacking",
+          "aliases": [
+            "multiple adjectives"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Adverbs",
+          "aliases": [
+            "adverbial modification"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Recursion",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Garden path sentences",
+          "aliases": [
+            "garden path"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Subcategorization",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Auxiliary verbs",
+          "aliases": [
+            "auxiliaries"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Determiners",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Possessives",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Negative polarity items",
+          "aliases": [
+            "NPIs"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Ellipsis",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Anaphora",
+          "aliases": [
+            "pronouns"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Raising",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Control",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Topicalization",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Ditransitive verbs",
+          "aliases": [
+            "ditransitives"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Tense",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Clefts",
+          "aliases": [
+            "cleft sentences"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Dangling modifiers",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Long-distance dependencies",
+          "aliases": [
+            "unbounded dependencies"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Island constraints",
+          "aliases": [
+            "islands"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Expletive \"it\"",
+          "aliases": [
+            "expletive there"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Infinitival complements",
+          "aliases": [
+            "infinitives"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Embedded questions",
+          "aliases": [],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a type of ambiguity in natural language",
+      "answers": [
+        {
+          "text": "Lexical ambiguity",
+          "aliases": [
+            "word sense ambiguity"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Syntactic ambiguity",
+          "aliases": [
+            "structural ambiguity"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Attachment ambiguity",
+          "aliases": [
+            "PP attachment ambiguity"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Coordination ambiguity",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Scope ambiguity",
+          "aliases": [
+            "quantifier scope ambiguity"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Semantic ambiguity",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Referential ambiguity",
+          "aliases": [
+            "anaphoric ambiguity",
+            "pronoun ambiguity"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Part-of-speech ambiguity",
+          "aliases": [
+            "POS ambiguity",
+            "tagging ambiguity"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Pragmatic ambiguity",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Garden path",
+          "aliases": [
+            "temporary ambiguity",
+            "local ambiguity"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Segmentation ambiguity",
+          "aliases": [
+            "word segmentation ambiguity"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Phonological ambiguity",
+          "aliases": [
+            "homophones"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Noun compound bracketing",
+          "aliases": [
+            "compound ambiguity"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Ellipsis ambiguity",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Global ambiguity",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "De re / de dicto ambiguity",
+          "aliases": [
+            "de dicto"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a subfield of linguistics or a level of linguistic structure",
+      "answers": [
+        {
+          "text": "Syntax",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Semantics",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Pragmatics",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Morphology",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Phonology",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Phonetics",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Discourse",
+          "aliases": [
+            "discourse analysis"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Lexicon",
+          "aliases": [
+            "lexical semantics"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Orthography",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Prosody",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Sociolinguistics",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Psycholinguistics",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Computational linguistics",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Historical linguistics",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Typology",
+          "aliases": [
+            "linguistic typology"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Neurolinguistics",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Corpus linguistics",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Dialectology",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Lexicography",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Stylistics",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Etymology",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Language acquisition",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a corpus, dataset, or lexical resource used in NLP",
+      "answers": [
+        {
+          "text": "Penn Treebank",
+          "aliases": [
+            "PTB"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Brown corpus",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Wall Street Journal corpus",
+          "aliases": [
+            "WSJ"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Universal Dependencies",
+          "aliases": [
+            "UD"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Switchboard",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "CoNLL-2003",
+          "aliases": [
+            "CoNLL"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "SQuAD",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "GLUE",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "SuperGLUE",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Common Crawl",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "WordNet",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "FrameNet",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "PropBank",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "OntoNotes",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Europarl",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "WMT",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "SNLI",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "MultiNLI",
+          "aliases": [
+            "MNLI"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Gigaword",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "BookCorpus",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Wikipedia",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "The Pile",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "C4",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Enron email corpus",
+          "aliases": [
+            "Enron"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "WikiText",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "LAMBADA",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "MMLU",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Google Books Ngrams",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hansards",
+          "aliases": [
+            "Canadian Hansard"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "IMDb reviews",
+          "aliases": [
+            "IMDb"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Stanford Sentiment Treebank",
+          "aliases": [
+            "SST"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a decoding or text generation strategy",
+      "answers": [
+        {
+          "text": "Greedy decoding",
+          "aliases": [
+            "greedy search",
+            "greedy"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Beam search",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Sampling",
+          "aliases": [
+            "ancestral sampling",
+            "random sampling"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Top-k sampling",
+          "aliases": [
+            "top-k"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Top-p sampling",
+          "aliases": [
+            "nucleus sampling",
+            "top-p"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Temperature sampling",
+          "aliases": [
+            "temperature"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Viterbi decoding",
+          "aliases": [
+            "Viterbi"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "A* search",
+          "aliases": [
+            "A* decoding"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Minimum Bayes risk decoding",
+          "aliases": [
+            "MBR"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Posterior decoding",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Best-first search",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Contrastive search",
+          "aliases": [
+            "contrastive decoding"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Speculative decoding",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Constrained decoding",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Diverse beam search",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Min-p sampling",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Typical sampling",
+          "aliases": [
+            "locally typical sampling"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Repetition penalty",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Exhaustive search",
+          "aliases": [
+            "brute force"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name an evaluation metric used in NLP",
+      "answers": [
+        {
+          "text": "Accuracy",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Precision",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Recall",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "F1 score",
+          "aliases": [
+            "F-score",
+            "F-measure",
+            "F1"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Perplexity",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Cross-entropy",
+          "aliases": [
+            "log loss"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "BLEU",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "ROUGE",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "METEOR",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "chrF",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "BERTScore",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Error rate",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Word error rate",
+          "aliases": [
+            "WER"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Exact match",
+          "aliases": [
+            "EM"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Labeled attachment score",
+          "aliases": [
+            "LAS"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Unlabeled attachment score",
+          "aliases": [
+            "UAS"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "PARSEVAL",
+          "aliases": [
+            "bracket F1",
+            "labeled bracket F1"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Log-likelihood",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "AUC",
+          "aliases": [
+            "ROC AUC"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Human evaluation",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "TER",
+          "aliases": [
+            "translation edit rate"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "COMET",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Character error rate",
+          "aliases": [
+            "CER"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Mean reciprocal rank",
+          "aliases": [
+            "MRR"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Cohen's kappa",
+          "aliases": [
+            "inter-annotator agreement"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Bits per character",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    }
+  ]
+}

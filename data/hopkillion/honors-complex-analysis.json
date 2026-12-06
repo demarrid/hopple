@@ -1,0 +1,2785 @@
+{
+  "course": {
+    "id": "honors-complex-analysis",
+    "code": "AS.110.407",
+    "name": "Honors Complex Analysis",
+    "year": "2026-2027",
+    "department": "Mathematics"
+  },
+  "questions": [
+    {
+      "prompt": "Name a named theorem in complex analysis",
+      "answers": [
+        {
+          "text": "Cauchy's theorem",
+          "aliases": [
+            "Cauchy's integral theorem",
+            "Cauchy-Goursat theorem"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Cauchy integral formula",
+          "aliases": [
+            "Cauchy's integral formula"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Goursat's theorem",
+          "aliases": [
+            "Goursat"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Morera's theorem",
+          "aliases": [
+            "Morera"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Liouville's theorem",
+          "aliases": [
+            "Liouville"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Fundamental theorem of algebra",
+          "aliases": [
+            "FTA"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Maximum modulus principle",
+          "aliases": [
+            "maximum modulus theorem",
+            "maximum principle"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Open mapping theorem",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Identity theorem",
+          "aliases": [
+            "uniqueness theorem",
+            "principle of analytic continuation"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Residue theorem",
+          "aliases": [
+            "Cauchy residue theorem"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Argument principle",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Rouché's theorem",
+          "aliases": [
+            "Rouche's theorem",
+            "Rouché"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Schwarz lemma",
+          "aliases": [
+            "Schwarz's lemma"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Riemann mapping theorem",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Casorati-Weierstrass theorem",
+          "aliases": [
+            "Casorati-Weierstrass"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Riemann's removable singularity theorem",
+          "aliases": [
+            "Riemann's theorem on removable singularities",
+            "removable singularity theorem"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Cauchy inequalities",
+          "aliases": [
+            "Cauchy estimates",
+            "Cauchy's inequality"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Weierstrass factorization theorem",
+          "aliases": [
+            "Weierstrass product theorem"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Hadamard factorization theorem",
+          "aliases": [
+            "Hadamard's theorem"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Mittag-Leffler theorem",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Picard's little theorem",
+          "aliases": [
+            "little Picard theorem",
+            "Picard's theorem"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Picard's great theorem",
+          "aliases": [
+            "big Picard theorem"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Jensen's formula",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Montel's theorem",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hurwitz's theorem",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Schwarz reflection principle",
+          "aliases": [
+            "reflection principle"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Schwarz-Pick lemma",
+          "aliases": [
+            "Schwarz-Pick theorem"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Phragmén-Lindelöf principle",
+          "aliases": [
+            "Phragmen-Lindelof"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Runge's theorem",
+          "aliases": [
+            "Runge"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Mean value property",
+          "aliases": [
+            "Gauss mean value theorem",
+            "mean value theorem"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Weierstrass theorem on uniform limits",
+          "aliases": [
+            "uniform limits of holomorphic functions are holomorphic"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Koebe quarter theorem",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Bieberbach conjecture",
+          "aliases": [
+            "de Branges's theorem"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Cauchy-Hadamard theorem",
+          "aliases": [
+            "Cauchy-Hadamard formula"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Abel's theorem",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Jordan curve theorem",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Green's theorem",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Carathéodory's theorem",
+          "aliases": [
+            "Caratheodory"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Laurent series theorem",
+          "aliases": [
+            "Laurent expansion theorem"
+          ],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name an entire function",
+      "answers": [
+        {
+          "text": "Exponential e^z",
+          "aliases": [
+            "e^z",
+            "exp(z)",
+            "exponential"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Sine sin z",
+          "aliases": [
+            "sin z",
+            "sine"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Cosine cos z",
+          "aliases": [
+            "cos z",
+            "cosine"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Hyperbolic sine sinh z",
+          "aliases": [
+            "sinh",
+            "sinh z"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Hyperbolic cosine cosh z",
+          "aliases": [
+            "cosh",
+            "cosh z"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Polynomial",
+          "aliases": [
+            "polynomials",
+            "any polynomial"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Constant function",
+          "aliases": [
+            "constant"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Identity z",
+          "aliases": [
+            "z",
+            "f(z)=z"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "e^(z²)",
+          "aliases": [
+            "exp(z^2)"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Gaussian e^(−z²)",
+          "aliases": [
+            "Gaussian"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Error function erf",
+          "aliases": [
+            "erf",
+            "erf(z)"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Reciprocal gamma 1/Γ(z)",
+          "aliases": [
+            "1/Gamma(z)",
+            "reciprocal gamma function"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "sin(z)/z (with value 1 at 0)",
+          "aliases": [
+            "sinc",
+            "sin z over z"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "(e^z − 1)/z",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "z e^z",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "e^(e^z)",
+          "aliases": [
+            "exp(exp(z))",
+            "double exponential"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Bessel function J0",
+          "aliases": [
+            "Bessel J0",
+            "Bessel function"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Airy function Ai",
+          "aliases": [
+            "Airy function"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Mittag-Leffler function E_α",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "cos(sqrt z)",
+          "aliases": [
+            "cos of root z"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Weierstrass sigma function",
+          "aliases": [
+            "sigma function"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Riemann xi function",
+          "aliases": [
+            "xi function"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "sin(z²)",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "e^z + e^(-z)",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Fresnel integral S(z)",
+          "aliases": [
+            "Fresnel integrals"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a type of singularity, or a word for how a function can behave badly at a point",
+      "answers": [
+        {
+          "text": "Removable singularity",
+          "aliases": [
+            "removable"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Pole",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Simple pole",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Pole of order n",
+          "aliases": [
+            "double pole",
+            "higher-order pole"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Essential singularity",
+          "aliases": [
+            "essential"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Isolated singularity",
+          "aliases": [
+            "isolated"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Non-isolated singularity",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Branch point",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Branch cut",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Natural boundary",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Singularity at infinity",
+          "aliases": [
+            "pole at infinity"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Logarithmic singularity",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Accumulation point of poles",
+          "aliases": [
+            "cluster point of singularities"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Zero",
+          "aliases": [
+            "zero of order n"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Algebraic branch point",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Discontinuity",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a technique, tool, or contour used to evaluate real integrals with complex analysis",
+      "answers": [
+        {
+          "text": "Residue theorem",
+          "aliases": [
+            "residues"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Keyhole contour",
+          "aliases": [
+            "keyhole"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Semicircular contour",
+          "aliases": [
+            "semicircle",
+            "upper half-plane contour"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Rectangular contour",
+          "aliases": [
+            "rectangle"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Sector contour",
+          "aliases": [
+            "wedge contour",
+            "pie slice",
+            "sector"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Indented contour",
+          "aliases": [
+            "indentation",
+            "small semicircle around a pole"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Jordan's lemma",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "ML-inequality",
+          "aliases": [
+            "estimation lemma",
+            "ML estimate",
+            "length times max"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Cauchy principal value",
+          "aliases": [
+            "principal value",
+            "PV"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Partial fractions",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Substitution z = e^(iθ) for trig integrals",
+          "aliases": [
+            "z=e^{itheta}",
+            "unit circle substitution"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Branch cut",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Cauchy integral formula",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Laurent series (to read off residues)",
+          "aliases": [
+            "Laurent expansion"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Residue limit formula at a pole",
+          "aliases": [
+            "limit formula"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Dogbone contour",
+          "aliases": [
+            "dog bone",
+            "bone contour"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Hankel contour",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Summation with π cot(πz)",
+          "aliases": [
+            "pi cot pi z",
+            "cotangent kernel"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Contour shifting",
+          "aliases": [
+            "shifting the contour"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Triangle contour",
+          "aliases": [
+            "triangles (Goursat)"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Toy contour",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Bromwich contour",
+          "aliases": [
+            "Bromwich integral"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Pochhammer contour",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a conformal map (or map used to send one region onto another)",
+      "answers": [
+        {
+          "text": "Möbius transformation",
+          "aliases": [
+            "Mobius transformation",
+            "linear fractional transformation",
+            "fractional linear transformation"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Cayley transform (z − i)/(z + i)",
+          "aliases": [
+            "Cayley transform",
+            "(z-i)/(z+i)"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Squaring map z²",
+          "aliases": [
+            "z^2",
+            "z squared"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Exponential map e^z",
+          "aliases": [
+            "e^z",
+            "exponential"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Logarithm log z",
+          "aliases": [
+            "log z",
+            "logarithm"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Joukowski map z + 1/z",
+          "aliases": [
+            "Joukowski",
+            "Zhukovsky",
+            "z+1/z"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Blaschke factor",
+          "aliases": [
+            "Blaschke"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Power map z^α",
+          "aliases": [
+            "z^alpha",
+            "power function"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Sine map sin z",
+          "aliases": [
+            "sin z"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Rotation",
+          "aliases": [
+            "rotation e^(iθ)z"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Translation",
+          "aliases": [
+            "z + b"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Dilation",
+          "aliases": [
+            "scaling",
+            "az"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Inversion 1/z",
+          "aliases": [
+            "1/z",
+            "inversion"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Schwarz-Christoffel map",
+          "aliases": [
+            "Schwarz-Christoffel"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Riemann map",
+          "aliases": [
+            "Riemann mapping"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "(1 + z)/(1 − z)",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Square root √z",
+          "aliases": [
+            "sqrt z",
+            "square root"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Disc automorphism (z − a)/(1 − āz)",
+          "aliases": [
+            "disc automorphism",
+            "automorphism of the disc"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Cosine map cos z",
+          "aliases": [
+            "cos z"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Stereographic projection",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "i(1 − z)/(1 + z)",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a region or domain commonly used in complex analysis",
+      "answers": [
+        {
+          "text": "Unit disc D",
+          "aliases": [
+            "unit disk",
+            "open unit disc",
+            "D"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Upper half-plane H",
+          "aliases": [
+            "upper half plane",
+            "H"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Punctured disc",
+          "aliases": [
+            "punctured disk"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Annulus",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Strip",
+          "aliases": [
+            "horizontal strip"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Sector",
+          "aliases": [
+            "wedge"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Half-strip",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Slit plane C \\ (−∞, 0]",
+          "aliases": [
+            "slit plane",
+            "cut plane"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Riemann sphere",
+          "aliases": [
+            "extended complex plane",
+            "Ĉ"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Whole complex plane C",
+          "aliases": [
+            "complex plane",
+            "C",
+            "the plane"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Punctured plane C \\ {0}",
+          "aliases": [
+            "punctured plane"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Exterior of a disc",
+          "aliases": [
+            "outside the unit disc"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Quadrant",
+          "aliases": [
+            "first quadrant"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Simply connected domain",
+          "aliases": [
+            "simply connected region"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Star-shaped region",
+          "aliases": [
+            "star domain"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Convex set",
+          "aliases": [
+            "convex region"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Right half-plane",
+          "aliases": [
+            "left half-plane",
+            "half-plane"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Keyhole region",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Triangle",
+          "aliases": [
+            "triangular region"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Rectangle",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Disc minus a slit",
+          "aliases": [
+            "slit disc"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Lens-shaped region",
+          "aliases": [
+            "lune"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a term or tool related to power series or Laurent series",
+      "answers": [
+        {
+          "text": "Radius of convergence",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Disc of convergence",
+          "aliases": [
+            "circle of convergence"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Cauchy-Hadamard formula",
+          "aliases": [
+            "Hadamard's formula"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Ratio test",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Root test",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Absolute convergence",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Uniform convergence",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Weierstrass M-test",
+          "aliases": [
+            "M-test"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Taylor series",
+          "aliases": [
+            "Taylor expansion"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Laurent series",
+          "aliases": [
+            "Laurent expansion"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Principal part",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Analytic continuation",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Abel's theorem",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Summation by parts",
+          "aliases": [
+            "Abel summation"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Geometric series",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Maclaurin series",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Term-by-term differentiation",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Coefficient formula",
+          "aliases": [
+            "Cauchy coefficient formula"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Natural boundary",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Residue (the a₋₁ coefficient)",
+          "aliases": [
+            "residue",
+            "a-1 coefficient"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Annulus of convergence",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Binomial series",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "limsup of nth root of coefficients",
+          "aliases": [
+            "limsup"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Analytic function",
+          "aliases": [
+            "analytic"
+          ],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a term from the topology of the complex plane",
+      "answers": [
+        {
+          "text": "Open set",
+          "aliases": [
+            "open"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Closed set",
+          "aliases": [
+            "closed"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Compact",
+          "aliases": [
+            "compact set"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Bounded",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Connected",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Path-connected",
+          "aliases": [
+            "pathwise connected",
+            "arcwise connected"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Simply connected",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Region",
+          "aliases": [
+            "domain"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Boundary",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Closure",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Interior",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Limit point",
+          "aliases": [
+            "accumulation point"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Isolated point",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Open disc",
+          "aliases": [
+            "neighborhood",
+            "open ball"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Dense",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Sequentially compact",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Cauchy sequence",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Complete",
+          "aliases": [
+            "completeness"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Bolzano-Weierstrass theorem",
+          "aliases": [
+            "Bolzano-Weierstrass"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Heine-Borel theorem",
+          "aliases": [
+            "Heine-Borel"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Diameter",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Homotopy",
+          "aliases": [
+            "homotopic curves",
+            "homotopic"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Winding number",
+          "aliases": [
+            "index"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Star-shaped",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Convex",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Nested sets property",
+          "aliases": [
+            "nested compact sets"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Open cover",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Connected component",
+          "aliases": [
+            "component"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Punctured neighborhood",
+          "aliases": [
+            "deleted neighborhood"
+          ],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a mathematician whose name is attached to a result or object in complex analysis",
+      "answers": [
+        {
+          "text": "Cauchy",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Riemann",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Goursat",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Morera",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Liouville",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Weierstrass",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Laurent",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Taylor",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Rouché",
+          "aliases": [
+            "Rouche"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Schwarz",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Pick",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Möbius",
+          "aliases": [
+            "Mobius"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Casorati",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Picard",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Jensen",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hadamard",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Montel",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hurwitz",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Mittag-Leffler",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Runge",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Jordan",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Blaschke",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Joukowski",
+          "aliases": [
+            "Zhukovsky"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Christoffel",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Euler",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Gauss",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Abel",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Lindelöf",
+          "aliases": [
+            "Lindelof"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Phragmén",
+          "aliases": [
+            "Phragmen"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Koebe",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Bieberbach",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "de Branges",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Carathéodory",
+          "aliases": [
+            "Caratheodory"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Poisson",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Green",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Dirichlet",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hankel",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Fresnel",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Cayley",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Stein",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Shakarchi",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Ahlfors",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "de Moivre",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Hermite",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a harmonic function (on all or part of the plane)",
+      "answers": [
+        {
+          "text": "x",
+          "aliases": [
+            "Re z"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "y",
+          "aliases": [
+            "Im z"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Constant function",
+          "aliases": [
+            "constant"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "x² − y²",
+          "aliases": [
+            "Re(z^2)"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "xy",
+          "aliases": [
+            "2xy",
+            "Im(z^2)"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "e^x cos y",
+          "aliases": [
+            "Re(e^z)"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "e^x sin y",
+          "aliases": [
+            "Im(e^z)"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "log of modulus, log abs z",
+          "aliases": [
+            "log abs z",
+            "ln abs z",
+            "log(x^2+y^2)",
+            "ln(x²+y²)",
+            "log r"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "arg z (on a slit plane)",
+          "aliases": [
+            "arg z"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Re(zⁿ)",
+          "aliases": [
+            "real part of z^n"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Im(zⁿ)",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "x³ − 3xy²",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "3x²y − y³",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Poisson kernel",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Real part of a holomorphic function",
+          "aliases": [
+            "Re f",
+            "real part of holomorphic"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Imaginary part of a holomorphic function",
+          "aliases": [
+            "Im f"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "x/(x² + y²)",
+          "aliases": [
+            "Re(1/z)"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Linear function ax + by + c",
+          "aliases": [
+            "ax+by+c",
+            "linear function"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "sin x cosh y",
+          "aliases": [
+            "Re(sin z)"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "cos x cosh y",
+          "aliases": [
+            "Re(cos z)"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "sinh x sin y",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a term related to Möbius transformations",
+      "answers": [
+        {
+          "text": "Cross-ratio",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Fixed point",
+          "aliases": [
+            "fixed points"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "SL2(C)",
+          "aliases": [
+            "special linear group"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "PSL2(C)",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "GL2(C)",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Riemann sphere",
+          "aliases": [
+            "extended complex plane"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Inversion",
+          "aliases": [
+            "1/z"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Translation",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Dilation",
+          "aliases": [
+            "scaling"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Rotation",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Conformal automorphism",
+          "aliases": [
+            "automorphism"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Trace",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Parabolic",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Elliptic",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Loxodromic",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hyperbolic",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Circles and lines (generalized circles)",
+          "aliases": [
+            "generalized circles",
+            "clines",
+            "circles map to circles"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Cayley transform",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Blaschke factor",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Automorphisms of the disc Aut(D)",
+          "aliases": [
+            "Aut(D)"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Automorphisms of the upper half-plane Aut(H)",
+          "aliases": [
+            "Aut(H)",
+            "SL2(R)",
+            "PSL2(R)"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Linear fractional transformation",
+          "aliases": [
+            "fractional linear transformation"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Three-point determination",
+          "aliases": [
+            "sending three points to three points"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Matrix representation [[a,b],[c,d]]",
+          "aliases": [
+            "matrix ad − bc",
+            "determinant"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Group under composition",
+          "aliases": [
+            "composition"
+          ],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a multivalued function, or one that needs a branch to be defined",
+      "answers": [
+        {
+          "text": "Logarithm log z",
+          "aliases": [
+            "log",
+            "log z",
+            "logarithm"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Square root √z",
+          "aliases": [
+            "sqrt",
+            "square root"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Complex power z^α",
+          "aliases": [
+            "z^a",
+            "complex power",
+            "power function"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Argument arg z",
+          "aliases": [
+            "arg",
+            "argument"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "nth root z^(1/n)",
+          "aliases": [
+            "nth root",
+            "cube root"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Arcsine",
+          "aliases": [
+            "arcsin",
+            "inverse sine"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Arccosine",
+          "aliases": [
+            "arccos",
+            "inverse cosine"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Arctangent",
+          "aliases": [
+            "arctan",
+            "inverse tangent"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "√(z² − 1)",
+          "aliases": [
+            "sqrt(z^2-1)"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "log(z² − 1)",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Lambert W function",
+          "aliases": [
+            "Lambert W"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Inverse hyperbolic sine",
+          "aliases": [
+            "arcsinh",
+            "arsinh"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Inverse hyperbolic cosine",
+          "aliases": [
+            "arccosh"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Inverse hyperbolic tangent",
+          "aliases": [
+            "arctanh"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Inverse of a non-injective holomorphic function",
+          "aliases": [
+            "inverse function"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Elliptic integral",
+          "aliases": [
+            "elliptic integrals"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Polylogarithm",
+          "aliases": [
+            "dilogarithm"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "General exponential a^z",
+          "aliases": [
+            "a^z"
+          ],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a function with a simple pole at z = 0",
+      "answers": [
+        {
+          "text": "1/z",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "1/sin z",
+          "aliases": [
+            "csc z",
+            "cosecant"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "cot z",
+          "aliases": [
+            "cotangent",
+            "1/tan z"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "1/(e^z − 1)",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "e^z / z",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "cos z / z",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "1/sinh z",
+          "aliases": [
+            "csch z"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "coth z",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Gamma function Γ(z)",
+          "aliases": [
+            "Gamma(z)",
+            "gamma function"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "1/(z(z − 1))",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "π cot(πz)",
+          "aliases": [
+            "pi cot pi z"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "1/log(1 + z)",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "1/z + any entire function",
+          "aliases": [
+            "1/z + entire"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "z / z²",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "1/(z³ + z)",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "sin z / z²",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "1/(1 − cos z) · z",
+          "aliases": [
+            "z/(1-cos z)"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "(z + 1)/z",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "1/(e^z − e^(-z))",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Weierstrass zeta function",
+          "aliases": [
+            "zeta function (Weierstrass)"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a named formula, equation, or identity used in complex analysis",
+      "answers": [
+        {
+          "text": "Cauchy-Riemann equations",
+          "aliases": [
+            "Cauchy Riemann"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Euler's formula",
+          "aliases": [
+            "e^(iθ) = cos θ + i sin θ"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "De Moivre's formula",
+          "aliases": [
+            "de Moivre"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Laplace's equation",
+          "aliases": [
+            "Laplacian"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Triangle inequality",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Euler's identity",
+          "aliases": [
+            "e^(iπ) + 1 = 0"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Cauchy integral formula",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Jensen's formula",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Poisson integral formula",
+          "aliases": [
+            "Poisson formula"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Parseval's identity",
+          "aliases": [
+            "Gutzmer's formula"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Green's theorem",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Stokes' theorem",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Gamma reflection formula",
+          "aliases": [
+            "Euler reflection formula"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Product formula for sine",
+          "aliases": [
+            "Euler's sine product"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Wallis product",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Polar form z = re^(iθ)",
+          "aliases": [
+            "polar form"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Residue formula",
+          "aliases": [
+            "residue limit formula"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Cauchy's formula for derivatives",
+          "aliases": [
+            "generalized Cauchy integral formula"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Wirtinger derivatives",
+          "aliases": [
+            "d/dz bar",
+            "∂/∂z̄"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Basel problem π²/6",
+          "aliases": [
+            "Basel sum",
+            "zeta(2)"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Gaussian integral √π",
+          "aliases": [
+            "Gaussian integral"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Fresnel integrals",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Dirichlet integral ∫ sin x / x",
+          "aliases": [
+            "Dirichlet integral"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Modulus squared equals z times conjugate",
+          "aliases": [
+            "z zbar",
+            "z times z bar"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Schwarz integral formula",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Mittag-Leffler expansion of π cot πz",
+          "aliases": [
+            "partial fractions of cot"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a property or term that applies to complex functions or maps",
+      "answers": [
+        {
+          "text": "Holomorphic",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Analytic",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Entire",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Meromorphic",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Conformal",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Harmonic",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Biholomorphic",
+          "aliases": [
+            "conformal equivalence"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Injective",
+          "aliases": [
+            "univalent",
+            "one-to-one"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Bounded",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Continuous",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Complex differentiable",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Real differentiable",
+          "aliases": [
+            "R-differentiable"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Angle-preserving",
+          "aliases": [
+            "preserves angles"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Open map",
+          "aliases": [
+            "open mapping"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Harmonic conjugate",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Primitive",
+          "aliases": [
+            "antiderivative"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Proper map",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Locally injective",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Branch",
+          "aliases": [
+            "branch of a function"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Periodic",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Doubly periodic",
+          "aliases": [
+            "elliptic function"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Uniformly continuous",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Normal family",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Smooth",
+          "aliases": [
+            "infinitely differentiable"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Jacobian",
+          "aliases": [
+            "Jacobian determinant"
+          ],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a special function that is studied with complex-analytic methods",
+      "answers": [
+        {
+          "text": "Gamma function Γ(z)",
+          "aliases": [
+            "gamma function",
+            "Gamma"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Riemann zeta function ζ(s)",
+          "aliases": [
+            "zeta function",
+            "Riemann zeta",
+            "zeta"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Beta function",
+          "aliases": [
+            "Euler beta function"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Bessel functions",
+          "aliases": [
+            "Bessel function"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Airy function",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Error function erf",
+          "aliases": [
+            "erf",
+            "error function"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Weierstrass ℘-function",
+          "aliases": [
+            "Weierstrass p-function",
+            "Weierstrass elliptic function",
+            "wp function"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Elliptic functions",
+          "aliases": [
+            "elliptic function"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Jacobi theta function",
+          "aliases": [
+            "theta function"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Lambert W function",
+          "aliases": [
+            "Lambert W"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Polylogarithm",
+          "aliases": [
+            "dilogarithm"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Hypergeometric function",
+          "aliases": [
+            "hypergeometric"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Digamma function",
+          "aliases": [
+            "digamma",
+            "psi function"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Legendre functions",
+          "aliases": [
+            "Legendre polynomials"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Dirichlet L-functions",
+          "aliases": [
+            "L-function"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Modular forms",
+          "aliases": [
+            "modular form"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Dedekind eta function",
+          "aliases": [
+            "eta function"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "j-invariant",
+          "aliases": [
+            "Klein j-function",
+            "j-function"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Exponential integral Ei",
+          "aliases": [
+            "exponential integral"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Fresnel integrals",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Sine integral Si",
+          "aliases": [
+            "sine integral"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Hurwitz zeta function",
+          "aliases": [
+            "Hurwitz zeta"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Exponential function",
+          "aliases": [
+            "exponential"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Eisenstein series",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Jacobi elliptic functions",
+          "aliases": [
+            "sn cn dn"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Logarithm",
+          "aliases": [
+            "complex logarithm"
+          ],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a function with an essential singularity at z = 0",
+      "answers": [
+        {
+          "text": "e^(1/z)",
+          "aliases": [
+            "exp(1/z)",
+            "e to the 1 over z"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "sin(1/z)",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "cos(1/z)",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "e^(±1/z²)",
+          "aliases": [
+            "exp(-1/z^2)"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "z³ e^(1/z)",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "z e^(1/z)",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "sinh(1/z)",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "cosh(1/z)",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "e^(1/z) + 1/z",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "sin(1/z)/z",
+          "aliases": [
+            "sin(1/z) over z"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "1/z · cos(1/z)",
+          "aliases": [
+            "cos(1/z)/z"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "e^(1/z) − 1",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "e^(e^(1/z))",
+          "aliases": [
+            "exp(exp(1/z))"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Any nonpolynomial entire function of 1/z",
+          "aliases": [
+            "entire function of 1/z"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "sin(1/z²)",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    }
+  ]
+}

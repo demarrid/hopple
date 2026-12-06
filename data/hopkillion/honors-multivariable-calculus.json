@@ -1,0 +1,2222 @@
+{
+  "course": {
+    "id": "honors-multivariable-calculus",
+    "code": "AS.110.211",
+    "name": "Honors Multivariable Calculus",
+    "year": "2024-2025",
+    "department": "Mathematics"
+  },
+  "questions": [
+    {
+      "prompt": "Name a major theorem of multivariable or vector calculus",
+      "answers": [
+        {
+          "text": "Green's theorem",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Stokes's theorem",
+          "aliases": [
+            "Stokes theorem",
+            "Kelvin-Stokes theorem"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Divergence theorem",
+          "aliases": [
+            "Gauss's theorem",
+            "Gauss theorem",
+            "Gauss-Ostrogradsky theorem"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Generalized Stokes's theorem",
+          "aliases": [
+            "generalized Stokes theorem",
+            "Stokes theorem for forms"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Fundamental theorem of line integrals",
+          "aliases": [
+            "gradient theorem",
+            "fundamental theorem for line integrals"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Fubini's theorem",
+          "aliases": [
+            "Fubini"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Clairaut's theorem",
+          "aliases": [
+            "Schwarz's theorem",
+            "equality of mixed partials",
+            "symmetry of second derivatives"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Implicit function theorem",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Inverse function theorem",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Taylor's theorem",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Extreme value theorem",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Change of variables theorem",
+          "aliases": [
+            "change of variables formula"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Lagrange multiplier theorem",
+          "aliases": [
+            "Lagrange multipliers"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Chain rule",
+          "aliases": [
+            "multivariable chain rule"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Mean value theorem",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Poincaré lemma",
+          "aliases": [
+            "Poincare lemma"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Second derivative test",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Cauchy-Schwarz inequality",
+          "aliases": [
+            "Cauchy Schwarz"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Helmholtz decomposition",
+          "aliases": [
+            "fundamental theorem of vector calculus"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Differentiability theorem",
+          "aliases": [
+            "continuous partials imply differentiable"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Kepler's laws",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a coordinate system",
+      "answers": [
+        {
+          "text": "Cartesian",
+          "aliases": [
+            "rectangular coordinates",
+            "Cartesian coordinates"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Polar",
+          "aliases": [
+            "polar coordinates"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Cylindrical",
+          "aliases": [
+            "cylindrical coordinates"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Spherical",
+          "aliases": [
+            "spherical coordinates"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Parabolic coordinates",
+          "aliases": [
+            "parabolic"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Elliptic coordinates",
+          "aliases": [
+            "elliptical coordinates"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Ellipsoidal coordinates",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Toroidal coordinates",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Bipolar coordinates",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Prolate spheroidal coordinates",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Oblate spheroidal coordinates",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Parabolic cylindrical coordinates",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Elliptic cylindrical coordinates",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Log-polar coordinates",
+          "aliases": [
+            "log polar"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Curvilinear coordinates",
+          "aliases": [
+            "curvilinear"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Barycentric coordinates",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Homogeneous coordinates",
+          "aliases": [
+            "projective coordinates"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Hyperspherical coordinates",
+          "aliases": [
+            "n-spherical coordinates"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Bispherical coordinates",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Elliptic polar coordinates",
+          "aliases": [
+            "generalized polar coordinates"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a quadric surface",
+      "answers": [
+        {
+          "text": "Sphere",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Ellipsoid",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Elliptic paraboloid",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Hyperbolic paraboloid",
+          "aliases": [
+            "saddle",
+            "saddle surface"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Hyperboloid of one sheet",
+          "aliases": [
+            "one-sheeted hyperboloid"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Hyperboloid of two sheets",
+          "aliases": [
+            "two-sheeted hyperboloid"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Cone",
+          "aliases": [
+            "elliptic cone",
+            "double cone"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Circular cone",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Cylinder",
+          "aliases": [
+            "elliptic cylinder"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Circular cylinder",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Parabolic cylinder",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Hyperbolic cylinder",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Paraboloid",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Circular paraboloid",
+          "aliases": [
+            "paraboloid of revolution"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Hyperboloid",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Spheroid",
+          "aliases": [
+            "oblate spheroid",
+            "prolate spheroid"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a differential operator or derivative-type operation on scalar or vector fields",
+      "answers": [
+        {
+          "text": "Gradient",
+          "aliases": [
+            "grad"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Divergence",
+          "aliases": [
+            "div"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Curl",
+          "aliases": [
+            "rot",
+            "rotor"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Laplacian",
+          "aliases": [
+            "Laplace operator"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Del",
+          "aliases": [
+            "nabla"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Directional derivative",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Partial derivative",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Total derivative",
+          "aliases": [
+            "derivative matrix",
+            "differential"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Jacobian matrix",
+          "aliases": [
+            "Jacobian"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Hessian",
+          "aliases": [
+            "Hessian matrix"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Exterior derivative",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Second partial derivative",
+          "aliases": [
+            "mixed partial derivative"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Vector Laplacian",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Convective derivative",
+          "aliases": [
+            "material derivative"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Normal derivative",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Covariant derivative",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Lie derivative",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a concept from the differential geometry of space curves",
+      "answers": [
+        {
+          "text": "Arclength",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Curvature",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Torsion",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Unit tangent vector",
+          "aliases": [
+            "tangent vector"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Principal normal vector",
+          "aliases": [
+            "unit normal vector",
+            "normal vector"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Binormal vector",
+          "aliases": [
+            "binormal"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Frenet-Serret formulas",
+          "aliases": [
+            "Frenet formulas",
+            "Frenet frame",
+            "TNB frame"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Osculating plane",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Osculating circle",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Normal plane",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Rectifying plane",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Speed",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Velocity",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Acceleration",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Tangential component of acceleration",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Normal component of acceleration",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Arclength parametrization",
+          "aliases": [
+            "unit speed parametrization",
+            "arc length parameterization"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Radius of curvature",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Evolute",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Center of curvature",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Reparametrization",
+          "aliases": [],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a famous parametrized plane or space curve",
+      "answers": [
+        {
+          "text": "Helix",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Circle",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Cycloid",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Ellipse",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Line",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Parabola",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Cardioid",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Astroid",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Lemniscate",
+          "aliases": [
+            "lemniscate of Bernoulli"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Rose curve",
+          "aliases": [
+            "rose"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Archimedean spiral",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Logarithmic spiral",
+          "aliases": [
+            "equiangular spiral"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Twisted cubic",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Trefoil knot",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Epicycloid",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hypocycloid",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Folium of Descartes",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Limaçon",
+          "aliases": [
+            "limacon"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Catenary",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Tractrix",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Lissajous curve",
+          "aliases": [
+            "Lissajous figure"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Involute of a circle",
+          "aliases": [
+            "involute"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Viviani's curve",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hyperbola",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Deltoid",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Conical helix",
+          "aliases": [
+            "conical spiral"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a surface you might parametrize that is NOT a quadric surface",
+      "answers": [
+        {
+          "text": "Torus",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Möbius strip",
+          "aliases": [
+            "Mobius strip",
+            "Mobius band"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Plane",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Helicoid",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Graph of a function",
+          "aliases": [
+            "graph z = f(x, y)"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Surface of revolution",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Disk",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Catenoid",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Klein bottle",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Annulus",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Triangle",
+          "aliases": [
+            "triangular region"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Cube surface",
+          "aliases": [
+            "surface of a cube"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Tetrahedron surface",
+          "aliases": [
+            "surface of a tetrahedron"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Enneper's surface",
+          "aliases": [
+            "Enneper surface"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Boy's surface",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Pseudosphere",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Dini's surface",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Scherk surface",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Whitney umbrella",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Monkey saddle",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Square",
+          "aliases": [
+            "rectangle"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a term or tool used when finding extrema of multivariable functions",
+      "answers": [
+        {
+          "text": "Lagrange multipliers",
+          "aliases": [
+            "Lagrange multiplier"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Critical point",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Second derivative test",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Hessian",
+          "aliases": [
+            "Hessian matrix"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Saddle point",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Local maximum",
+          "aliases": [
+            "local max",
+            "relative maximum"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Local minimum",
+          "aliases": [
+            "local min",
+            "relative minimum"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Global maximum",
+          "aliases": [
+            "absolute maximum"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Global minimum",
+          "aliases": [
+            "absolute minimum"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Gradient equals zero",
+          "aliases": [
+            "gradient is zero"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Extreme value theorem",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Constraint",
+          "aliases": [
+            "constrained optimization"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Boundary check",
+          "aliases": [
+            "check the boundary"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Determinant of the Hessian",
+          "aliases": [
+            "discriminant",
+            "D = fxx fyy - fxy^2"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Eigenvalues of the Hessian",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Positive definite",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Negative definite",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Indefinite",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Sylvester's criterion",
+          "aliases": [
+            "leading principal minors"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Taylor polynomial",
+          "aliases": [
+            "second-order Taylor expansion"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Bordered Hessian",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Compact domain",
+          "aliases": [
+            "closed and bounded region"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Degenerate critical point",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a property a vector field can have",
+      "answers": [
+        {
+          "text": "Conservative",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Irrotational",
+          "aliases": [
+            "curl-free",
+            "zero curl"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Incompressible",
+          "aliases": [
+            "divergence-free",
+            "solenoidal",
+            "zero divergence"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Gradient field",
+          "aliases": [
+            "gradient vector field"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Path-independent",
+          "aliases": [
+            "path independence"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Has a potential function",
+          "aliases": [
+            "potential function"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Smooth",
+          "aliases": [
+            "C1",
+            "continuously differentiable"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Continuous",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Radial",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Central force field",
+          "aliases": [
+            "central"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Constant",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Inverse-square",
+          "aliases": [
+            "inverse square law"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Exact",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Closed",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Unit",
+          "aliases": [
+            "unit vector field"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Tangent to a surface",
+          "aliases": [
+            "tangential"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Normal to a surface",
+          "aliases": [
+            "normal"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Lipschitz",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Complete",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a type of integral computed in this course",
+      "answers": [
+        {
+          "text": "Double integral",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Triple integral",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Line integral",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Surface integral",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Flux integral",
+          "aliases": [
+            "vector surface integral"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Scalar line integral",
+          "aliases": [
+            "path integral",
+            "line integral of a scalar field"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Vector line integral",
+          "aliases": [
+            "work integral",
+            "line integral of a vector field"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Scalar surface integral",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Iterated integral",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Improper integral",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Riemann integral",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Integral of a differential form",
+          "aliases": [
+            "integral of a k-form"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Circulation",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Volume integral",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Area integral",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Multiple integral",
+          "aliases": [
+            "n-fold integral"
+          ],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a quantity you can compute with a multivariable integral",
+      "answers": [
+        {
+          "text": "Area",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Volume",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Mass",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Center of mass",
+          "aliases": [
+            "centroid"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Moment of inertia",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Average value",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Work",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Flux",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Circulation",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Arclength",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Surface area",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Probability",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Total charge",
+          "aliases": [
+            "charge"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "First moment",
+          "aliases": [
+            "moments"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Hypervolume",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Gravitational potential",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Electric flux",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Total heat",
+          "aliases": [
+            "heat energy"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Center of gravity",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a concept from the differential forms chapter",
+      "answers": [
+        {
+          "text": "Differential form",
+          "aliases": [
+            "form"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "0-form",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "1-form",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "2-form",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "3-form",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "k-form",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Wedge product",
+          "aliases": [
+            "exterior product"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Exterior derivative",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Closed form",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Exact form",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Pullback",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Orientation",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Manifold",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Manifold with boundary",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Boundary",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Generalized Stokes's theorem",
+          "aliases": [
+            "generalized Stokes theorem"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Poincaré lemma",
+          "aliases": [
+            "Poincare lemma"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Volume form",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Alternating",
+          "aliases": [
+            "antisymmetric"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Hodge star",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Tangent space",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Parametrized manifold",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Basic forms",
+          "aliases": [
+            "dx"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a property or fact about the cross product",
+      "answers": [
+        {
+          "text": "Perpendicular to both vectors",
+          "aliases": [
+            "orthogonal to both vectors"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Anticommutative",
+          "aliases": [
+            "a × b = −(b × a)"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Magnitude equals area of a parallelogram",
+          "aliases": [
+            "parallelogram area"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Right-hand rule",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Magnitude is |a||b| sin θ",
+          "aliases": [
+            "|a||b| sin theta"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Zero iff vectors are parallel",
+          "aliases": [
+            "parallel vectors give zero"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "a × a = 0",
+          "aliases": [
+            "cross product of a vector with itself is zero"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Determinant formula",
+          "aliases": [
+            "computed by a determinant"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Distributive",
+          "aliases": [
+            "bilinear"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Not associative",
+          "aliases": [
+            "nonassociative"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Jacobi identity",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "i × j = k",
+          "aliases": [
+            "i cross j equals k"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Only defined in R3",
+          "aliases": [
+            "only in three dimensions"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Lagrange's identity",
+          "aliases": [
+            "Lagrange identity"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Triple product gives volume",
+          "aliases": [
+            "scalar triple product"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Normal vector to a plane",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a mathematician whose name is attached to a multivariable calculus result or concept",
+      "answers": [
+        {
+          "text": "Green",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Stokes",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Gauss",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Fubini",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Lagrange",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Jacobi",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Hesse",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Taylor",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Clairaut",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Schwarz",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Laplace",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Leibniz",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Newton",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Cauchy",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Kepler",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Frenet",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Serret",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Poincaré",
+          "aliases": [
+            "Poincare"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Cartan",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Euler",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Riemann",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Möbius",
+          "aliases": [
+            "Mobius"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Ostrogradsky",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Descartes",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Archimedes",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Cavalieri",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Maxwell",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Kelvin",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Helmholtz",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Darboux",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a concept about limits, continuity, or differentiability in several variables",
+      "answers": [
+        {
+          "text": "Limit",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Epsilon-delta definition",
+          "aliases": [
+            "epsilon delta"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Limit along different paths",
+          "aliases": [
+            "path test",
+            "two-path test"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Polar coordinates trick",
+          "aliases": [
+            "polar substitution"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Squeeze theorem",
+          "aliases": [
+            "sandwich theorem"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Continuity",
+          "aliases": [
+            "continuous"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Partial derivative",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Differentiable",
+          "aliases": [
+            "differentiability"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Tangent plane",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Linear approximation",
+          "aliases": [
+            "linearization"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Total derivative",
+          "aliases": [
+            "derivative matrix"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Jacobian matrix",
+          "aliases": [
+            "Jacobian"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "C1",
+          "aliases": [
+            "continuously differentiable"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Directional derivative",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Gradient",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Chain rule",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Mixed partials",
+          "aliases": [
+            "Clairaut's theorem"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Open ball",
+          "aliases": [
+            "ball"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Open set",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Closed set",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Boundary point",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Interior point",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Accumulation point",
+          "aliases": [
+            "limit point"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Neighborhood",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Bounded set",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Compact set",
+          "aliases": [
+            "compact"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a physics law or equation that vector calculus helps state",
+      "answers": [
+        {
+          "text": "Maxwell's equations",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Gauss's law",
+          "aliases": [
+            "Gauss law"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Ampère's law",
+          "aliases": [
+            "Ampere's law"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Faraday's law",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Newton's second law",
+          "aliases": [
+            "F = ma"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Newton's law of gravitation",
+          "aliases": [
+            "inverse-square law of gravity"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Kepler's laws",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Coulomb's law",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Heat equation",
+          "aliases": [
+            "diffusion equation"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Laplace's equation",
+          "aliases": [
+            "Laplace equation"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Poisson's equation",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Wave equation",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Continuity equation",
+          "aliases": [
+            "conservation of mass"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Conservation of energy",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Gauss's law for magnetism",
+          "aliases": [
+            "no magnetic monopoles"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Archimedes' principle",
+          "aliases": [
+            "buoyancy"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Navier-Stokes equations",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Euler equations",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Fourier's law",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Biot-Savart law",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Lorentz force law",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Bernoulli's principle",
+          "aliases": [
+            "Bernoulli's equation"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a vector or matrix concept from the opening review chapter",
+      "answers": [
+        {
+          "text": "Dot product",
+          "aliases": [
+            "inner product",
+            "scalar product"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Cross product",
+          "aliases": [
+            "vector product"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Scalar triple product",
+          "aliases": [
+            "triple product"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Vector triple product",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Projection",
+          "aliases": [
+            "vector projection"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Norm",
+          "aliases": [
+            "length",
+            "magnitude"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Unit vector",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Angle between vectors",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Orthogonal",
+          "aliases": [
+            "perpendicular"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Parallel",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Linear combination",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Standard basis vectors",
+          "aliases": [
+            "i j k"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Matrix multiplication",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Determinant",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Equation of a plane",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Equation of a line",
+          "aliases": [
+            "parametric line"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Distance from a point to a plane",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Cauchy-Schwarz inequality",
+          "aliases": [
+            "Cauchy Schwarz"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Triangle inequality",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Vector addition",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Scalar multiplication",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Transpose",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Inverse matrix",
+          "aliases": [
+            "matrix inverse"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Normal vector",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    }
+  ]
+}

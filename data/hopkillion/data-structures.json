@@ -1,0 +1,2824 @@
+{
+  "course": {
+    "id": "data-structures",
+    "code": "EN.601.226",
+    "name": "Data Structures",
+    "year": "2025-2026",
+    "department": "Computer Science"
+  },
+  "questions": [
+    {
+      "prompt": "Name a data structure",
+      "answers": [
+        {
+          "text": "Array",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Linked list",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Doubly linked list",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Stack",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Queue",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Deque",
+          "aliases": [
+            "double-ended queue"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Priority queue",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Binary heap",
+          "aliases": [
+            "heap"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Hash table",
+          "aliases": [
+            "hash map"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Binary search tree",
+          "aliases": [
+            "BST"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "AVL tree",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Red-black tree",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Treap",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Splay tree",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "2-3 tree",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "2-3-4 tree",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "B-tree",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Skip list",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Trie",
+          "aliases": [
+            "prefix tree"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Graph",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Adjacency list",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Adjacency matrix",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Set",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Map",
+          "aliases": [
+            "dictionary",
+            "associative array"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Dynamic array",
+          "aliases": [
+            "ArrayList",
+            "resizable array"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Circular buffer",
+          "aliases": [
+            "ring buffer"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Union-find",
+          "aliases": [
+            "disjoint set",
+            "disjoint-set forest"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Segment tree",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Fenwick tree",
+          "aliases": [
+            "binary indexed tree"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Bloom filter",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Tree",
+          "aliases": [
+            "binary tree"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Sparse matrix",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Bit set",
+          "aliases": [
+            "bit vector",
+            "bitmap"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Rope",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Suffix tree",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Suffix array",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Quadtree",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "k-d tree",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a self-balancing (or otherwise balanced) search tree",
+      "answers": [
+        {
+          "text": "AVL tree",
+          "aliases": [
+            "AVL"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Red-black tree",
+          "aliases": [
+            "red black"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Treap",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Splay tree",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "2-3 tree",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "2-3-4 tree",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "B-tree",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "B plus tree",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "AA tree",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Scapegoat tree",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Weight-balanced tree",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Left-leaning red-black tree",
+          "aliases": [
+            "LLRB"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Tango tree",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "WAVL tree",
+          "aliases": [
+            "weak AVL tree"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Zip tree",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Randomized binary search tree",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a sorting algorithm",
+      "answers": [
+        {
+          "text": "Bubble sort",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Insertion sort",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Selection sort",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Merge sort",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Quicksort",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Heapsort",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Counting sort",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Radix sort",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Bucket sort",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Shell sort",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Timsort",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Tree sort",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Cocktail shaker sort",
+          "aliases": [
+            "cocktail sort",
+            "bidirectional bubble sort"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Gnome sort",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Comb sort",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Bogosort",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Introsort",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Pancake sort",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Cycle sort",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Odd-even sort",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Bitonic sort",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Stooge sort",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Smoothsort",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Patience sort",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Strand sort",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Library sort",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Pigeonhole sort",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Sleep sort",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a hash table concept or collision-resolution technique",
+      "answers": [
+        {
+          "text": "Separate chaining",
+          "aliases": [
+            "chaining"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Open addressing",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Linear probing",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Quadratic probing",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Double hashing",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Cuckoo hashing",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Robin Hood hashing",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hopscotch hashing",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Coalesced hashing",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Rehashing",
+          "aliases": [
+            "resizing"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Load factor",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Tombstone",
+          "aliases": [
+            "lazy deletion"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Perfect hashing",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Universal hashing",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hash function",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Bucket",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Primary clustering",
+          "aliases": [
+            "clustering"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Secondary clustering",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Collision",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "hashCode",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Prime table size",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Consistent hashing",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a class or interface from Java's collections framework or java.util",
+      "answers": [
+        {
+          "text": "ArrayList",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "LinkedList",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "HashMap",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "TreeMap",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "LinkedHashMap",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "HashSet",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "TreeSet",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "LinkedHashSet",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "List",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Map",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Set",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Queue",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Deque",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "ArrayDeque",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "PriorityQueue",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Stack",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Vector",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Iterator",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Iterable",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Collection",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Collections",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Arrays",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Comparator",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Comparable",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Scanner",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Random",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Optional",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hashtable",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "SortedMap",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "NavigableMap",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "SortedSet",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "ListIterator",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Objects",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "BitSet",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "EnumMap",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "StringTokenizer",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "UUID",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a graph algorithm",
+      "answers": [
+        {
+          "text": "Breadth-first search",
+          "aliases": [
+            "BFS"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Depth-first search",
+          "aliases": [
+            "DFS"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Dijkstra's algorithm",
+          "aliases": [
+            "Dijkstra"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Bellman-Ford",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Floyd-Warshall",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Prim's algorithm",
+          "aliases": [
+            "Prim"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Kruskal's algorithm",
+          "aliases": [
+            "Kruskal"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Topological sort",
+          "aliases": [
+            "topological sorting"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "A* search",
+          "aliases": [
+            "A star"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Johnson's algorithm",
+          "aliases": [
+            "Johnson"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Kosaraju's algorithm",
+          "aliases": [
+            "Kosaraju"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Tarjan's algorithm",
+          "aliases": [
+            "Tarjan"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Borůvka's algorithm",
+          "aliases": [
+            "Boruvka"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Ford-Fulkerson",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Edmonds-Karp",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Kahn's algorithm",
+          "aliases": [
+            "Kahn"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Hierholzer's algorithm",
+          "aliases": [
+            "Hierholzer"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Hopcroft-Karp",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Cycle detection",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Bidirectional search",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a Big-O complexity class",
+      "answers": [
+        {
+          "text": "O(1)",
+          "aliases": [
+            "constant",
+            "constant time"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "O(log n)",
+          "aliases": [
+            "logarithmic",
+            "log n"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "O(n)",
+          "aliases": [
+            "linear",
+            "linear time"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "O(n log n)",
+          "aliases": [
+            "linearithmic",
+            "n log n"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "O(n^2)",
+          "aliases": [
+            "quadratic",
+            "n squared"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "O(n^3)",
+          "aliases": [
+            "cubic",
+            "n cubed"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "O(2^n)",
+          "aliases": [
+            "exponential"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Factorial",
+          "aliases": [
+            "O(n factorial)",
+            "n factorial"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "O(sqrt n)",
+          "aliases": [
+            "square root"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "O(log log n)",
+          "aliases": [
+            "log log n"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "O(n^k)",
+          "aliases": [
+            "polynomial"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Inverse Ackermann",
+          "aliases": [
+            "O(alpha(n))",
+            "alpha of n"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Iterated logarithm",
+          "aliases": [
+            "log star",
+            "O(log star n)"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "O(n^n)",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "O(n log^2 n)",
+          "aliases": [
+            "n log squared n"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "O(n + m)",
+          "aliases": [
+            "O(V + E)"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a Java keyword",
+      "answers": [
+        {
+          "text": "class",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "public",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "private",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "protected",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "static",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "final",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "abstract",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "interface",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "extends",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "implements",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "new",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "this",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "super",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "return",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "void",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "int",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "boolean",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "null",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "true",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "false",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "throw",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "throws",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "try",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "catch",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "finally",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "import",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "package",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "instanceof",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "enum",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "synchronized",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "volatile",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "transient",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "native",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "strictfp",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "assert",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "switch",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "case",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "default",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "break",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "continue",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "do",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "while",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "for",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "if",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "else",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "char",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "byte",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "short",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "long",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "float",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "double",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "var",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "record",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "goto",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "const",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "yield",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a term describing binary trees or their nodes",
+      "answers": [
+        {
+          "text": "Root",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Leaf",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Internal node",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Parent",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Child",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Sibling",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Ancestor",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Descendant",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Subtree",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Height",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Depth",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Level",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Full binary tree",
+          "aliases": [
+            "full"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Complete binary tree",
+          "aliases": [
+            "complete"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Perfect binary tree",
+          "aliases": [
+            "perfect"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Balanced",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Degenerate",
+          "aliases": [
+            "skewed"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Balance factor",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Left child",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Right child",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Edge",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Path",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Size",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Order property",
+          "aliases": [
+            "BST property"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Heap property",
+          "aliases": [
+            "heap order"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Rotation",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Null link",
+          "aliases": [
+            "external node"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "In-order successor",
+          "aliases": [
+            "successor"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "In-order predecessor",
+          "aliases": [
+            "predecessor"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a tree rotation or rebalancing case",
+      "answers": [
+        {
+          "text": "Left rotation",
+          "aliases": [
+            "rotate left"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Right rotation",
+          "aliases": [
+            "rotate right"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Left-right rotation",
+          "aliases": [
+            "left right"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Right-left rotation",
+          "aliases": [
+            "right left"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Single rotation",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Double rotation",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Left-left case",
+          "aliases": [
+            "LL"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Right-right case",
+          "aliases": [
+            "RR"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Left-right case",
+          "aliases": [
+            "LR"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Right-left case",
+          "aliases": [
+            "RL"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Zig",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Zig-zig",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Zig-zag",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Splaying",
+          "aliases": [
+            "splay"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Color flip",
+          "aliases": [
+            "recoloring"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Split (2-3-4 tree)",
+          "aliases": [
+            "node split",
+            "split"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Merge",
+          "aliases": [
+            "fusion"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Priority rotation (treap)",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a JUnit assertion or annotation",
+      "answers": [
+        {
+          "text": "assertEquals",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "assertNotEquals",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "assertTrue",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "assertFalse",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "assertNull",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "assertNotNull",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "assertThrows",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "assertSame",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "assertNotSame",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "assertArrayEquals",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "assertAll",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "assertDoesNotThrow",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "assertIterableEquals",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "assertTimeout",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "fail",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "@Test",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "@BeforeEach",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "@AfterEach",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "@BeforeAll",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "@AfterAll",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "@Disabled",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "@DisplayName",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "@ParameterizedTest",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "@RepeatedTest",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "@Nested",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "@Tag",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a Java exception or error class (built-in or from course starter code)",
+      "answers": [
+        {
+          "text": "NullPointerException",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "ArrayIndexOutOfBoundsException",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "IndexOutOfBoundsException",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "IllegalArgumentException",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "IllegalStateException",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "ClassCastException",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "ArithmeticException",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "NumberFormatException",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "ConcurrentModificationException",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "UnsupportedOperationException",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "NoSuchElementException",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "StackOverflowError",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "OutOfMemoryError",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "IOException",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "FileNotFoundException",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "RuntimeException",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Exception",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Throwable",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "StringIndexOutOfBoundsException",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "InterruptedException",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "CloneNotSupportedException",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "EmptyStackException",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "InputMismatchException",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "NegativeArraySizeException",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "ClassNotFoundException",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "EmptyException",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "PositionException",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "InsertionException",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "RemovalException",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "LengthException",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "IndexException",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Error",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a way to implement a priority queue",
+      "answers": [
+        {
+          "text": "Binary heap",
+          "aliases": [
+            "heap"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Min-heap",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Max-heap",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Binomial heap",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Fibonacci heap",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Pairing heap",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Leftist heap",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Skew heap",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "d-ary heap",
+          "aliases": [
+            "k-ary heap"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Sorted array",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Unsorted array",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Sorted linked list",
+          "aliases": [
+            "sorted list"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Unsorted linked list",
+          "aliases": [
+            "unsorted list"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Binary search tree",
+          "aliases": [
+            "BST"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Balanced BST",
+          "aliases": [
+            "AVL tree"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Van Emde Boas tree",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Bucket queue",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Soft heap",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Radix heap",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Brodal queue",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a graph term",
+      "answers": [
+        {
+          "text": "Vertex",
+          "aliases": [
+            "node"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Edge",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Directed graph",
+          "aliases": [
+            "directed",
+            "digraph"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Undirected graph",
+          "aliases": [
+            "undirected"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Weighted graph",
+          "aliases": [
+            "weighted",
+            "weight"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Path",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Cycle",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "DAG",
+          "aliases": [
+            "directed acyclic graph"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Connected",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Strongly connected",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Connected component",
+          "aliases": [
+            "component"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Degree",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "In-degree",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Out-degree",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Adjacent",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Neighbor",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Sparse",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Dense",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Tree",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Forest",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Spanning tree",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Self-loop",
+          "aliases": [
+            "loop"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Multigraph",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Bipartite",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Complete graph",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Simple graph",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Incident",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Source",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Sink",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Adjacency list",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Adjacency matrix",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Acyclic",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a list implementation or linked-list variation",
+      "answers": [
+        {
+          "text": "Array list",
+          "aliases": [
+            "dynamic array"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Singly linked list",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Doubly linked list",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Circular linked list",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Skip list",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Sentinel nodes",
+          "aliases": [
+            "linked list with sentinels",
+            "dummy nodes"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Unrolled linked list",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "XOR linked list",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Self-organizing list",
+          "aliases": [
+            "move-to-front list"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Sorted list",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Gap buffer",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Rope",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Positional list",
+          "aliases": [
+            "position-based list"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Circular array",
+          "aliases": [
+            "circular buffer",
+            "ring buffer"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Fixed-size array",
+          "aliases": [
+            "static array"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Multilist",
+          "aliases": [
+            "multi-linked list"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a term or technique for analyzing running time",
+      "answers": [
+        {
+          "text": "Big-O",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Big-Omega",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Big-Theta",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Little-o",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Little-omega",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Amortized analysis",
+          "aliases": [
+            "amortized"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Worst case",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Best case",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Average case",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Expected running time",
+          "aliases": [
+            "expected time"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Recurrence relation",
+          "aliases": [
+            "recurrence"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Master theorem",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Accounting method",
+          "aliases": [
+            "banker's method"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Potential method",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Aggregate method",
+          "aliases": [
+            "aggregate analysis"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Array doubling",
+          "aliases": [
+            "doubling strategy"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Empirical analysis",
+          "aliases": [
+            "benchmarking"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "JMH",
+          "aliases": [
+            "Java Microbenchmark Harness"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Asymptotic analysis",
+          "aliases": [
+            "asymptotic"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Space complexity",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Time complexity",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Profiling",
+          "aliases": [
+            "profiler"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Counting operations",
+          "aliases": [
+            "operation counting"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Lower bound",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Upper bound",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a method of Java's Object or String class",
+      "answers": [
+        {
+          "text": "equals",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "hashCode",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "toString",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "getClass",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "clone",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "finalize",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "wait",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "notify",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "notifyAll",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "compareTo",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "length",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "charAt",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "substring",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "indexOf",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "split",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "trim",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "toUpperCase",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "toLowerCase",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "contains",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "startsWith",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "endsWith",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "replace",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "isEmpty",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "concat",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "equalsIgnoreCase",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "format",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "valueOf",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "join",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "strip",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "chars",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "toCharArray",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "matches",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "lastIndexOf",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "repeat",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "compareToIgnoreCase",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "intern",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "isBlank",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name an object-oriented or Java language concept used to build data structures",
+      "answers": [
+        {
+          "text": "Interface",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Inheritance",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Encapsulation",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Polymorphism",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Abstraction",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Abstract class",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Generics",
+          "aliases": [
+            "generic types"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Iterator",
+          "aliases": [
+            "iterator pattern"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Adapter pattern",
+          "aliases": [
+            "adapter"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Composition",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Information hiding",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Dynamic dispatch",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Overloading",
+          "aliases": [
+            "method overloading"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Overriding",
+          "aliases": [
+            "method overriding"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Type erasure",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Autoboxing",
+          "aliases": [
+            "boxing"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Nested class",
+          "aliases": [
+            "inner class",
+            "static nested class"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Exceptions",
+          "aliases": [
+            "exception handling"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Access modifiers",
+          "aliases": [
+            "public and private"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Constructor",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Bounded type parameter",
+          "aliases": [
+            "bounded generics"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Anonymous class",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Lambda expression",
+          "aliases": [
+            "lambda"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Factory method",
+          "aliases": [
+            "factory pattern"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Immutability",
+          "aliases": [
+            "immutable"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Garbage collection",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Comparable and Comparator",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    }
+  ]
+}

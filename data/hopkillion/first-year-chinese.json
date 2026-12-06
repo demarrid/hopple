@@ -1,0 +1,6750 @@
+{
+  "course": {
+    "id": "first-year-chinese",
+    "code": "AS.373.115",
+    "name": "First Year Chinese",
+    "year": "2026-2027",
+    "department": "Center for Language Education"
+  },
+  "questions": [
+    {
+      "prompt": "Name a Chinese measure word (classifier)",
+      "answers": [
+        {
+          "text": "个 (gè)",
+          "aliases": [
+            "个",
+            "gè",
+            "ge",
+            "個"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "本 (běn)",
+          "aliases": [
+            "本",
+            "běn",
+            "ben"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "张 (zhāng)",
+          "aliases": [
+            "张",
+            "zhāng",
+            "zhang",
+            "張"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "杯 (bēi)",
+          "aliases": [
+            "杯",
+            "bēi",
+            "bei"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "瓶 (píng)",
+          "aliases": [
+            "瓶",
+            "píng",
+            "ping"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "件 (jiàn)",
+          "aliases": [
+            "件",
+            "jiàn",
+            "jian"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "条 (tiáo)",
+          "aliases": [
+            "条",
+            "tiáo",
+            "tiao",
+            "條"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "双 (shuāng)",
+          "aliases": [
+            "双",
+            "shuāng",
+            "shuang",
+            "雙"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "位 (wèi)",
+          "aliases": [
+            "位",
+            "wèi",
+            "wei"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "口 (kǒu)",
+          "aliases": [
+            "口",
+            "kǒu",
+            "kou"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "块 (kuài)",
+          "aliases": [
+            "块",
+            "kuài",
+            "kuai",
+            "塊"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "节 (jié)",
+          "aliases": [
+            "节",
+            "jié",
+            "jie",
+            "節"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "门 (mén)",
+          "aliases": [
+            "门",
+            "mén",
+            "men",
+            "門"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "封 (fēng)",
+          "aliases": [
+            "封",
+            "fēng",
+            "feng"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "篇 (piān)",
+          "aliases": [
+            "篇",
+            "piān",
+            "pian"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "辆 (liàng)",
+          "aliases": [
+            "辆",
+            "liàng",
+            "liang",
+            "輛"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "只 (zhī)",
+          "aliases": [
+            "只",
+            "zhī",
+            "zhi",
+            "隻"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "支",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "套 (tào)",
+          "aliases": [
+            "套",
+            "tào",
+            "tao"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "次 (cì)",
+          "aliases": [
+            "次",
+            "cì",
+            "ci"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "份 (fèn)",
+          "aliases": [
+            "份",
+            "fèn"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "碗 (wǎn)",
+          "aliases": [
+            "碗",
+            "wǎn",
+            "wan"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "盘 (pán)",
+          "aliases": [
+            "盘",
+            "pán",
+            "pan",
+            "盤"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "把 (bǎ)",
+          "aliases": [
+            "把",
+            "bǎ",
+            "ba"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "种 (zhǒng)",
+          "aliases": [
+            "种",
+            "zhǒng",
+            "zhong",
+            "種"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "部 (bù)",
+          "aliases": [
+            "部",
+            "bù",
+            "bu"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "家 (jiā)",
+          "aliases": [
+            "家",
+            "jiā",
+            "jia"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "层 (céng)",
+          "aliases": [
+            "层",
+            "céng",
+            "ceng",
+            "層"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "斤 (jīn)",
+          "aliases": [
+            "斤",
+            "jīn",
+            "jin"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "毛 (máo)",
+          "aliases": [
+            "毛",
+            "máo",
+            "mao"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "分 (fēn)",
+          "aliases": [
+            "分",
+            "fēn",
+            "fen"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "元 (yuán)",
+          "aliases": [
+            "元",
+            "yuán",
+            "yuan"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "头 (tóu)",
+          "aliases": [
+            "头",
+            "tóu",
+            "tou",
+            "頭"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "片 (piàn)",
+          "aliases": [
+            "片",
+            "piàn"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "遍 (biàn)",
+          "aliases": [
+            "遍",
+            "biàn",
+            "bian"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "架 (jià)",
+          "aliases": [
+            "架",
+            "jià"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "台 (tái)",
+          "aliases": [
+            "台",
+            "tái",
+            "tai",
+            "臺"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "首 (shǒu)",
+          "aliases": [
+            "首",
+            "shǒu",
+            "shou"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "场 (chǎng)",
+          "aliases": [
+            "场",
+            "chǎng",
+            "chang",
+            "場"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "所 (suǒ)",
+          "aliases": [
+            "所",
+            "suǒ",
+            "suo"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a Chinese word for a family member or relative",
+      "answers": [
+        {
+          "text": "爸爸 (bàba)",
+          "aliases": [
+            "爸爸",
+            "bàba",
+            "baba"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "妈妈 (māma)",
+          "aliases": [
+            "妈妈",
+            "māma",
+            "mama",
+            "媽媽"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "哥哥 (gēge)",
+          "aliases": [
+            "哥哥",
+            "gēge",
+            "gege"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "姐姐 (jiějie)",
+          "aliases": [
+            "姐姐",
+            "jiějie",
+            "jiejie"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "弟弟 (dìdi)",
+          "aliases": [
+            "弟弟",
+            "dìdi",
+            "didi"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "妹妹 (mèimei)",
+          "aliases": [
+            "妹妹",
+            "mèimei",
+            "meimei"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "儿子 (érzi)",
+          "aliases": [
+            "儿子",
+            "érzi",
+            "erzi",
+            "兒子"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "女儿 (nǚ'ér)",
+          "aliases": [
+            "女儿",
+            "nǚ'ér",
+            "nu'er",
+            "nv'er",
+            "女兒"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "爷爷 (yéye)",
+          "aliases": [
+            "爷爷",
+            "yéye",
+            "yeye",
+            "爺爺"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "奶奶 (nǎinai)",
+          "aliases": [
+            "奶奶",
+            "nǎinai",
+            "nainai"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "外公 (wàigōng)",
+          "aliases": [
+            "外公",
+            "wàigōng",
+            "waigong"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "外婆 (wàipó)",
+          "aliases": [
+            "外婆",
+            "wàipó",
+            "waipo"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "姥姥 (lǎolao)",
+          "aliases": [
+            "姥姥",
+            "lǎolao",
+            "laolao"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "姥爷 (lǎoye)",
+          "aliases": [
+            "姥爷",
+            "lǎoye",
+            "laoye",
+            "姥爺"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "叔叔 (shūshu)",
+          "aliases": [
+            "叔叔",
+            "shūshu",
+            "shushu"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "阿姨 (āyí)",
+          "aliases": [
+            "阿姨",
+            "āyí",
+            "ayi"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "舅舅 (jiùjiu)",
+          "aliases": [
+            "舅舅",
+            "jiùjiu",
+            "jiujiu"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "姑姑 (gūgu)",
+          "aliases": [
+            "姑姑",
+            "gūgu",
+            "gugu"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "伯伯 (bóbo)",
+          "aliases": [
+            "伯伯",
+            "bóbo",
+            "bobo"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "父亲 (fùqīn)",
+          "aliases": [
+            "父亲",
+            "fùqīn",
+            "fuqin",
+            "父親"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "母亲 (mǔqīn)",
+          "aliases": [
+            "母亲",
+            "mǔqīn",
+            "muqin",
+            "母親"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "孩子 (háizi)",
+          "aliases": [
+            "孩子",
+            "háizi",
+            "haizi"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "丈夫 (zhàngfu)",
+          "aliases": [
+            "丈夫",
+            "zhàngfu",
+            "zhangfu"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "妻子 (qīzi)",
+          "aliases": [
+            "妻子",
+            "qīzi",
+            "qizi"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "太太 (tàitai)",
+          "aliases": [
+            "太太",
+            "tàitai",
+            "taitai"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "爱人 (àiren)",
+          "aliases": [
+            "爱人",
+            "àiren",
+            "airen",
+            "愛人"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "父母 (fùmǔ)",
+          "aliases": [
+            "父母",
+            "fùmǔ",
+            "fumu"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "兄弟姐妹 (xiōngdì jiěmèi)",
+          "aliases": [
+            "兄弟姐妹",
+            "xiōngdì jiěmèi",
+            "xiongdi jiemei"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "家人 (jiārén)",
+          "aliases": [
+            "家人",
+            "jiārén",
+            "jiaren"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "表哥 (biǎogē)",
+          "aliases": [
+            "表哥",
+            "biǎogē",
+            "biaoge"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "表姐 (biǎojiě)",
+          "aliases": [
+            "表姐",
+            "biǎojiě",
+            "biaojie"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "孙子 (sūnzi)",
+          "aliases": [
+            "孙子",
+            "sūnzi",
+            "sunzi",
+            "孫子"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "爸妈 (bàmā)",
+          "aliases": [
+            "爸妈",
+            "bàmā",
+            "bama",
+            "爸媽"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "大哥 (dàgē)",
+          "aliases": [
+            "大哥",
+            "dàgē",
+            "dage"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "大姐 (dàjiě)",
+          "aliases": [
+            "大姐",
+            "dàjiě",
+            "dajie"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a country in Chinese",
+      "answers": [
+        {
+          "text": "中国 (Zhōngguó)",
+          "aliases": [
+            "中国",
+            "Zhōngguó",
+            "Zhongguo",
+            "中國"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "美国 (Měiguó)",
+          "aliases": [
+            "美国",
+            "Měiguó",
+            "Meiguo",
+            "美國"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "英国 (Yīngguó)",
+          "aliases": [
+            "英国",
+            "Yīngguó",
+            "Yingguo",
+            "英國"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "法国 (Fǎguó)",
+          "aliases": [
+            "法国",
+            "Fǎguó",
+            "Faguo",
+            "法國"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "德国 (Déguó)",
+          "aliases": [
+            "德国",
+            "Déguó",
+            "Deguo",
+            "德國"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "日本 (Rìběn)",
+          "aliases": [
+            "日本",
+            "Rìběn",
+            "Riben"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "韩国 (Hánguó)",
+          "aliases": [
+            "韩国",
+            "Hánguó",
+            "Hanguo",
+            "韓國"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "加拿大 (Jiānádà)",
+          "aliases": [
+            "加拿大",
+            "Jiānádà",
+            "Jianada"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "俄罗斯 (Éluósī)",
+          "aliases": [
+            "俄罗斯",
+            "Éluósī",
+            "Eluosi",
+            "俄羅斯"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "意大利 (Yìdàlì)",
+          "aliases": [
+            "意大利",
+            "Yìdàlì",
+            "Yidali"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "西班牙 (Xībānyá)",
+          "aliases": [
+            "西班牙",
+            "Xībānyá",
+            "Xibanya"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "墨西哥 (Mòxīgē)",
+          "aliases": [
+            "墨西哥",
+            "Mòxīgē",
+            "Moxige"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "印度 (Yìndù)",
+          "aliases": [
+            "印度",
+            "Yìndù",
+            "Yindu"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "澳大利亚 (Àodàlìyà)",
+          "aliases": [
+            "澳大利亚",
+            "Àodàlìyà",
+            "Aodaliya",
+            "澳大利亞"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "巴西 (Bāxī)",
+          "aliases": [
+            "巴西",
+            "Bāxī",
+            "Baxi"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "越南 (Yuènán)",
+          "aliases": [
+            "越南",
+            "Yuènán",
+            "Yuenan"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "泰国 (Tàiguó)",
+          "aliases": [
+            "泰国",
+            "Tàiguó",
+            "Taiguo",
+            "泰國"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "新加坡 (Xīnjiāpō)",
+          "aliases": [
+            "新加坡",
+            "Xīnjiāpō",
+            "Xinjiapo"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "埃及 (Āijí)",
+          "aliases": [
+            "埃及",
+            "Āijí",
+            "Aiji"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "荷兰 (Hélán)",
+          "aliases": [
+            "荷兰",
+            "Hélán",
+            "Helan",
+            "荷蘭"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "瑞典 (Ruìdiǎn)",
+          "aliases": [
+            "瑞典",
+            "Ruìdiǎn",
+            "Ruidian"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "爱尔兰 (Ài'ěrlán)",
+          "aliases": [
+            "爱尔兰",
+            "Ài'ěrlán",
+            "Ai'erlan",
+            "愛爾蘭"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "葡萄牙 (Pútáoyá)",
+          "aliases": [
+            "葡萄牙",
+            "Pútáoyá",
+            "Putaoya"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "希腊 (Xīlà)",
+          "aliases": [
+            "希腊",
+            "Xīlà",
+            "Xila",
+            "希臘"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "以色列 (Yǐsèliè)",
+          "aliases": [
+            "以色列",
+            "Yǐsèliè",
+            "Yiselie"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "瑞士 (Ruìshì)",
+          "aliases": [
+            "瑞士",
+            "Ruìshì",
+            "Ruishi"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "新西兰 (Xīnxīlán)",
+          "aliases": [
+            "新西兰",
+            "Xīnxīlán",
+            "Xinxilan",
+            "新西蘭"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "阿根廷 (Āgēntíng)",
+          "aliases": [
+            "阿根廷",
+            "Āgēntíng",
+            "Agenting"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "马来西亚 (Mǎláixīyà)",
+          "aliases": [
+            "马来西亚",
+            "Mǎláixīyà",
+            "Malaixiya",
+            "馬來西亞"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "菲律宾 (Fēilǜbīn)",
+          "aliases": [
+            "菲律宾",
+            "Fēilǜbīn",
+            "Feilubin",
+            "Feilvbin",
+            "菲律賓"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "印度尼西亚 (Yìndùníxīyà)",
+          "aliases": [
+            "印度尼西亚",
+            "Yìndùníxīyà",
+            "Yindunixiya",
+            "印尼"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "土耳其 (Tǔ'ěrqí)",
+          "aliases": [
+            "土耳其",
+            "Tǔ'ěrqí",
+            "Tu'erqi"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "尼日利亚 (Nírìlìyà)",
+          "aliases": [
+            "尼日利亚",
+            "Nírìlìyà",
+            "Niriliya",
+            "尼日利亞"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "南非 (Nánfēi)",
+          "aliases": [
+            "南非",
+            "Nánfēi",
+            "Nanfei"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "波兰 (Bōlán)",
+          "aliases": [
+            "波兰",
+            "Bōlán",
+            "Bolan",
+            "波蘭"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "蒙古 (Měnggǔ)",
+          "aliases": [
+            "蒙古",
+            "Měnggǔ",
+            "Menggu"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a hobby or leisure activity in Chinese",
+      "answers": [
+        {
+          "text": "看电影 (kàn diànyǐng)",
+          "aliases": [
+            "看电影",
+            "kàn diànyǐng",
+            "kan dianying",
+            "看電影",
+            "电影"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "看书 (kàn shū)",
+          "aliases": [
+            "看书",
+            "kàn shū",
+            "kan shu",
+            "看書"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "听音乐 (tīng yīnyuè)",
+          "aliases": [
+            "听音乐",
+            "tīng yīnyuè",
+            "ting yinyue",
+            "聽音樂",
+            "音乐"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "唱歌 (chàng gē)",
+          "aliases": [
+            "唱歌",
+            "chàng gē",
+            "chang ge",
+            "唱卡拉OK"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "跳舞 (tiào wǔ)",
+          "aliases": [
+            "跳舞",
+            "tiào wǔ",
+            "tiao wu"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "打球 (dǎ qiú)",
+          "aliases": [
+            "打球",
+            "dǎ qiú",
+            "da qiu"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "打篮球 (dǎ lánqiú)",
+          "aliases": [
+            "打篮球",
+            "dǎ lánqiú",
+            "da lanqiu",
+            "打籃球",
+            "篮球"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "踢足球 (tī zúqiú)",
+          "aliases": [
+            "踢足球",
+            "tī zúqiú",
+            "ti zuqiu",
+            "足球"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "游泳 (yóuyǒng)",
+          "aliases": [
+            "游泳",
+            "yóuyǒng",
+            "youyong"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "看电视 (kàn diànshì)",
+          "aliases": [
+            "看电视",
+            "kàn diànshì",
+            "kan dianshi",
+            "看電視",
+            "电视"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "睡觉 (shuì jiào)",
+          "aliases": [
+            "睡觉",
+            "shuì jiào",
+            "shui jiao",
+            "睡覺"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "旅行 (lǚxíng)",
+          "aliases": [
+            "旅行",
+            "lǚxíng",
+            "luxing",
+            "lvxing",
+            "旅游",
+            "lǚyóu"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "打网球 (dǎ wǎngqiú)",
+          "aliases": [
+            "打网球",
+            "dǎ wǎngqiú",
+            "da wangqiu",
+            "打網球",
+            "网球"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "打排球 (dǎ páiqiú)",
+          "aliases": [
+            "打排球",
+            "dǎ páiqiú",
+            "da paiqiu",
+            "排球"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "打乒乓球 (dǎ pīngpāngqiú)",
+          "aliases": [
+            "打乒乓球",
+            "dǎ pīngpāngqiú",
+            "da pingpangqiu",
+            "乒乓球"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "滑冰 (huábīng)",
+          "aliases": [
+            "滑冰",
+            "huábīng",
+            "huabing"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "滑雪 (huáxuě)",
+          "aliases": [
+            "滑雪",
+            "huáxuě",
+            "huaxue"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "跑步 (pǎobù)",
+          "aliases": [
+            "跑步",
+            "pǎobù",
+            "paobu"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "上网 (shàngwǎng)",
+          "aliases": [
+            "上网",
+            "shàngwǎng",
+            "shangwang",
+            "上網"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "玩电脑游戏 (wán diànnǎo yóuxì)",
+          "aliases": [
+            "玩电脑游戏",
+            "wán diànnǎo yóuxì",
+            "wan diannao youxi",
+            "玩電腦遊戲",
+            "打游戏",
+            "玩游戏"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "画画儿 (huà huàr)",
+          "aliases": [
+            "画画儿",
+            "huà huàr",
+            "hua huar",
+            "畫畫兒",
+            "画画"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "聊天儿 (liáotiānr)",
+          "aliases": [
+            "聊天儿",
+            "liáotiānr",
+            "liaotianr",
+            "聊天",
+            "liáotiān"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "喝咖啡 (hē kāfēi)",
+          "aliases": [
+            "喝咖啡",
+            "hē kāfēi",
+            "he kafei"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "逛街 (guàngjiē)",
+          "aliases": [
+            "逛街",
+            "guàngjiē",
+            "guangjie"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "买东西 (mǎi dōngxi)",
+          "aliases": [
+            "买东西",
+            "mǎi dōngxi",
+            "mai dongxi",
+            "買東西"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "吃饭 (chī fàn)",
+          "aliases": [
+            "吃饭",
+            "chī fàn",
+            "chi fan",
+            "吃飯"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "做饭 (zuòfàn)",
+          "aliases": [
+            "做饭",
+            "zuòfàn",
+            "zuofan",
+            "做飯"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "弹钢琴 (tán gāngqín)",
+          "aliases": [
+            "弹钢琴",
+            "tán gāngqín",
+            "tan gangqin",
+            "彈鋼琴"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "写字 (xiě zì)",
+          "aliases": [
+            "写字",
+            "xiě zì",
+            "xie zi",
+            "寫字"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "打工 (dǎgōng)",
+          "aliases": [
+            "打工",
+            "dǎgōng",
+            "dagong"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "钓鱼 (diàoyú)",
+          "aliases": [
+            "钓鱼",
+            "diàoyú",
+            "diaoyu",
+            "釣魚"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "照相 (zhàoxiàng)",
+          "aliases": [
+            "照相",
+            "zhàoxiàng",
+            "zhaoxiang"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a drink in Chinese",
+      "answers": [
+        {
+          "text": "茶 (chá)",
+          "aliases": [
+            "茶",
+            "chá",
+            "cha"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "咖啡 (kāfēi)",
+          "aliases": [
+            "咖啡",
+            "kāfēi",
+            "kafei"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "水 (shuǐ)",
+          "aliases": [
+            "水",
+            "shuǐ",
+            "shui"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "可乐 (kělè)",
+          "aliases": [
+            "可乐",
+            "kělè",
+            "kele",
+            "可樂"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "啤酒 (píjiǔ)",
+          "aliases": [
+            "啤酒",
+            "píjiǔ",
+            "pijiu"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "酒 (jiǔ)",
+          "aliases": [
+            "酒",
+            "jiǔ",
+            "jiu"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "牛奶 (niúnǎi)",
+          "aliases": [
+            "牛奶",
+            "niúnǎi",
+            "niunai"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "果汁 (guǒzhī)",
+          "aliases": [
+            "果汁",
+            "guǒzhī",
+            "guozhi"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "汽水 (qìshuǐ)",
+          "aliases": [
+            "汽水",
+            "qìshuǐ",
+            "qishui"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "雪碧 (Xuěbì)",
+          "aliases": [
+            "雪碧",
+            "Xuěbì",
+            "Xuebi"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "绿茶 (lǜchá)",
+          "aliases": [
+            "绿茶",
+            "lǜchá",
+            "lucha",
+            "lvcha",
+            "綠茶"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "红茶 (hóngchá)",
+          "aliases": [
+            "红茶",
+            "hóngchá",
+            "hongcha",
+            "紅茶"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "矿泉水 (kuàngquánshuǐ)",
+          "aliases": [
+            "矿泉水",
+            "kuàngquánshuǐ",
+            "kuangquanshui",
+            "礦泉水"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "葡萄酒 (pútáojiǔ)",
+          "aliases": [
+            "葡萄酒",
+            "pútáojiǔ",
+            "putaojiu",
+            "红酒",
+            "hóngjiǔ"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "汤 (tāng)",
+          "aliases": [
+            "汤",
+            "tāng",
+            "tang",
+            "湯"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "豆浆 (dòujiāng)",
+          "aliases": [
+            "豆浆",
+            "dòujiāng",
+            "doujiang",
+            "豆漿"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "奶茶 (nǎichá)",
+          "aliases": [
+            "奶茶",
+            "nǎichá",
+            "naicha"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "白酒 (báijiǔ)",
+          "aliases": [
+            "白酒",
+            "báijiǔ",
+            "baijiu"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "酸奶 (suānnǎi)",
+          "aliases": [
+            "酸奶",
+            "suānnǎi",
+            "suannai"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "冰水 (bīngshuǐ)",
+          "aliases": [
+            "冰水",
+            "bīngshuǐ",
+            "bingshui"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "热水 (rèshuǐ)",
+          "aliases": [
+            "热水",
+            "rèshuǐ",
+            "reshui",
+            "熱水",
+            "开水"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "橙汁 (chéngzhī)",
+          "aliases": [
+            "橙汁",
+            "chéngzhī",
+            "chengzhi"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "花茶 (huāchá)",
+          "aliases": [
+            "花茶",
+            "huāchá",
+            "huacha"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "乌龙茶 (wūlóngchá)",
+          "aliases": [
+            "乌龙茶",
+            "wūlóngchá",
+            "wulongcha",
+            "烏龍茶"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name an article of clothing in Chinese",
+      "answers": [
+        {
+          "text": "衣服 (yīfu)",
+          "aliases": [
+            "衣服",
+            "yīfu",
+            "yifu"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "衬衫 (chènshān)",
+          "aliases": [
+            "衬衫",
+            "chènshān",
+            "chenshan",
+            "襯衫"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "裤子 (kùzi)",
+          "aliases": [
+            "裤子",
+            "kùzi",
+            "kuzi",
+            "褲子"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "鞋 (xié)",
+          "aliases": [
+            "鞋",
+            "xié",
+            "xie",
+            "鞋子"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "帽子 (màozi)",
+          "aliases": [
+            "帽子",
+            "màozi",
+            "maozi"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "裙子 (qúnzi)",
+          "aliases": [
+            "裙子",
+            "qúnzi",
+            "qunzi"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "外套 (wàitào)",
+          "aliases": [
+            "外套",
+            "wàitào",
+            "waitao"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "T恤衫 (T xùshān)",
+          "aliases": [
+            "T恤衫",
+            "T xùshān",
+            "T xushan",
+            "T恤",
+            "T xu"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "毛衣 (máoyī)",
+          "aliases": [
+            "毛衣",
+            "máoyī",
+            "maoyi"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "袜子 (wàzi)",
+          "aliases": [
+            "袜子",
+            "wàzi",
+            "wazi",
+            "襪子"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "大衣 (dàyī)",
+          "aliases": [
+            "大衣",
+            "dàyī",
+            "dayi"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "夹克 (jiākè)",
+          "aliases": [
+            "夹克",
+            "jiākè",
+            "jiake",
+            "夾克"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "牛仔裤 (niúzǎikù)",
+          "aliases": [
+            "牛仔裤",
+            "niúzǎikù",
+            "niuzaiku",
+            "牛仔褲"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "短裤 (duǎnkù)",
+          "aliases": [
+            "短裤",
+            "duǎnkù",
+            "duanku",
+            "短褲"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "西装 (xīzhuāng)",
+          "aliases": [
+            "西装",
+            "xīzhuāng",
+            "xizhuang",
+            "西裝"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "围巾 (wéijīn)",
+          "aliases": [
+            "围巾",
+            "wéijīn",
+            "weijin",
+            "圍巾"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "手套 (shǒutào)",
+          "aliases": [
+            "手套",
+            "shǒutào",
+            "shoutao"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "运动鞋 (yùndòngxié)",
+          "aliases": [
+            "运动鞋",
+            "yùndòngxié",
+            "yundongxie",
+            "運動鞋"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "皮鞋 (píxié)",
+          "aliases": [
+            "皮鞋",
+            "píxié",
+            "pixie"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "内衣 (nèiyī)",
+          "aliases": [
+            "内衣",
+            "nèiyī",
+            "neiyi",
+            "內衣"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "连衣裙 (liányīqún)",
+          "aliases": [
+            "连衣裙",
+            "liányīqún",
+            "lianyiqun",
+            "連衣裙"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "领带 (lǐngdài)",
+          "aliases": [
+            "领带",
+            "lǐngdài",
+            "lingdai",
+            "領帶"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "旗袍 (qípáo)",
+          "aliases": [
+            "旗袍",
+            "qípáo",
+            "qipao"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "睡衣 (shuìyī)",
+          "aliases": [
+            "睡衣",
+            "shuìyī",
+            "shuiyi"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a color in Chinese",
+      "answers": [
+        {
+          "text": "红 (hóng)",
+          "aliases": [
+            "红",
+            "hóng",
+            "hong",
+            "紅",
+            "红色",
+            "hóngsè"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "黄 (huáng)",
+          "aliases": [
+            "黄",
+            "huáng",
+            "huang",
+            "黃",
+            "黄色",
+            "huángsè"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "蓝 (lán)",
+          "aliases": [
+            "蓝",
+            "lán",
+            "lan",
+            "藍",
+            "蓝色",
+            "lánsè"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "绿 (lǜ)",
+          "aliases": [
+            "绿",
+            "lǜ",
+            "lu",
+            "lv",
+            "綠",
+            "绿色",
+            "lǜsè",
+            "lüse"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "白 (bái)",
+          "aliases": [
+            "白",
+            "bái",
+            "bai",
+            "白色",
+            "báisè"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "黑 (hēi)",
+          "aliases": [
+            "黑",
+            "hēi",
+            "hei",
+            "黑色",
+            "hēisè"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "咖啡色 (kāfēisè)",
+          "aliases": [
+            "咖啡色",
+            "kāfēisè",
+            "kafeise"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "紫 (zǐ)",
+          "aliases": [
+            "紫",
+            "zǐ",
+            "zi",
+            "紫色",
+            "zǐsè"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "灰 (huī)",
+          "aliases": [
+            "灰",
+            "huī",
+            "hui",
+            "灰色",
+            "huīsè"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "粉红 (fěnhóng)",
+          "aliases": [
+            "粉红",
+            "fěnhóng",
+            "fenhong",
+            "粉紅",
+            "粉红色",
+            "粉色"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "橙 (chéng)",
+          "aliases": [
+            "橙",
+            "chéng",
+            "cheng",
+            "橙色",
+            "chéngsè",
+            "橘色"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "棕色 (zōngsè)",
+          "aliases": [
+            "棕色",
+            "zōngsè",
+            "zongse",
+            "棕"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "金色 (jīnsè)",
+          "aliases": [
+            "金色",
+            "jīnsè",
+            "jinse",
+            "金"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "银色 (yínsè)",
+          "aliases": [
+            "银色",
+            "yínsè",
+            "yinse",
+            "銀色",
+            "银"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "彩色 (cǎisè)",
+          "aliases": [
+            "彩色",
+            "cǎisè",
+            "caise"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "深蓝 (shēnlán)",
+          "aliases": [
+            "深蓝",
+            "shēnlán",
+            "shenlan",
+            "深藍"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "浅蓝 (qiǎnlán)",
+          "aliases": [
+            "浅蓝",
+            "qiǎnlán",
+            "qianlan",
+            "淺藍"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a Chinese time word or time expression",
+      "answers": [
+        {
+          "text": "今天 (jīntiān)",
+          "aliases": [
+            "今天",
+            "jīntiān",
+            "jintian"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "明天 (míngtiān)",
+          "aliases": [
+            "明天",
+            "míngtiān",
+            "mingtian"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "昨天 (zuótiān)",
+          "aliases": [
+            "昨天",
+            "zuótiān",
+            "zuotian"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "后天 (hòutiān)",
+          "aliases": [
+            "后天",
+            "hòutiān",
+            "houtian",
+            "後天"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "前天 (qiántiān)",
+          "aliases": [
+            "前天",
+            "qiántiān",
+            "qiantian"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "早上 (zǎoshang)",
+          "aliases": [
+            "早上",
+            "zǎoshang",
+            "zaoshang"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "上午 (shàngwǔ)",
+          "aliases": [
+            "上午",
+            "shàngwǔ",
+            "shangwu"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "中午 (zhōngwǔ)",
+          "aliases": [
+            "中午",
+            "zhōngwǔ",
+            "zhongwu"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "下午 (xiàwǔ)",
+          "aliases": [
+            "下午",
+            "xiàwǔ",
+            "xiawu"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "晚上 (wǎnshang)",
+          "aliases": [
+            "晚上",
+            "wǎnshang",
+            "wanshang"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "现在 (xiànzài)",
+          "aliases": [
+            "现在",
+            "xiànzài",
+            "xianzai",
+            "現在"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "星期 (xīngqī)",
+          "aliases": [
+            "星期",
+            "xīngqī",
+            "xingqi",
+            "礼拜",
+            "周"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "周末 (zhōumò)",
+          "aliases": [
+            "周末",
+            "zhōumò",
+            "zhoumo",
+            "週末"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "今年 (jīnnián)",
+          "aliases": [
+            "今年",
+            "jīnnián",
+            "jinnian"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "明年 (míngnián)",
+          "aliases": [
+            "明年",
+            "míngnián",
+            "mingnian"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "去年 (qùnián)",
+          "aliases": [
+            "去年",
+            "qùnián",
+            "qunian"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "刻 (kè)",
+          "aliases": [
+            "刻",
+            "kè",
+            "ke",
+            "一刻"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "半 (bàn)",
+          "aliases": [
+            "半",
+            "bàn",
+            "ban"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "点 (diǎn)",
+          "aliases": [
+            "点",
+            "diǎn",
+            "dian",
+            "點",
+            "点钟"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "分钟 (fēnzhōng)",
+          "aliases": [
+            "分钟",
+            "fēnzhōng",
+            "fenzhong",
+            "分鐘"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "以后 (yǐhòu)",
+          "aliases": [
+            "以后",
+            "yǐhòu",
+            "yihou",
+            "以後"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "以前 (yǐqián)",
+          "aliases": [
+            "以前",
+            "yǐqián",
+            "yiqian"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "时候 (shíhou)",
+          "aliases": [
+            "时候",
+            "shíhou",
+            "shihou",
+            "時候"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "生日 (shēngrì)",
+          "aliases": [
+            "生日",
+            "shēngrì",
+            "shengri"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "月 (yuè)",
+          "aliases": [
+            "月",
+            "yuè",
+            "yue"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "号 (hào)",
+          "aliases": [
+            "号",
+            "hào",
+            "hao",
+            "號",
+            "日"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "年 (nián)",
+          "aliases": [
+            "年",
+            "nián",
+            "nian"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "小时 (xiǎoshí)",
+          "aliases": [
+            "小时",
+            "xiǎoshí",
+            "xiaoshi",
+            "小時",
+            "钟头"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "天 (tiān)",
+          "aliases": [
+            "天",
+            "tiān",
+            "tian"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "上个星期 (shàng ge xīngqī)",
+          "aliases": [
+            "上个星期",
+            "shàng ge xīngqī",
+            "shang ge xingqi",
+            "上個星期"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "下个星期 (xià ge xīngqī)",
+          "aliases": [
+            "下个星期",
+            "xià ge xīngqī",
+            "xia ge xingqi",
+            "下個星期"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "这个星期 (zhège xīngqī)",
+          "aliases": [
+            "这个星期",
+            "zhège xīngqī",
+            "zhege xingqi",
+            "這個星期"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "最近 (zuìjìn)",
+          "aliases": [
+            "最近",
+            "zuìjìn",
+            "zuijin"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "刚才 (gāngcái)",
+          "aliases": [
+            "刚才",
+            "gāngcái",
+            "gangcai",
+            "剛才"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "将来 (jiānglái)",
+          "aliases": [
+            "将来",
+            "jiānglái",
+            "jianglai",
+            "將來"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "每天 (měitiān)",
+          "aliases": [
+            "每天",
+            "měitiān",
+            "meitian"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "早晨 (zǎochen)",
+          "aliases": [
+            "早晨",
+            "zǎochen",
+            "zaochen"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "夜里 (yèli)",
+          "aliases": [
+            "夜里",
+            "yèli",
+            "yeli",
+            "夜裡"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a Chinese question word or question particle",
+      "answers": [
+        {
+          "text": "什么 (shénme)",
+          "aliases": [
+            "什么",
+            "shénme",
+            "shenme",
+            "什麼"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "谁 (shéi)",
+          "aliases": [
+            "谁",
+            "shéi",
+            "shei",
+            "誰",
+            "shuí"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "哪 (nǎ)",
+          "aliases": [
+            "哪",
+            "nǎ",
+            "na"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "哪儿 (nǎr)",
+          "aliases": [
+            "哪儿",
+            "nǎr",
+            "nar",
+            "哪兒"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "哪里 (nǎlǐ)",
+          "aliases": [
+            "哪里",
+            "nǎlǐ",
+            "nali",
+            "哪裡"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "几 (jǐ)",
+          "aliases": [
+            "几",
+            "jǐ",
+            "ji",
+            "幾"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "多少 (duōshao)",
+          "aliases": [
+            "多少",
+            "duōshao",
+            "duoshao"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "怎么 (zěnme)",
+          "aliases": [
+            "怎么",
+            "zěnme",
+            "zenme",
+            "怎麼"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "怎么样 (zěnmeyàng)",
+          "aliases": [
+            "怎么样",
+            "zěnmeyàng",
+            "zenmeyang",
+            "怎麼樣"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "为什么 (wèishénme)",
+          "aliases": [
+            "为什么",
+            "wèishénme",
+            "weishenme",
+            "為什麼"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "吗 (ma)",
+          "aliases": [
+            "吗",
+            "ma",
+            "嗎"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "呢 (ne)",
+          "aliases": [
+            "呢",
+            "ne"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "吧 (ba)",
+          "aliases": [
+            "吧",
+            "ba"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "什么时候 (shénme shíhou)",
+          "aliases": [
+            "什么时候",
+            "shénme shíhou",
+            "shenme shihou",
+            "什麼時候"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "多大 (duō dà)",
+          "aliases": [
+            "多大",
+            "duō dà",
+            "duo da"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "好吗 (hǎo ma)",
+          "aliases": [
+            "好吗",
+            "hǎo ma",
+            "hao ma",
+            "好嗎"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "是不是 (shì bu shì)",
+          "aliases": [
+            "是不是",
+            "shì bu shì",
+            "shi bu shi"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "还是 (háishi)",
+          "aliases": [
+            "还是",
+            "háishi",
+            "haishi",
+            "還是"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "几点 (jǐ diǎn)",
+          "aliases": [
+            "几点",
+            "jǐ diǎn",
+            "ji dian",
+            "幾點"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "对不对 (duì bu duì)",
+          "aliases": [
+            "对不对",
+            "duì bu duì",
+            "dui bu dui",
+            "對不對"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "怎么办 (zěnme bàn)",
+          "aliases": [
+            "怎么办",
+            "zěnme bàn",
+            "zenme ban",
+            "怎麼辦"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "多长时间 (duō cháng shíjiān)",
+          "aliases": [
+            "多长时间",
+            "duō cháng shíjiān",
+            "duo chang shijian",
+            "多長時間"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "哪个 (nǎge)",
+          "aliases": [
+            "哪个",
+            "nǎge",
+            "nage",
+            "哪個"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "有没有 (yǒu méiyǒu)",
+          "aliases": [
+            "有没有",
+            "yǒu méiyǒu",
+            "you meiyou"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "好不好 (hǎo bu hǎo)",
+          "aliases": [
+            "好不好",
+            "hǎo bu hǎo",
+            "hao bu hao"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a Chinese adjective",
+      "answers": [
+        {
+          "text": "好 (hǎo)",
+          "aliases": [
+            "好",
+            "hǎo",
+            "hao"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "大 (dà)",
+          "aliases": [
+            "大",
+            "dà",
+            "da"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "小 (xiǎo)",
+          "aliases": [
+            "小",
+            "xiǎo",
+            "xiao"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "高兴 (gāoxìng)",
+          "aliases": [
+            "高兴",
+            "gāoxìng",
+            "gaoxing",
+            "高興"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "忙 (máng)",
+          "aliases": [
+            "忙",
+            "máng",
+            "mang"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "累 (lèi)",
+          "aliases": [
+            "累",
+            "lèi",
+            "lei"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "漂亮 (piàoliang)",
+          "aliases": [
+            "漂亮",
+            "piàoliang",
+            "piaoliang"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "好看 (hǎokàn)",
+          "aliases": [
+            "好看",
+            "hǎokàn",
+            "haokan"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "贵 (guì)",
+          "aliases": [
+            "贵",
+            "guì",
+            "gui",
+            "貴"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "便宜 (piányi)",
+          "aliases": [
+            "便宜",
+            "piányi",
+            "pianyi"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "快 (kuài)",
+          "aliases": [
+            "快",
+            "kuài",
+            "kuai"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "慢 (màn)",
+          "aliases": [
+            "慢",
+            "màn",
+            "man"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "难 (nán)",
+          "aliases": [
+            "难",
+            "nán",
+            "nan",
+            "難"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "容易 (róngyì)",
+          "aliases": [
+            "容易",
+            "róngyì",
+            "rongyi"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "多 (duō)",
+          "aliases": [
+            "多",
+            "duō",
+            "duo"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "少 (shǎo)",
+          "aliases": [
+            "少",
+            "shǎo",
+            "shao"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "长 (cháng)",
+          "aliases": [
+            "长",
+            "cháng",
+            "chang",
+            "長"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "短 (duǎn)",
+          "aliases": [
+            "短",
+            "duǎn",
+            "duan"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "新 (xīn)",
+          "aliases": [
+            "新",
+            "xīn",
+            "xin"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "旧 (jiù)",
+          "aliases": [
+            "旧",
+            "jiù",
+            "jiu",
+            "舊"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "热 (rè)",
+          "aliases": [
+            "热",
+            "rè",
+            "re",
+            "熱"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "冷 (lěng)",
+          "aliases": [
+            "冷",
+            "lěng",
+            "leng"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "早 (zǎo)",
+          "aliases": [
+            "早",
+            "zǎo",
+            "zao"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "晚 (wǎn)",
+          "aliases": [
+            "晚",
+            "wǎn",
+            "wan"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "对 (duì)",
+          "aliases": [
+            "对",
+            "duì",
+            "dui",
+            "對"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "错 (cuò)",
+          "aliases": [
+            "错",
+            "cuò",
+            "cuo",
+            "錯"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "帅 (shuài)",
+          "aliases": [
+            "帅",
+            "shuài",
+            "shuai",
+            "帥"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "酷 (kù)",
+          "aliases": [
+            "酷",
+            "kù",
+            "ku"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "高 (gāo)",
+          "aliases": [
+            "高",
+            "gāo",
+            "gao"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "矮 (ǎi)",
+          "aliases": [
+            "矮",
+            "ǎi",
+            "ai"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "胖 (pàng)",
+          "aliases": [
+            "胖",
+            "pàng",
+            "pang"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "瘦 (shòu)",
+          "aliases": [
+            "瘦",
+            "shòu",
+            "shou"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "有意思 (yǒu yìsi)",
+          "aliases": [
+            "有意思",
+            "yǒu yìsi",
+            "you yisi"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "好吃 (hǎochī)",
+          "aliases": [
+            "好吃",
+            "hǎochī",
+            "haochi"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "好玩儿 (hǎowánr)",
+          "aliases": [
+            "好玩儿",
+            "hǎowánr",
+            "haowanr",
+            "好玩"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "合适 (héshì)",
+          "aliases": [
+            "合适",
+            "héshì",
+            "heshi",
+            "合適"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "清楚 (qīngchu)",
+          "aliases": [
+            "清楚",
+            "qīngchu",
+            "qingchu"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "方便 (fāngbiàn)",
+          "aliases": [
+            "方便",
+            "fāngbiàn",
+            "fangbian"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "麻烦 (máfan)",
+          "aliases": [
+            "麻烦",
+            "máfan",
+            "mafan",
+            "麻煩"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "舒服 (shūfu)",
+          "aliases": [
+            "舒服",
+            "shūfu",
+            "shufu"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "远 (yuǎn)",
+          "aliases": [
+            "远",
+            "yuǎn",
+            "yuan",
+            "遠"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "近 (jìn)",
+          "aliases": [
+            "近",
+            "jìn",
+            "jin"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "年轻 (niánqīng)",
+          "aliases": [
+            "年轻",
+            "niánqīng",
+            "nianqing",
+            "年輕"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "可爱 (kě'ài)",
+          "aliases": [
+            "可爱",
+            "kě'ài",
+            "ke'ai",
+            "可愛"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "聪明 (cōngming)",
+          "aliases": [
+            "聪明",
+            "cōngming",
+            "congming",
+            "聰明"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "干净 (gānjìng)",
+          "aliases": [
+            "干净",
+            "gānjìng",
+            "ganjing",
+            "乾淨"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "一样 (yíyàng)",
+          "aliases": [
+            "一样",
+            "yíyàng",
+            "yiyang",
+            "一樣"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "重要 (zhòngyào)",
+          "aliases": [
+            "重要",
+            "zhòngyào",
+            "zhongyao"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "认真 (rènzhēn)",
+          "aliases": [
+            "认真",
+            "rènzhēn",
+            "renzhen",
+            "認真"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "流利 (liúlì)",
+          "aliases": [
+            "流利",
+            "liúlì",
+            "liuli"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a Chinese radical (部首)",
+      "answers": [
+        {
+          "text": "人 / 亻 (rén)",
+          "aliases": [
+            "人 / 亻",
+            "rén",
+            "ren",
+            "人",
+            "亻",
+            "person",
+            "person radical",
+            "standing person"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "口 (kǒu)",
+          "aliases": [
+            "口",
+            "kǒu",
+            "kou",
+            "mouth"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "女 (nǚ)",
+          "aliases": [
+            "女",
+            "nǚ",
+            "nu",
+            "nv",
+            "woman",
+            "female"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "水 / 氵 (shuǐ)",
+          "aliases": [
+            "水 / 氵",
+            "shuǐ",
+            "shui",
+            "水",
+            "氵",
+            "water",
+            "three drops of water",
+            "sān diǎn shuǐ"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "木 (mù)",
+          "aliases": [
+            "木",
+            "mù",
+            "mu",
+            "tree",
+            "wood"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "火 / 灬 (huǒ)",
+          "aliases": [
+            "火 / 灬",
+            "huǒ",
+            "huo",
+            "火",
+            "灬",
+            "fire"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "土 (tǔ)",
+          "aliases": [
+            "土",
+            "tǔ",
+            "tu",
+            "earth",
+            "soil"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "心 / 忄 (xīn)",
+          "aliases": [
+            "心 / 忄",
+            "xīn",
+            "xin",
+            "心",
+            "忄",
+            "heart"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "手 / 扌 (shǒu)",
+          "aliases": [
+            "手 / 扌",
+            "shǒu",
+            "shou",
+            "手",
+            "扌",
+            "hand"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "日 (rì)",
+          "aliases": [
+            "日",
+            "rì",
+            "ri",
+            "sun",
+            "day"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "月 (yuè)",
+          "aliases": [
+            "月",
+            "yuè",
+            "yue",
+            "moon",
+            "month",
+            "flesh"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "言 / 讠 (yán)",
+          "aliases": [
+            "言 / 讠",
+            "yán",
+            "yan",
+            "言",
+            "讠",
+            "訁",
+            "speech",
+            "word radical"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "金 / 钅 (jīn)",
+          "aliases": [
+            "金 / 钅",
+            "jīn",
+            "jin",
+            "金",
+            "钅",
+            "metal",
+            "gold"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "门 (mén)",
+          "aliases": [
+            "门",
+            "mén",
+            "men",
+            "門",
+            "door",
+            "gate"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "艹 (cǎozìtóu)",
+          "aliases": [
+            "艹",
+            "cǎozìtóu",
+            "caozitou",
+            "grass",
+            "grass radical",
+            "草字头",
+            "草"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "宀 (bǎogàitóu)",
+          "aliases": [
+            "宀",
+            "bǎogàitóu",
+            "baogaitou",
+            "roof",
+            "宝盖头"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "辶 (zǒuzhīr)",
+          "aliases": [
+            "辶",
+            "zǒuzhīr",
+            "zouzhir",
+            "walk",
+            "movement",
+            "走之儿",
+            "zǒuzhī"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "子 (zǐ)",
+          "aliases": [
+            "子",
+            "zǐ",
+            "zi",
+            "child"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "王 / 玉 (wáng)",
+          "aliases": [
+            "王 / 玉",
+            "wáng",
+            "wang",
+            "王",
+            "玉",
+            "jade",
+            "king"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "竹 / ⺮ (zhú)",
+          "aliases": [
+            "竹 / ⺮",
+            "zhú",
+            "zhu",
+            "bamboo"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "目",
+          "aliases": [
+            "eye"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "耳 (ěr)",
+          "aliases": [
+            "耳",
+            "ěr",
+            "er",
+            "ear"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "马 (mǎ)",
+          "aliases": [
+            "马",
+            "mǎ",
+            "ma",
+            "馬",
+            "horse"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "鸟 (niǎo)",
+          "aliases": [
+            "鸟",
+            "niǎo",
+            "niao",
+            "鳥",
+            "bird"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "鱼 (yú)",
+          "aliases": [
+            "鱼",
+            "yú",
+            "yu",
+            "魚",
+            "fish"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "雨 (yǔ)",
+          "aliases": [
+            "雨",
+            "yǔ",
+            "rain"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "山 (shān)",
+          "aliases": [
+            "山",
+            "shān",
+            "shan",
+            "mountain"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "石 (shí)",
+          "aliases": [
+            "石",
+            "shí",
+            "shi",
+            "stone",
+            "rock"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "田 (tián)",
+          "aliases": [
+            "田",
+            "tián",
+            "tian",
+            "field"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "米 (mǐ)",
+          "aliases": [
+            "米",
+            "mǐ",
+            "mi",
+            "rice"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "纟 (sī)",
+          "aliases": [
+            "纟",
+            "sī",
+            "si",
+            "糸",
+            "糹",
+            "silk",
+            "thread"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "衣 / 衤 (yī)",
+          "aliases": [
+            "衣 / 衤",
+            "yī",
+            "yi",
+            "衣",
+            "衤",
+            "clothing",
+            "clothes"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "足 / ⻊ (zú)",
+          "aliases": [
+            "足 / ⻊",
+            "zú",
+            "zu",
+            "foot"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "车 (chē)",
+          "aliases": [
+            "车",
+            "chē",
+            "che",
+            "車",
+            "vehicle",
+            "cart"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "刀 / 刂 (dāo)",
+          "aliases": [
+            "刀 / 刂",
+            "dāo",
+            "dao",
+            "刀",
+            "刂",
+            "knife"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "力 (lì)",
+          "aliases": [
+            "力",
+            "lì",
+            "li",
+            "power",
+            "strength"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "大 (dà)",
+          "aliases": [
+            "大",
+            "dà",
+            "da",
+            "big"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "小 (xiǎo)",
+          "aliases": [
+            "小",
+            "xiǎo",
+            "xiao",
+            "small"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "犭 (quǎn)",
+          "aliases": [
+            "犭",
+            "quǎn",
+            "quan",
+            "犬",
+            "dog"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "走 (zǒu)",
+          "aliases": [
+            "走",
+            "zǒu",
+            "zou"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "贝 (bèi)",
+          "aliases": [
+            "贝",
+            "bèi",
+            "bei",
+            "貝",
+            "shell",
+            "money"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "饣 (shízìpáng)",
+          "aliases": [
+            "饣",
+            "shízìpáng",
+            "shizipang",
+            "食",
+            "飠",
+            "food",
+            "eat",
+            "食字旁"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "礻 (shìzìpáng)",
+          "aliases": [
+            "礻",
+            "shìzìpáng",
+            "示",
+            "spirit",
+            "altar",
+            "示字旁"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "广 (guǎng)",
+          "aliases": [
+            "广",
+            "guǎng",
+            "guang",
+            "shelter",
+            "broad"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "疒 (bìng)",
+          "aliases": [
+            "疒",
+            "bìng",
+            "bing",
+            "sickness",
+            "illness"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "阝 (ěrduopáng)",
+          "aliases": [
+            "阝",
+            "ěrduopáng",
+            "erduopang",
+            "mound",
+            "city",
+            "耳朵旁",
+            "ear radical"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "囗 (wéi)",
+          "aliases": [
+            "囗",
+            "wéi",
+            "wei",
+            "enclosure",
+            "box"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "彳 (chì)",
+          "aliases": [
+            "彳",
+            "chì",
+            "chi",
+            "双人旁",
+            "double person",
+            "step"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "巾",
+          "aliases": [
+            "cloth",
+            "towel"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "尸 (shī)",
+          "aliases": [
+            "尸",
+            "shī",
+            "corpse"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "欠 (qiàn)",
+          "aliases": [
+            "欠",
+            "qiàn",
+            "qian",
+            "yawn",
+            "owe"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "方 (fāng)",
+          "aliases": [
+            "方",
+            "fāng",
+            "fang",
+            "square"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a place or building in Chinese",
+      "answers": [
+        {
+          "text": "学校 (xuéxiào)",
+          "aliases": [
+            "学校",
+            "xuéxiào",
+            "xuexiao",
+            "學校"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "图书馆 (túshūguǎn)",
+          "aliases": [
+            "图书馆",
+            "túshūguǎn",
+            "tushuguan",
+            "圖書館"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "宿舍 (sùshè)",
+          "aliases": [
+            "宿舍",
+            "sùshè",
+            "sushe"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "家 (jiā)",
+          "aliases": [
+            "家",
+            "jiā",
+            "jia"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "饭馆 (fànguǎn)",
+          "aliases": [
+            "饭馆",
+            "fànguǎn",
+            "fanguan",
+            "飯館",
+            "餐馆",
+            "餐厅",
+            "cāntīng"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "商店 (shāngdiàn)",
+          "aliases": [
+            "商店",
+            "shāngdiàn",
+            "shangdian"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "办公室 (bàngōngshì)",
+          "aliases": [
+            "办公室",
+            "bàngōngshì",
+            "bangongshi",
+            "辦公室"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "教室 (jiàoshì)",
+          "aliases": [
+            "教室",
+            "jiàoshì",
+            "jiaoshi"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "咖啡馆 (kāfēiguǎn)",
+          "aliases": [
+            "咖啡馆",
+            "kāfēiguǎn",
+            "kafeiguan",
+            "咖啡館",
+            "咖啡店"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "机场 (jīchǎng)",
+          "aliases": [
+            "机场",
+            "jīchǎng",
+            "jichang",
+            "機場"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "车站 (chēzhàn)",
+          "aliases": [
+            "车站",
+            "chēzhàn",
+            "chezhan",
+            "車站",
+            "火车站",
+            "汽车站"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "医院 (yīyuàn)",
+          "aliases": [
+            "医院",
+            "yīyuàn",
+            "yiyuan",
+            "醫院"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "银行 (yínháng)",
+          "aliases": [
+            "银行",
+            "yínháng",
+            "yinhang",
+            "銀行"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "公园 (gōngyuán)",
+          "aliases": [
+            "公园",
+            "gōngyuán",
+            "gongyuan",
+            "公園"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "电影院 (diànyǐngyuàn)",
+          "aliases": [
+            "电影院",
+            "diànyǐngyuàn",
+            "dianyingyuan",
+            "電影院"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "学生活动中心 (xuésheng huódòng zhōngxīn)",
+          "aliases": [
+            "学生活动中心",
+            "xuésheng huódòng zhōngxīn",
+            "xuesheng huodong zhongxin",
+            "學生活動中心"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "超市 (chāoshì)",
+          "aliases": [
+            "超市",
+            "chāoshì",
+            "chaoshi"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "书店 (shūdiàn)",
+          "aliases": [
+            "书店",
+            "shūdiàn",
+            "shudian",
+            "書店"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "酒吧 (jiǔbā)",
+          "aliases": [
+            "酒吧",
+            "jiǔbā",
+            "jiuba"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "邮局 (yóujú)",
+          "aliases": [
+            "邮局",
+            "yóujú",
+            "youju",
+            "郵局"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "公司 (gōngsī)",
+          "aliases": [
+            "公司",
+            "gōngsī",
+            "gongsi"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "体育馆 (tǐyùguǎn)",
+          "aliases": [
+            "体育馆",
+            "tǐyùguǎn",
+            "tiyuguan",
+            "體育館"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "商场 (shāngchǎng)",
+          "aliases": [
+            "商场",
+            "shāngchǎng",
+            "shangchang",
+            "商場"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "实验室 (shíyànshì)",
+          "aliases": [
+            "实验室",
+            "shíyànshì",
+            "shiyanshi",
+            "實驗室"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "洗手间 (xǐshǒujiān)",
+          "aliases": [
+            "洗手间",
+            "xǐshǒujiān",
+            "xishoujian",
+            "洗手間",
+            "厕所",
+            "cèsuǒ"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "地铁站 (dìtiězhàn)",
+          "aliases": [
+            "地铁站",
+            "dìtiězhàn",
+            "ditiezhan",
+            "地鐵站"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "大学 (dàxué)",
+          "aliases": [
+            "大学",
+            "dàxué",
+            "daxue",
+            "大學"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "中学 (zhōngxué)",
+          "aliases": [
+            "中学",
+            "zhōngxué",
+            "zhongxue",
+            "中學"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "食堂 (shítáng)",
+          "aliases": [
+            "食堂",
+            "shítáng",
+            "shitang"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "博物馆 (bówùguǎn)",
+          "aliases": [
+            "博物馆",
+            "bówùguǎn",
+            "bowuguan",
+            "博物館"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "宾馆 (bīnguǎn)",
+          "aliases": [
+            "宾馆",
+            "bīnguǎn",
+            "binguan",
+            "賓館",
+            "酒店",
+            "饭店"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "停车场 (tíngchēchǎng)",
+          "aliases": [
+            "停车场",
+            "tíngchēchǎng",
+            "tingchechang",
+            "停車場"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a means of transportation in Chinese",
+      "answers": [
+        {
+          "text": "公共汽车 (gōnggòng qìchē)",
+          "aliases": [
+            "公共汽车",
+            "gōnggòng qìchē",
+            "gonggong qiche",
+            "公車",
+            "公交车",
+            "gōngjiāochē"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "地铁 (dìtiě)",
+          "aliases": [
+            "地铁",
+            "dìtiě",
+            "ditie",
+            "地鐵"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "出租汽车 (chūzū qìchē)",
+          "aliases": [
+            "出租汽车",
+            "chūzū qìchē",
+            "chuzu qiche",
+            "出租车",
+            "chūzūchē",
+            "的士",
+            "计程车"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "飞机 (fēijī)",
+          "aliases": [
+            "飞机",
+            "fēijī",
+            "feiji",
+            "飛機"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "火车 (huǒchē)",
+          "aliases": [
+            "火车",
+            "huǒchē",
+            "huoche",
+            "火車"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "汽车 (qìchē)",
+          "aliases": [
+            "汽车",
+            "qìchē",
+            "qiche",
+            "汽車"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "开车 (kāichē)",
+          "aliases": [
+            "开车",
+            "kāichē",
+            "kaiche",
+            "開車"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "自行车 (zìxíngchē)",
+          "aliases": [
+            "自行车",
+            "zìxíngchē",
+            "zixingche",
+            "自行車",
+            "单车"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "骑车 (qí chē)",
+          "aliases": [
+            "骑车",
+            "qí chē",
+            "騎車"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "打车 (dǎchē)",
+          "aliases": [
+            "打车",
+            "dǎchē",
+            "dache",
+            "打車"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "船 (chuán)",
+          "aliases": [
+            "船",
+            "chuán",
+            "chuan"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "走路 (zǒulù)",
+          "aliases": [
+            "走路",
+            "zǒulù",
+            "zoulu"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "摩托车 (mótuōchē)",
+          "aliases": [
+            "摩托车",
+            "mótuōchē",
+            "motuoche",
+            "摩托車"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "电车 (diànchē)",
+          "aliases": [
+            "电车",
+            "diànchē",
+            "dianche",
+            "電車"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "高铁 (gāotiě)",
+          "aliases": [
+            "高铁",
+            "gāotiě",
+            "gaotie",
+            "高鐵"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "车 (chē)",
+          "aliases": [
+            "车",
+            "chē",
+            "che",
+            "車"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "巴士 (bāshì)",
+          "aliases": [
+            "巴士",
+            "bāshì",
+            "bashi"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "校车 (xiàochē)",
+          "aliases": [
+            "校车",
+            "xiàochē",
+            "xiaoche",
+            "校車"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "网约车 (wǎngyuēchē)",
+          "aliases": [
+            "网约车",
+            "wǎngyuēchē",
+            "wangyueche",
+            "網約車",
+            "滴滴"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "电动车 (diàndòngchē)",
+          "aliases": [
+            "电动车",
+            "diàndòngchē",
+            "diandongche",
+            "電動車"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a Chinese noun related to school or studying",
+      "answers": [
+        {
+          "text": "中文 (Zhōngwén)",
+          "aliases": [
+            "中文",
+            "Zhōngwén",
+            "Zhongwen"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "汉字 (Hànzì)",
+          "aliases": [
+            "汉字",
+            "Hànzì",
+            "Hanzi",
+            "漢字"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "生词 (shēngcí)",
+          "aliases": [
+            "生词",
+            "shēngcí",
+            "shengci",
+            "生詞"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "语法 (yǔfǎ)",
+          "aliases": [
+            "语法",
+            "yǔfǎ",
+            "yufa",
+            "語法"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "课 (kè)",
+          "aliases": [
+            "课",
+            "kè",
+            "ke",
+            "課"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "课文 (kèwén)",
+          "aliases": [
+            "课文",
+            "kèwén",
+            "kewen",
+            "課文"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "功课 (gōngkè)",
+          "aliases": [
+            "功课",
+            "gōngkè",
+            "gongke",
+            "功課"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "考试 (kǎoshì)",
+          "aliases": [
+            "考试",
+            "kǎoshì",
+            "kaoshi",
+            "考試"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "老师 (lǎoshī)",
+          "aliases": [
+            "老师",
+            "lǎoshī",
+            "laoshi",
+            "老師"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "学生 (xuésheng)",
+          "aliases": [
+            "学生",
+            "xuésheng",
+            "xuesheng",
+            "學生"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "同学 (tóngxué)",
+          "aliases": [
+            "同学",
+            "tóngxué",
+            "tongxue",
+            "同學"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "书 (shū)",
+          "aliases": [
+            "书",
+            "shū",
+            "shu",
+            "書"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "笔 (bǐ)",
+          "aliases": [
+            "笔",
+            "bǐ",
+            "bi",
+            "筆"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "本子 (běnzi)",
+          "aliases": [
+            "本子",
+            "běnzi",
+            "benzi"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "电脑 (diànnǎo)",
+          "aliases": [
+            "电脑",
+            "diànnǎo",
+            "diannao",
+            "電腦"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "字 (zì)",
+          "aliases": [
+            "字",
+            "zì",
+            "zi"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "录音 (lùyīn)",
+          "aliases": [
+            "录音",
+            "lùyīn",
+            "luyin",
+            "錄音"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "练习 (liànxí)",
+          "aliases": [
+            "练习",
+            "liànxí",
+            "lianxi",
+            "練習"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "预习 (yùxí)",
+          "aliases": [
+            "预习",
+            "yùxí",
+            "yuxi",
+            "預習"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "复习 (fùxí)",
+          "aliases": [
+            "复习",
+            "fùxí",
+            "fuxi",
+            "複習"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "句子 (jùzi)",
+          "aliases": [
+            "句子",
+            "jùzi",
+            "juzi"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "发音 (fāyīn)",
+          "aliases": [
+            "发音",
+            "fāyīn",
+            "fayin",
+            "發音"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "教室 (jiàoshì)",
+          "aliases": [
+            "教室",
+            "jiàoshì",
+            "jiaoshi"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "报纸 (bàozhǐ)",
+          "aliases": [
+            "报纸",
+            "bàozhǐ",
+            "baozhi",
+            "報紙"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "年级 (niánjí)",
+          "aliases": [
+            "年级",
+            "niánjí",
+            "nianji",
+            "年級"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "专业 (zhuānyè)",
+          "aliases": [
+            "专业",
+            "zhuānyè",
+            "zhuanye",
+            "專業"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "大学生 (dàxuéshēng)",
+          "aliases": [
+            "大学生",
+            "dàxuéshēng",
+            "daxuesheng",
+            "大學生"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "作业 (zuòyè)",
+          "aliases": [
+            "作业",
+            "zuòyè",
+            "zuoye",
+            "作業"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "黑板 (hēibǎn)",
+          "aliases": [
+            "黑板",
+            "hēibǎn",
+            "heiban"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "铅笔 (qiānbǐ)",
+          "aliases": [
+            "铅笔",
+            "qiānbǐ",
+            "qianbi",
+            "鉛筆"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "词典 (cídiǎn)",
+          "aliases": [
+            "词典",
+            "cídiǎn",
+            "cidian",
+            "詞典",
+            "字典"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "中文课 (Zhōngwén kè)",
+          "aliases": [
+            "中文课",
+            "Zhōngwén kè",
+            "Zhongwen ke",
+            "中文課"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "意思 (yìsi)",
+          "aliases": [
+            "意思",
+            "yìsi",
+            "yisi"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "书包 (shūbāo)",
+          "aliases": [
+            "书包",
+            "shūbāo",
+            "shubao",
+            "書包"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "图书馆 (túshūguǎn)",
+          "aliases": [
+            "图书馆",
+            "túshūguǎn",
+            "tushuguan",
+            "圖書館"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "宿舍 (sùshè)",
+          "aliases": [
+            "宿舍",
+            "sùshè",
+            "sushe"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a Chinese surname",
+      "answers": [
+        {
+          "text": "王 (Wáng)",
+          "aliases": [
+            "王",
+            "Wáng",
+            "Wang"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "李 (Lǐ)",
+          "aliases": [
+            "李",
+            "Lǐ",
+            "Li"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "张 (Zhāng)",
+          "aliases": [
+            "张",
+            "Zhāng",
+            "Zhang",
+            "張"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "刘 (Liú)",
+          "aliases": [
+            "刘",
+            "Liú",
+            "Liu",
+            "劉"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "陈 (Chén)",
+          "aliases": [
+            "陈",
+            "Chén",
+            "Chen",
+            "陳"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "杨 (Yáng)",
+          "aliases": [
+            "杨",
+            "Yáng",
+            "Yang",
+            "楊"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "赵 (Zhào)",
+          "aliases": [
+            "赵",
+            "Zhào",
+            "Zhao",
+            "趙"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "黄 (Huáng)",
+          "aliases": [
+            "黄",
+            "Huáng",
+            "Huang",
+            "黃"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "周 (Zhōu)",
+          "aliases": [
+            "周",
+            "Zhōu",
+            "Zhou"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "吴 (Wú)",
+          "aliases": [
+            "吴",
+            "Wú",
+            "Wu",
+            "吳"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "徐 (Xú)",
+          "aliases": [
+            "徐",
+            "Xú",
+            "Xu"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "孙 (Sūn)",
+          "aliases": [
+            "孙",
+            "Sūn",
+            "Sun",
+            "孫"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "马 (Mǎ)",
+          "aliases": [
+            "马",
+            "Mǎ",
+            "Ma",
+            "馬"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "高 (Gāo)",
+          "aliases": [
+            "高",
+            "Gāo",
+            "Gao"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "林 (Lín)",
+          "aliases": [
+            "林",
+            "Lín",
+            "Lin"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "白 (Bái)",
+          "aliases": [
+            "白",
+            "Bái",
+            "Bai"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "常 (Cháng)",
+          "aliases": [
+            "常",
+            "Cháng",
+            "Chang"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "毛 (Máo)",
+          "aliases": [
+            "毛",
+            "Máo",
+            "Mao"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "钱 (Qián)",
+          "aliases": [
+            "钱",
+            "Qián",
+            "Qian",
+            "錢"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "郑 (Zhèng)",
+          "aliases": [
+            "郑",
+            "Zhèng",
+            "Zheng",
+            "鄭"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "朱 (Zhū)",
+          "aliases": [
+            "朱",
+            "Zhū",
+            "Zhu"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "胡 (Hú)",
+          "aliases": [
+            "胡",
+            "Hú",
+            "Hu"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "郭 (Guō)",
+          "aliases": [
+            "郭",
+            "Guō",
+            "Guo"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "何 (Hé)",
+          "aliases": [
+            "何",
+            "Hé",
+            "He"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "罗 (Luó)",
+          "aliases": [
+            "罗",
+            "Luó",
+            "Luo",
+            "羅"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "梁 (Liáng)",
+          "aliases": [
+            "梁",
+            "Liáng",
+            "Liang"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "宋 (Sòng)",
+          "aliases": [
+            "宋",
+            "Sòng",
+            "Song"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "谢 (Xiè)",
+          "aliases": [
+            "谢",
+            "Xiè",
+            "Xie",
+            "謝"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "唐 (Táng)",
+          "aliases": [
+            "唐",
+            "Táng",
+            "Tang"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "许 (Xǔ)",
+          "aliases": [
+            "许",
+            "Xǔ",
+            "許"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "邓 (Dèng)",
+          "aliases": [
+            "邓",
+            "Dèng",
+            "Deng",
+            "鄧"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "冯 (Féng)",
+          "aliases": [
+            "冯",
+            "Féng",
+            "Feng",
+            "馮"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "韩 (Hán)",
+          "aliases": [
+            "韩",
+            "Hán",
+            "Han",
+            "韓"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "曹 (Cáo)",
+          "aliases": [
+            "曹",
+            "Cáo",
+            "Cao"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "曾 (Zēng)",
+          "aliases": [
+            "曾",
+            "Zēng",
+            "Zeng"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "彭 (Péng)",
+          "aliases": [
+            "彭",
+            "Péng",
+            "Peng"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "蔡 (Cài)",
+          "aliases": [
+            "蔡",
+            "Cài",
+            "Cai"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "潘 (Pān)",
+          "aliases": [
+            "潘",
+            "Pān",
+            "Pan"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "田 (Tián)",
+          "aliases": [
+            "田",
+            "Tián",
+            "Tian"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "董 (Dǒng)",
+          "aliases": [
+            "董",
+            "Dǒng",
+            "Dong"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "袁 (Yuán)",
+          "aliases": [
+            "袁",
+            "Yuán",
+            "Yuan"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "叶 (Yè)",
+          "aliases": [
+            "叶",
+            "Yè",
+            "Ye",
+            "葉"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "蒋 (Jiǎng)",
+          "aliases": [
+            "蒋",
+            "Jiǎng",
+            "Jiang",
+            "蔣"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "杜 (Dù)",
+          "aliases": [
+            "杜",
+            "Dù",
+            "Du"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "苏 (Sū)",
+          "aliases": [
+            "苏",
+            "Sū",
+            "Su",
+            "蘇"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "魏 (Wèi)",
+          "aliases": [
+            "魏",
+            "Wèi",
+            "Wei"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "程 (Chéng)",
+          "aliases": [
+            "程",
+            "Chéng",
+            "Cheng"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "吕 (Lǚ)",
+          "aliases": [
+            "吕",
+            "Lǚ",
+            "呂",
+            "Lv"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "丁 (Dīng)",
+          "aliases": [
+            "丁",
+            "Dīng",
+            "Ding"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "沈 (Shěn)",
+          "aliases": [
+            "沈",
+            "Shěn",
+            "Shen"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "任 (Rèn)",
+          "aliases": [
+            "任",
+            "Rèn",
+            "Ren"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "姚 (Yáo)",
+          "aliases": [
+            "姚",
+            "Yáo",
+            "Yao"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "卢 (Lú)",
+          "aliases": [
+            "卢",
+            "Lú",
+            "Lu",
+            "盧"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "钟 (Zhōng)",
+          "aliases": [
+            "钟",
+            "Zhōng",
+            "Zhong",
+            "鍾"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "崔 (Cuī)",
+          "aliases": [
+            "崔",
+            "Cuī",
+            "Cui"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "谭 (Tán)",
+          "aliases": [
+            "谭",
+            "Tán",
+            "Tan",
+            "譚"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "范 (Fàn)",
+          "aliases": [
+            "范",
+            "Fàn",
+            "Fan"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "廖 (Liào)",
+          "aliases": [
+            "廖",
+            "Liào",
+            "Liao"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "贾 (Jiǎ)",
+          "aliases": [
+            "贾",
+            "Jiǎ",
+            "Jia",
+            "賈"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "夏 (Xià)",
+          "aliases": [
+            "夏",
+            "Xià",
+            "Xia"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "方 (Fāng)",
+          "aliases": [
+            "方",
+            "Fāng",
+            "Fang"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "熊 (Xióng)",
+          "aliases": [
+            "熊",
+            "Xióng",
+            "Xiong"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "孟 (Mèng)",
+          "aliases": [
+            "孟",
+            "Mèng",
+            "Meng"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "秦 (Qín)",
+          "aliases": [
+            "秦",
+            "Qín",
+            "Qin"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "邱 (Qiū)",
+          "aliases": [
+            "邱",
+            "Qiū",
+            "Qiu"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "侯 (Hóu)",
+          "aliases": [
+            "侯",
+            "Hóu",
+            "Hou"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "龙 (Lóng)",
+          "aliases": [
+            "龙",
+            "Lóng",
+            "Long",
+            "龍"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "史 (Shǐ)",
+          "aliases": [
+            "史",
+            "Shǐ",
+            "Shi"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "顾 (Gù)",
+          "aliases": [
+            "顾",
+            "Gù",
+            "Gu",
+            "顧"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "欧阳 (Ōuyáng)",
+          "aliases": [
+            "欧阳",
+            "Ōuyáng",
+            "Ouyang",
+            "歐陽"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "司马 (Sīmǎ)",
+          "aliases": [
+            "司马",
+            "Sīmǎ",
+            "Sima",
+            "司馬"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "诸葛 (Zhūgě)",
+          "aliases": [
+            "诸葛",
+            "Zhūgě",
+            "Zhuge",
+            "諸葛"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "上官 (Shàngguān)",
+          "aliases": [
+            "上官",
+            "Shàngguān",
+            "Shangguan"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a Chinese greeting or polite expression",
+      "answers": [
+        {
+          "text": "你好 (nǐ hǎo)",
+          "aliases": [
+            "你好",
+            "nǐ hǎo",
+            "ni hao"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "您好 (nín hǎo)",
+          "aliases": [
+            "您好",
+            "nín hǎo",
+            "nin hao"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "谢谢 (xièxie)",
+          "aliases": [
+            "谢谢",
+            "xièxie",
+            "xiexie",
+            "謝謝"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "不客气 (bú kèqi)",
+          "aliases": [
+            "不客气",
+            "bú kèqi",
+            "bu keqi",
+            "不客氣"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "对不起 (duìbuqǐ)",
+          "aliases": [
+            "对不起",
+            "duìbuqǐ",
+            "duibuqi",
+            "對不起"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "没关系 (méi guānxi)",
+          "aliases": [
+            "没关系",
+            "méi guānxi",
+            "mei guanxi",
+            "沒關係"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "再见 (zàijiàn)",
+          "aliases": [
+            "再见",
+            "zàijiàn",
+            "zaijian",
+            "再見"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "请 (qǐng)",
+          "aliases": [
+            "请",
+            "qǐng",
+            "qing",
+            "請"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "请问 (qǐngwèn)",
+          "aliases": [
+            "请问",
+            "qǐngwèn",
+            "qingwen",
+            "請問"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "早上好 (zǎoshang hǎo)",
+          "aliases": [
+            "早上好",
+            "zǎoshang hǎo",
+            "zaoshang hao",
+            "早安",
+            "早"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "晚上好 (wǎnshang hǎo)",
+          "aliases": [
+            "晚上好",
+            "wǎnshang hǎo",
+            "wanshang hao"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "晚安 (wǎn'ān)",
+          "aliases": [
+            "晚安",
+            "wǎn'ān",
+            "wan'an"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "好久不见 (hǎojiǔ bú jiàn)",
+          "aliases": [
+            "好久不见",
+            "hǎojiǔ bú jiàn",
+            "haojiu bu jian",
+            "好久不見"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "欢迎 (huānyíng)",
+          "aliases": [
+            "欢迎",
+            "huānyíng",
+            "huanying",
+            "歡迎"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "请进 (qǐng jìn)",
+          "aliases": [
+            "请进",
+            "qǐng jìn",
+            "qing jin",
+            "請進"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "请坐 (qǐng zuò)",
+          "aliases": [
+            "请坐",
+            "qǐng zuò",
+            "qing zuo",
+            "請坐"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "慢走 (màn zǒu)",
+          "aliases": [
+            "慢走",
+            "màn zǒu",
+            "man zou"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "不好意思 (bù hǎoyìsi)",
+          "aliases": [
+            "不好意思",
+            "bù hǎoyìsi",
+            "bu haoyisi"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "麻烦你 (máfan nǐ)",
+          "aliases": [
+            "麻烦你",
+            "máfan nǐ",
+            "mafan ni",
+            "麻煩你"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "明天见 (míngtiān jiàn)",
+          "aliases": [
+            "明天见",
+            "míngtiān jiàn",
+            "mingtian jian",
+            "明天見"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "回头见 (huítóu jiàn)",
+          "aliases": [
+            "回头见",
+            "huítóu jiàn",
+            "huitou jian",
+            "回頭見"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "一会儿见 (yíhuìr jiàn)",
+          "aliases": [
+            "一会儿见",
+            "yíhuìr jiàn",
+            "yihuir jian",
+            "一會兒見"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "拜拜 (báibái)",
+          "aliases": [
+            "拜拜",
+            "báibái",
+            "baibai",
+            "bye bye"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "你好吗 (nǐ hǎo ma)",
+          "aliases": [
+            "你好吗",
+            "nǐ hǎo ma",
+            "ni hao ma",
+            "你好嗎"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "大家好 (dàjiā hǎo)",
+          "aliases": [
+            "大家好",
+            "dàjiā hǎo",
+            "dajia hao"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "辛苦了 (xīnkǔ le)",
+          "aliases": [
+            "辛苦了",
+            "xīnkǔ le",
+            "xinku le"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "您贵姓 (nín guìxìng)",
+          "aliases": [
+            "您贵姓",
+            "nín guìxìng",
+            "nin guixing",
+            "您貴姓"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "幸会 (xìnghuì)",
+          "aliases": [
+            "幸会",
+            "xìnghuì",
+            "xinghui",
+            "幸會"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "认识你很高兴 (rènshi nǐ hěn gāoxìng)",
+          "aliases": [
+            "认识你很高兴",
+            "rènshi nǐ hěn gāoxìng",
+            "renshi ni hen gaoxing",
+            "認識你很高興",
+            "很高兴认识你"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "下次见 (xiàcì jiàn)",
+          "aliases": [
+            "下次见",
+            "xiàcì jiàn",
+            "xiaci jian",
+            "下次見"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "祝你生日快乐 (zhù nǐ shēngrì kuàilè)",
+          "aliases": [
+            "祝你生日快乐",
+            "zhù nǐ shēngrì kuàilè",
+            "zhu ni shengri kuaile",
+            "生日快乐"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "新年快乐 (xīnnián kuàilè)",
+          "aliases": [
+            "新年快乐",
+            "xīnnián kuàilè",
+            "xinnian kuaile",
+            "新年快樂"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a Chinese adverb",
+      "answers": [
+        {
+          "text": "很 (hěn)",
+          "aliases": [
+            "很",
+            "hěn",
+            "hen"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "也 (yě)",
+          "aliases": [
+            "也",
+            "yě",
+            "ye"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "都 (dōu)",
+          "aliases": [
+            "都",
+            "dōu",
+            "dou"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "不 (bù)",
+          "aliases": [
+            "不",
+            "bù",
+            "bu"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "没 (méi)",
+          "aliases": [
+            "没",
+            "méi",
+            "mei",
+            "沒"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "太 (tài)",
+          "aliases": [
+            "太",
+            "tài",
+            "tai"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "还 (hái)",
+          "aliases": [
+            "还",
+            "hái",
+            "hai",
+            "還"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "就 (jiù)",
+          "aliases": [
+            "就",
+            "jiù",
+            "jiu"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "才 (cái)",
+          "aliases": [
+            "才",
+            "cái",
+            "cai"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "真 (zhēn)",
+          "aliases": [
+            "真",
+            "zhēn",
+            "zhen"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "非常 (fēicháng)",
+          "aliases": [
+            "非常",
+            "fēicháng",
+            "feichang"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "最 (zuì)",
+          "aliases": [
+            "最",
+            "zuì",
+            "zui"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "再 (zài)",
+          "aliases": [
+            "再",
+            "zài",
+            "zai"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "又 (yòu)",
+          "aliases": [
+            "又",
+            "yòu",
+            "you"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "常常 (chángcháng)",
+          "aliases": [
+            "常常",
+            "chángcháng",
+            "changchang",
+            "常"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "已经 (yǐjīng)",
+          "aliases": [
+            "已经",
+            "yǐjīng",
+            "yijing",
+            "已經"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "一起 (yìqǐ)",
+          "aliases": [
+            "一起",
+            "yìqǐ",
+            "yiqi"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "一定 (yídìng)",
+          "aliases": [
+            "一定",
+            "yídìng",
+            "yiding"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "刚 (gāng)",
+          "aliases": [
+            "刚",
+            "gāng",
+            "gang",
+            "剛"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "只 (zhǐ)",
+          "aliases": [
+            "只",
+            "zhǐ",
+            "zhi"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "特别 (tèbié)",
+          "aliases": [
+            "特别",
+            "tèbié",
+            "tebie",
+            "特別"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "更 (gèng)",
+          "aliases": [
+            "更",
+            "gèng",
+            "geng"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "比较 (bǐjiào)",
+          "aliases": [
+            "比较",
+            "bǐjiào",
+            "bijiao",
+            "比較"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "有点儿 (yǒudiǎnr)",
+          "aliases": [
+            "有点儿",
+            "yǒudiǎnr",
+            "youdianr",
+            "有點兒",
+            "有点",
+            "yǒudiǎn"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "正在 (zhèngzài)",
+          "aliases": [
+            "正在",
+            "zhèngzài",
+            "zhengzai"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "马上 (mǎshàng)",
+          "aliases": [
+            "马上",
+            "mǎshàng",
+            "mashang",
+            "馬上"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "先 (xiān)",
+          "aliases": [
+            "先",
+            "xiān",
+            "xian"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "一共 (yígòng)",
+          "aliases": [
+            "一共",
+            "yígòng",
+            "yigong"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "当然 (dāngrán)",
+          "aliases": [
+            "当然",
+            "dāngrán",
+            "dangran",
+            "當然"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "别 (bié)",
+          "aliases": [
+            "别",
+            "bié",
+            "bie",
+            "別"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "挺 (tǐng)",
+          "aliases": [
+            "挺",
+            "tǐng",
+            "ting"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "总是 (zǒngshì)",
+          "aliases": [
+            "总是",
+            "zǒngshì",
+            "zongshi",
+            "總是"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "经常 (jīngcháng)",
+          "aliases": [
+            "经常",
+            "jīngcháng",
+            "jingchang",
+            "經常"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "也许 (yěxǔ)",
+          "aliases": [
+            "也许",
+            "yěxǔ",
+            "yexu",
+            "也許"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "然后 (ránhòu)",
+          "aliases": [
+            "然后",
+            "ránhòu",
+            "ranhou",
+            "然後"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "一直 (yìzhí)",
+          "aliases": [
+            "一直",
+            "yìzhí",
+            "yizhi"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "刚才 (gāngcái)",
+          "aliases": [
+            "刚才",
+            "gāngcái",
+            "gangcai",
+            "剛才"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "有时候 (yǒu shíhou)",
+          "aliases": [
+            "有时候",
+            "yǒu shíhou",
+            "you shihou",
+            "有時候"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "其实 (qíshí)",
+          "aliases": [
+            "其实",
+            "qíshí",
+            "qishi",
+            "其實"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "互相 (hùxiāng)",
+          "aliases": [
+            "互相",
+            "hùxiāng",
+            "huxiang"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a Chinese conjunction or linking word",
+      "answers": [
+        {
+          "text": "和 (hé)",
+          "aliases": [
+            "和",
+            "hé",
+            "he"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "跟 (gēn)",
+          "aliases": [
+            "跟",
+            "gēn",
+            "gen"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "因为 (yīnwèi)",
+          "aliases": [
+            "因为",
+            "yīnwèi",
+            "yinwei",
+            "因為"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "所以 (suǒyǐ)",
+          "aliases": [
+            "所以",
+            "suǒyǐ",
+            "suoyi"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "但是 (dànshì)",
+          "aliases": [
+            "但是",
+            "dànshì",
+            "danshi"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "可是 (kěshì)",
+          "aliases": [
+            "可是",
+            "kěshì",
+            "keshi"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "还是 (háishi)",
+          "aliases": [
+            "还是",
+            "háishi",
+            "haishi",
+            "還是"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "或者 (huòzhě)",
+          "aliases": [
+            "或者",
+            "huòzhě",
+            "huozhe"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "如果 (rúguǒ)",
+          "aliases": [
+            "如果",
+            "rúguǒ",
+            "ruguo"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "虽然 (suīrán)",
+          "aliases": [
+            "虽然",
+            "suīrán",
+            "suiran",
+            "雖然"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "而且 (érqiě)",
+          "aliases": [
+            "而且",
+            "érqiě",
+            "erqie"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "然后 (ránhòu)",
+          "aliases": [
+            "然后",
+            "ránhòu",
+            "ranhou",
+            "然後"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "先…再… (xiān...zài)",
+          "aliases": [
+            "先…再…",
+            "xiān...zài",
+            "xian...zai"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "一边…一边… (yìbiān...yìbiān)",
+          "aliases": [
+            "一边…一边…",
+            "yìbiān...yìbiān",
+            "yibian...yibian",
+            "一边",
+            "一邊"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "不但…而且… (búdàn...érqiě)",
+          "aliases": [
+            "不但…而且…",
+            "búdàn...érqiě",
+            "budan...erqie",
+            "不但"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "要是 (yàoshi)",
+          "aliases": [
+            "要是",
+            "yàoshi",
+            "yaoshi"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "不过 (búguò)",
+          "aliases": [
+            "不过",
+            "búguò",
+            "buguo",
+            "不過"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "那么 (nàme)",
+          "aliases": [
+            "那么",
+            "nàme",
+            "name",
+            "那麼"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "除了…以外 (chúle...yǐwài)",
+          "aliases": [
+            "除了…以外",
+            "chúle...yǐwài",
+            "chule...yiwai",
+            "除了"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "只要 (zhǐyào)",
+          "aliases": [
+            "只要",
+            "zhǐyào",
+            "zhiyao"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "一…就… (yī...jiù)",
+          "aliases": [
+            "一…就…",
+            "yī...jiù",
+            "yi...jiu"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "于是 (yúshì)",
+          "aliases": [
+            "于是",
+            "yúshì",
+            "yushi",
+            "於是"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "另外 (lìngwài)",
+          "aliases": [
+            "另外",
+            "lìngwài",
+            "lingwai"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "并且 (bìngqiě)",
+          "aliases": [
+            "并且",
+            "bìngqiě",
+            "bingqie",
+            "並且"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "因此 (yīncǐ)",
+          "aliases": [
+            "因此",
+            "yīncǐ",
+            "yinci"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "或是 (huòshì)",
+          "aliases": [
+            "或是",
+            "huòshì",
+            "huoshi"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "那 (nà)",
+          "aliases": [
+            "那",
+            "nà",
+            "na"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a Chinese modal or auxiliary verb",
+      "answers": [
+        {
+          "text": "会 (huì)",
+          "aliases": [
+            "会",
+            "huì",
+            "hui",
+            "會"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "能 (néng)",
+          "aliases": [
+            "能",
+            "néng",
+            "neng"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "可以 (kěyǐ)",
+          "aliases": [
+            "可以",
+            "kěyǐ",
+            "keyi"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "要 (yào)",
+          "aliases": [
+            "要",
+            "yào",
+            "yao"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "想 (xiǎng)",
+          "aliases": [
+            "想",
+            "xiǎng",
+            "xiang"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "应该 (yīnggāi)",
+          "aliases": [
+            "应该",
+            "yīnggāi",
+            "yinggai",
+            "應該"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "得 (děi)",
+          "aliases": [
+            "得",
+            "děi",
+            "dei"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "愿意 (yuànyì)",
+          "aliases": [
+            "愿意",
+            "yuànyì",
+            "yuanyi",
+            "願意"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "必须 (bìxū)",
+          "aliases": [
+            "必须",
+            "bìxū",
+            "bixu",
+            "必須"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "可能 (kěnéng)",
+          "aliases": [
+            "可能",
+            "kěnéng",
+            "keneng"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "需要 (xūyào)",
+          "aliases": [
+            "需要",
+            "xūyào",
+            "xuyao"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "敢 (gǎn)",
+          "aliases": [
+            "敢",
+            "gǎn",
+            "gan"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "肯 (kěn)",
+          "aliases": [
+            "肯",
+            "kěn",
+            "ken"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "打算 (dǎsuàn)",
+          "aliases": [
+            "打算",
+            "dǎsuàn",
+            "dasuan"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "准备 (zhǔnbèi)",
+          "aliases": [
+            "准备",
+            "zhǔnbèi",
+            "zhunbei",
+            "準備"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "希望 (xīwàng)",
+          "aliases": [
+            "希望",
+            "xīwàng",
+            "xiwang"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "应当 (yīngdāng)",
+          "aliases": [
+            "应当",
+            "yīngdāng",
+            "yingdang",
+            "應當"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "不用 (búyòng)",
+          "aliases": [
+            "不用",
+            "búyòng",
+            "buyong"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a Chinese word for an occupation or role",
+      "answers": [
+        {
+          "text": "老师 (lǎoshī)",
+          "aliases": [
+            "老师",
+            "lǎoshī",
+            "laoshi",
+            "老師"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "学生 (xuésheng)",
+          "aliases": [
+            "学生",
+            "xuésheng",
+            "xuesheng",
+            "學生"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "医生 (yīshēng)",
+          "aliases": [
+            "医生",
+            "yīshēng",
+            "yisheng",
+            "醫生",
+            "大夫",
+            "dàifu"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "律师 (lǜshī)",
+          "aliases": [
+            "律师",
+            "lǜshī",
+            "lushi",
+            "lvshi",
+            "律師"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "工程师 (gōngchéngshī)",
+          "aliases": [
+            "工程师",
+            "gōngchéngshī",
+            "gongchengshi",
+            "工程師"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "护士 (hùshi)",
+          "aliases": [
+            "护士",
+            "hùshi",
+            "hushi",
+            "護士"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "售货员 (shòuhuòyuán)",
+          "aliases": [
+            "售货员",
+            "shòuhuòyuán",
+            "shouhuoyuan",
+            "售貨員"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "服务员 (fúwùyuán)",
+          "aliases": [
+            "服务员",
+            "fúwùyuán",
+            "fuwuyuan",
+            "服務員"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "司机 (sījī)",
+          "aliases": [
+            "司机",
+            "sījī",
+            "siji",
+            "司機"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "警察 (jǐngchá)",
+          "aliases": [
+            "警察",
+            "jǐngchá",
+            "jingcha"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "经理 (jīnglǐ)",
+          "aliases": [
+            "经理",
+            "jīnglǐ",
+            "jingli",
+            "經理"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "记者 (jìzhě)",
+          "aliases": [
+            "记者",
+            "jìzhě",
+            "jizhe",
+            "記者"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "演员 (yǎnyuán)",
+          "aliases": [
+            "演员",
+            "yǎnyuán",
+            "yanyuan",
+            "演員"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "歌手 (gēshǒu)",
+          "aliases": [
+            "歌手",
+            "gēshǒu",
+            "geshou"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "作家 (zuòjiā)",
+          "aliases": [
+            "作家",
+            "zuòjiā",
+            "zuojia"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "厨师 (chúshī)",
+          "aliases": [
+            "厨师",
+            "chúshī",
+            "chushi",
+            "廚師"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "农民 (nóngmín)",
+          "aliases": [
+            "农民",
+            "nóngmín",
+            "nongmin",
+            "農民"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "教授 (jiàoshòu)",
+          "aliases": [
+            "教授",
+            "jiàoshòu",
+            "jiaoshou"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "大学生 (dàxuéshēng)",
+          "aliases": [
+            "大学生",
+            "dàxuéshēng",
+            "daxuesheng",
+            "大學生"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "研究生 (yánjiūshēng)",
+          "aliases": [
+            "研究生",
+            "yánjiūshēng",
+            "yanjiusheng"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "中学生 (zhōngxuéshēng)",
+          "aliases": [
+            "中学生",
+            "zhōngxuéshēng",
+            "zhongxuesheng",
+            "中學生"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "老板 (lǎobǎn)",
+          "aliases": [
+            "老板",
+            "lǎobǎn",
+            "laoban",
+            "老闆"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "秘书 (mìshū)",
+          "aliases": [
+            "秘书",
+            "mìshū",
+            "mishu",
+            "秘書"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "会计 (kuàijì)",
+          "aliases": [
+            "会计",
+            "kuàijì",
+            "kuaiji",
+            "會計"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "科学家 (kēxuéjiā)",
+          "aliases": [
+            "科学家",
+            "kēxuéjiā",
+            "kexuejia",
+            "科學家"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "画家 (huàjiā)",
+          "aliases": [
+            "画家",
+            "huàjiā",
+            "huajia",
+            "畫家"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "工人 (gōngrén)",
+          "aliases": [
+            "工人",
+            "gōngrén",
+            "gongren"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "运动员 (yùndòngyuán)",
+          "aliases": [
+            "运动员",
+            "yùndòngyuán",
+            "yundongyuan",
+            "運動員"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "校长 (xiàozhǎng)",
+          "aliases": [
+            "校长",
+            "xiàozhǎng",
+            "xiaozhang",
+            "校長"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "留学生 (liúxuéshēng)",
+          "aliases": [
+            "留学生",
+            "liúxuéshēng",
+            "liuxuesheng",
+            "留學生"
+          ],
+          "commonness": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3220 @@
+{
+  "course": {
+    "id": "cognitive-ai",
+    "code": "EN.601.473",
+    "name": "Cognitive Artificial Intelligence",
+    "year": "2026-2027",
+    "department": "Computer Science"
+  },
+  "questions": [
+    {
+      "prompt": "Name a cognitive capacity or domain of human cognition studied in Cognitive AI",
+      "answers": [
+        {
+          "text": "Intuitive physics",
+          "aliases": [
+            "physical reasoning",
+            "physics"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Theory of Mind",
+          "aliases": [
+            "ToM",
+            "mentalizing",
+            "mind reading"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Intuitive psychology",
+          "aliases": [
+            "social reasoning"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Concept learning",
+          "aliases": [
+            "Bayesian concept learning",
+            "concepts"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Causal reasoning",
+          "aliases": [
+            "causality",
+            "causal inference"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Decision-making",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Planning",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Language",
+          "aliases": [
+            "language understanding"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Pragmatics",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Moral judgment",
+          "aliases": [
+            "morality",
+            "moral reasoning"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Object permanence",
+          "aliases": [
+            "object perception",
+            "objects"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Number sense",
+          "aliases": [
+            "numerical cognition",
+            "number"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Perception",
+          "aliases": [
+            "vision",
+            "scene understanding"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Categorization",
+          "aliases": [
+            "generalization"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Tool use",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Learning to learn",
+          "aliases": [
+            "meta-learning"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Few-shot learning",
+          "aliases": [
+            "one-shot learning"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Compositionality",
+          "aliases": [
+            "compositional reasoning"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Analogy",
+          "aliases": [
+            "analogical reasoning"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Memory",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Spatial reasoning",
+          "aliases": [
+            "navigation",
+            "spatial cognition"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Imitation",
+          "aliases": [
+            "social learning"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Inductive reasoning",
+          "aliases": [
+            "induction"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Common sense",
+          "aliases": [
+            "commonsense reasoning"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Value alignment",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Abstraction",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Attention",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Cooperation",
+          "aliases": [
+            "collaboration"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Communication",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name an inference algorithm for probabilistic models (exact or approximate)",
+      "answers": [
+        {
+          "text": "Rejection sampling",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Importance sampling",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Likelihood weighting",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "MCMC",
+          "aliases": [
+            "Markov chain Monte Carlo"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Metropolis-Hastings",
+          "aliases": [
+            "Metropolis"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Gibbs sampling",
+          "aliases": [
+            "Gibbs"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Hamiltonian Monte Carlo",
+          "aliases": [
+            "HMC",
+            "NUTS"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Sequential Monte Carlo",
+          "aliases": [
+            "SMC",
+            "particle filter",
+            "particle filtering"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Variational inference",
+          "aliases": [
+            "VI",
+            "variational Bayes"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Mean-field variational inference",
+          "aliases": [
+            "mean field"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Amortized inference",
+          "aliases": [
+            "neural amortized inference"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Belief propagation",
+          "aliases": [
+            "sum-product",
+            "message passing",
+            "loopy belief propagation"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Expectation propagation",
+          "aliases": [
+            "EP"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Ancestral sampling",
+          "aliases": [
+            "forward sampling",
+            "prior sampling"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Variable elimination",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Enumeration",
+          "aliases": [
+            "exact enumeration",
+            "inference by enumeration"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Junction tree algorithm",
+          "aliases": [
+            "junction tree",
+            "clique tree"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Forward-backward algorithm",
+          "aliases": [
+            "forward algorithm"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Laplace approximation",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Simulated annealing",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Slice sampling",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Langevin dynamics",
+          "aliases": [
+            "Langevin MCMC",
+            "SGLD"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Importance resampling",
+          "aliases": [
+            "sampling importance resampling",
+            "SIR"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Annealed importance sampling",
+          "aliases": [
+            "AIS"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Approximate Bayesian computation",
+          "aliases": [
+            "ABC"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Kalman filter",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Viterbi algorithm",
+          "aliases": [
+            "Viterbi",
+            "max-product"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Expectation-maximization",
+          "aliases": [
+            "EM"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Reversible jump MCMC",
+          "aliases": [
+            "RJMCMC"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a probabilistic programming language or library",
+      "answers": [
+        {
+          "text": "WebPPL",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Church",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Stan",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Pyro",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "NumPyro",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Gen",
+          "aliases": [
+            "Gen.jl"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "PyMC",
+          "aliases": [
+            "PyMC3"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Edward",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Anglican",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "BLOG",
+          "aliases": [
+            "Bayesian Logic"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Infer.NET",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Turing.jl",
+          "aliases": [
+            "Turing"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Venture",
+          "aliases": [
+            "VentureScript"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Figaro",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "TensorFlow Probability",
+          "aliases": [
+            "TFP"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "JAGS",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "BUGS",
+          "aliases": [
+            "WinBUGS"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Birch",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "ProbLog",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "memo",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Hakaru",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Omega",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Scenic",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Dice",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Bean Machine",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Psi",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hansei",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "IBAL",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Picture",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "GenJAX",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a researcher associated with computational cognitive science or cognitive AI",
+      "answers": [
+        {
+          "text": "Josh Tenenbaum",
+          "aliases": [
+            "Tenenbaum",
+            "Joshua Tenenbaum"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Tom Griffiths",
+          "aliases": [
+            "Griffiths",
+            "Thomas Griffiths"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Noah Goodman",
+          "aliases": [
+            "Goodman"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "David Marr",
+          "aliases": [
+            "Marr"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Brenden Lake",
+          "aliases": [
+            "Lake"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Tomer Ullman",
+          "aliases": [
+            "Ullman"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Sam Gershman",
+          "aliases": [
+            "Gershman",
+            "Samuel Gershman"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Chris Baker",
+          "aliases": [
+            "Chris L. Baker"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Rebecca Saxe",
+          "aliases": [
+            "Saxe"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Elizabeth Spelke",
+          "aliases": [
+            "Spelke"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Alison Gopnik",
+          "aliases": [
+            "Gopnik"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Judea Pearl",
+          "aliases": [
+            "Pearl"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Tianmin Shu",
+          "aliases": [
+            "Shu"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Laura Schulz",
+          "aliases": [
+            "Schulz"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Nick Chater",
+          "aliases": [
+            "Chater"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Fei Xu",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Kevin Murphy",
+          "aliases": [
+            "Murphy"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Stuart Russell",
+          "aliases": [
+            "Russell"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Peter Norvig",
+          "aliases": [
+            "Norvig"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Peter Battaglia",
+          "aliases": [
+            "Battaglia"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Jessica Hamrick",
+          "aliases": [
+            "Hamrick"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Kelsey Allen",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Julian Jara-Ettinger",
+          "aliases": [
+            "Jara-Ettinger"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Michael Frank",
+          "aliases": [
+            "Mike Frank"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Steven Piantadosi",
+          "aliases": [
+            "Piantadosi"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Daniel Kahneman",
+          "aliases": [
+            "Kahneman"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Amos Tversky",
+          "aliases": [
+            "Tversky"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Herbert Simon",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Allen Newell",
+          "aliases": [
+            "Newell"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Geoffrey Hinton",
+          "aliases": [
+            "Hinton"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Yann LeCun",
+          "aliases": [
+            "LeCun"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Yoshua Bengio",
+          "aliases": [
+            "Bengio"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Zoubin Ghahramani",
+          "aliases": [
+            "Ghahramani"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Vikash Mansinghka",
+          "aliases": [
+            "Mansinghka"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Daniel Dennett",
+          "aliases": [
+            "Dennett"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Fritz Heider",
+          "aliases": [
+            "Heider"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Marianne Simmel",
+          "aliases": [
+            "Simmel"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Gergely Csibra",
+          "aliases": [
+            "Csibra"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "György Gergely",
+          "aliases": [
+            "Gyorgy Gergely"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Susan Carey",
+          "aliases": [
+            "Carey"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Renée Baillargeon",
+          "aliases": [
+            "Baillargeon"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Ilker Yildirim",
+          "aliases": [
+            "Yildirim"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Kevin Smith",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Leslie Kaelbling",
+          "aliases": [
+            "Kaelbling"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Andrew Ng",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Paul Grice",
+          "aliases": [
+            "Grice"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Jean Piaget",
+          "aliases": [
+            "Piaget"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Alan Turing",
+          "aliases": [
+            "Turing"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Andreas Stuhlmüller",
+          "aliases": [
+            "Stuhlmuller"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Max Kleiman-Weiner",
+          "aliases": [
+            "Kleiman-Weiner"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Fiery Cushman",
+          "aliases": [
+            "Cushman"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Joshua Greene",
+          "aliases": [
+            "Greene"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Josh McDermott",
+          "aliases": [
+            "McDermott"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Roger Shepard",
+          "aliases": [
+            "Shepard"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "John Anderson",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Edward Vul",
+          "aliases": [
+            "Vul"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a classic experiment, paradigm, or benchmark in cognitive science or cognitive AI",
+      "answers": [
+        {
+          "text": "Number game",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Heider-Simmel animation",
+          "aliases": [
+            "Heider and Simmel",
+            "Heider-Simmel"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Sally-Anne test",
+          "aliases": [
+            "Sally-Anne",
+            "false belief task"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Smarties task",
+          "aliases": [
+            "unexpected contents task"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Violation of expectation",
+          "aliases": [
+            "VoE",
+            "looking time"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Block tower stability judgments",
+          "aliases": [
+            "tower of blocks",
+            "Jenga towers",
+            "block towers"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Michotte launching",
+          "aliases": [
+            "launching effect",
+            "Michotte"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Omniglot",
+          "aliases": [
+            "character learning"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Tufa word learning",
+          "aliases": [
+            "tufas"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Wason selection task",
+          "aliases": [
+            "Wason"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Linda problem",
+          "aliases": [
+            "conjunction fallacy"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Monty Hall problem",
+          "aliases": [
+            "Monty Hall"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Stroop task",
+          "aliases": [
+            "Stroop"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Ultimatum game",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Trolley problem",
+          "aliases": [
+            "trolley"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Food truck experiment",
+          "aliases": [
+            "food trucks",
+            "BToM food truck"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Teleological stance experiment",
+          "aliases": [
+            "rational action (Gergely & Csibra)",
+            "Gergely and Csibra"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Tower of Hanoi",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Balance beam",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Drawbridge experiment",
+          "aliases": [
+            "Baillargeon drawbridge"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Wug test",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Reference game",
+          "aliases": [
+            "signaling game"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Plinko",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Physion",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "AGENT benchmark",
+          "aliases": [
+            "AGENT"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Baby Intuitions Benchmark",
+          "aliases": [
+            "BIB"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Helper-hinderer study",
+          "aliases": [
+            "helping and hindering"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Marshmallow test",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "ARC",
+          "aliases": [
+            "Abstraction and Reasoning Corpus"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "IntPhys",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Prisoner's dilemma",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Footbridge dilemma",
+          "aliases": [
+            "footbridge"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a term from Bayesian modeling",
+      "answers": [
+        {
+          "text": "Prior",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Likelihood",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Posterior",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Evidence",
+          "aliases": [
+            "marginal likelihood"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Bayes' rule",
+          "aliases": [
+            "Bayes' theorem"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Hypothesis space",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Size principle",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Bayesian Occam's razor",
+          "aliases": [
+            "Occam's razor"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Conjugate prior",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "MAP estimate",
+          "aliases": [
+            "maximum a posteriori",
+            "MAP"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Maximum likelihood",
+          "aliases": [
+            "MLE",
+            "maximum likelihood estimate"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Posterior predictive",
+          "aliases": [
+            "posterior predictive distribution"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Prior predictive",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Generalization",
+          "aliases": [
+            "generalization function"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Hierarchical Bayesian model",
+          "aliases": [
+            "hierarchical model"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Overhypothesis",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Normalizing constant",
+          "aliases": [
+            "normalization"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Strong sampling",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Weak sampling",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Bayesian model averaging",
+          "aliases": [
+            "hypothesis averaging"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Credible interval",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Model selection",
+          "aliases": [
+            "model comparison"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Bayes factor",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Likelihood ratio",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Belief update",
+          "aliases": [
+            "updating"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Uninformative prior",
+          "aliases": [
+            "uniform prior"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Inverse probability",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Latent variable",
+          "aliases": [
+            "hidden variable"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Sampling assumption",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Empirical Bayes",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a component or concept of Bayesian networks / graphical models",
+      "answers": [
+        {
+          "text": "Node",
+          "aliases": [
+            "random variable"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Edge",
+          "aliases": [
+            "directed edge",
+            "arrow"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "DAG",
+          "aliases": [
+            "directed acyclic graph"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Parent",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Child",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "CPT",
+          "aliases": [
+            "conditional probability table"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Joint distribution",
+          "aliases": [
+            "joint probability"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Factorization",
+          "aliases": [
+            "chain rule"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Conditional independence",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "d-separation",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Markov blanket",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Explaining away",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "V-structure",
+          "aliases": [
+            "collider",
+            "common effect"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Common cause",
+          "aliases": [
+            "fork"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Causal chain",
+          "aliases": [
+            "chain"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Ancestor",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Descendant",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Root node",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Leaf node",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Evidence",
+          "aliases": [
+            "observed variable"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Query variable",
+          "aliases": [
+            "query"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Hidden variable",
+          "aliases": [
+            "latent variable"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Plate notation",
+          "aliases": [
+            "plates"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Markov random field",
+          "aliases": [
+            "MRF",
+            "undirected graphical model"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Factor graph",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Moralization",
+          "aliases": [
+            "moral graph"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Marginalization",
+          "aliases": [
+            "marginal"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Local conditional distribution",
+          "aliases": [
+            "local conditional"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Topological order",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Intervention",
+          "aliases": [
+            "do-operator"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a concept from decision-making, planning, or reinforcement learning",
+      "answers": [
+        {
+          "text": "MDP",
+          "aliases": [
+            "Markov decision process"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "POMDP",
+          "aliases": [
+            "partially observable Markov decision process"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "State",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Action",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Reward",
+          "aliases": [
+            "reward function"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Policy",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Value function",
+          "aliases": [
+            "value"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Q-function",
+          "aliases": [
+            "Q-value",
+            "action-value function"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Bellman equation",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Discount factor",
+          "aliases": [
+            "gamma"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Transition function",
+          "aliases": [
+            "transition probability",
+            "dynamics"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Value iteration",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Policy iteration",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Q-learning",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Boltzmann rationality",
+          "aliases": [
+            "softmax policy",
+            "noisy rational",
+            "Boltzmann policy"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Utility",
+          "aliases": [
+            "expected utility"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Belief state",
+          "aliases": [
+            "belief"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Model-based RL",
+          "aliases": [
+            "model-based"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Model-free RL",
+          "aliases": [
+            "model-free"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Inverse reinforcement learning",
+          "aliases": [
+            "IRL"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Inverse planning",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Monte Carlo tree search",
+          "aliases": [
+            "MCTS"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Horizon",
+          "aliases": [
+            "planning horizon"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Exploration-exploitation tradeoff",
+          "aliases": [
+            "exploration",
+            "exploitation"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Temporal difference learning",
+          "aliases": [
+            "TD learning"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Rationality parameter",
+          "aliases": [
+            "inverse temperature",
+            "beta"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Goal-conditioned policy",
+          "aliases": [
+            "goal"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Cost function",
+          "aliases": [
+            "cost"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Dynamic programming",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "A* search",
+          "aliases": [
+            "A star"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Options framework",
+          "aliases": [
+            "hierarchical RL"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Multi-agent RL",
+          "aliases": [
+            "MARL"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a concept related to Theory of Mind or social reasoning",
+      "answers": [
+        {
+          "text": "Belief",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Desire",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Intention",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Goal",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "False belief",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Inverse planning",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Bayesian Theory of Mind",
+          "aliases": [
+            "BToM"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Principle of rational action",
+          "aliases": [
+            "rationality principle",
+            "efficiency principle"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Naive utility calculus",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Recursive reasoning",
+          "aliases": [
+            "recursive mentalizing",
+            "level-k reasoning"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "I-POMDP",
+          "aliases": [
+            "interactive POMDP"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Joint attention",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Perspective taking",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Helping",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Hindering",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Cooperation",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Competition",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Social goals",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Emotion",
+          "aliases": [
+            "emotions"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Trust",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Deception",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Pragmatics",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Rational Speech Act",
+          "aliases": [
+            "RSA"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Common ground",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Mental states",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Teleological stance",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Intentional stance",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Mentalizing",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Epistemic state",
+          "aliases": [
+            "knowledge"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Preferences",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Second-order belief",
+          "aliases": [
+            "nested beliefs"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Communication",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Imitation",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a concept from pragmatics or the Rational Speech Act framework",
+      "answers": [
+        {
+          "text": "Literal listener",
+          "aliases": [
+            "L0"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Pragmatic speaker",
+          "aliases": [
+            "S1",
+            "speaker"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Pragmatic listener",
+          "aliases": [
+            "L1"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Scalar implicature",
+          "aliases": [
+            "implicature"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Utterance cost",
+          "aliases": [
+            "cost"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Rationality parameter",
+          "aliases": [
+            "alpha",
+            "speaker optimality"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Gricean maxims",
+          "aliases": [
+            "Grice's maxims"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Maxim of quantity",
+          "aliases": [
+            "quantity"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Maxim of quality",
+          "aliases": [
+            "quality"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Maxim of relation",
+          "aliases": [
+            "relevance",
+            "relation"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Maxim of manner",
+          "aliases": [
+            "manner"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Cooperative principle",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Reference game",
+          "aliases": [
+            "referential game"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Informativity",
+          "aliases": [
+            "informativeness"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Common ground",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Prior over referents",
+          "aliases": [
+            "salience prior"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Ad hoc implicature",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Hyperbole",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Irony",
+          "aliases": [
+            "sarcasm"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Politeness",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Vagueness",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Question under discussion",
+          "aliases": [
+            "QUD"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Lexical uncertainty",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Semantics",
+          "aliases": [
+            "literal meaning"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Utility",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Recursion depth",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Speaker's knowledge state",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Metaphor",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a physical property or concept an intuitive physics model reasons about",
+      "answers": [
+        {
+          "text": "Mass",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Friction",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Elasticity",
+          "aliases": [
+            "restitution",
+            "coefficient of restitution",
+            "bounciness"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Velocity",
+          "aliases": [
+            "speed"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Gravity",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Collision",
+          "aliases": [
+            "collisions"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Force",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Shape",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Position",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Momentum",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Rigid body",
+          "aliases": [
+            "rigid bodies"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Perceptual noise",
+          "aliases": [
+            "noise"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Physics engine",
+          "aliases": [
+            "game engine",
+            "simulator",
+            "physics simulator"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Density",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Support",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Stability",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Containment",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Occlusion",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Solidity",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Continuity",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Cohesion",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Inertia",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Acceleration",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Rotation",
+          "aliases": [
+            "angular velocity"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Fluids",
+          "aliases": [
+            "liquids"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Viscosity",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Torque",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Center of mass",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Material",
+          "aliases": [
+            "material properties"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Elastic collision",
+          "aliases": [
+            "inelastic collision"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Trajectory",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a neural network architecture or deep learning model type",
+      "answers": [
+        {
+          "text": "Transformer",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Large language model",
+          "aliases": [
+            "LLM"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "CNN",
+          "aliases": [
+            "convolutional neural network",
+            "ConvNet"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "RNN",
+          "aliases": [
+            "recurrent neural network"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "LSTM",
+          "aliases": [
+            "long short-term memory"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "VAE",
+          "aliases": [
+            "variational autoencoder"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "GAN",
+          "aliases": [
+            "generative adversarial network"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "MLP",
+          "aliases": [
+            "multilayer perceptron",
+            "feedforward network",
+            "fully connected network"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Graph neural network",
+          "aliases": [
+            "GNN"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Diffusion model",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Interaction network",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "World model",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Deep Q-network",
+          "aliases": [
+            "DQN"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Normalizing flow",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Autoencoder",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "ResNet",
+          "aliases": [
+            "residual network"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Neural process",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "JEPA",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Vision-language model",
+          "aliases": [
+            "VLM"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Neural radiance field",
+          "aliases": [
+            "NeRF"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "GRU",
+          "aliases": [
+            "gated recurrent unit"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Mixture of experts",
+          "aliases": [
+            "MoE"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Vision transformer",
+          "aliases": [
+            "ViT"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "U-Net",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Restricted Boltzmann machine",
+          "aliases": [
+            "RBM"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Hopfield network",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Capsule network",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "State space model",
+          "aliases": [
+            "Mamba"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Inference network",
+          "aliases": [
+            "recognition network",
+            "encoder"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a probability distribution",
+      "answers": [
+        {
+          "text": "Gaussian",
+          "aliases": [
+            "normal",
+            "normal distribution"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Uniform",
+          "aliases": [
+            "uniform distribution"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Bernoulli",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Binomial",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Beta",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Dirichlet",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Categorical",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Multinomial",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Poisson",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Exponential",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Gamma",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Geometric",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Laplace",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Student's t",
+          "aliases": [
+            "t distribution"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Cauchy",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Log-normal",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Chi-squared",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Wishart",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Von Mises",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Gumbel",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Negative binomial",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hypergeometric",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Weibull",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Pareto",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Boltzmann distribution",
+          "aliases": [
+            "softmax"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Chinese restaurant process",
+          "aliases": [
+            "CRP"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Dirichlet process",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Multivariate Gaussian",
+          "aliases": [
+            "multivariate normal"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Gaussian process",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Beta-binomial",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Inverse gamma",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Zipf",
+          "aliases": [
+            "Zipfian"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a concept from causal reasoning",
+      "answers": [
+        {
+          "text": "Intervention",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "do-calculus",
+          "aliases": [
+            "do operator",
+            "do()"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Counterfactual",
+          "aliases": [
+            "counterfactuals"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Confounder",
+          "aliases": [
+            "confounding"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Causal graph",
+          "aliases": [
+            "causal diagram"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Causal Bayes net",
+          "aliases": [
+            "causal Bayesian network"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Common cause",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Common effect",
+          "aliases": [
+            "collider"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Explaining away",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Randomized experiment",
+          "aliases": [
+            "randomized controlled trial",
+            "RCT"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Causal strength",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Power PC theory",
+          "aliases": [
+            "causal power"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "ΔP",
+          "aliases": [
+            "delta P"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Causal support",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Actual causation",
+          "aliases": [
+            "token causation"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Causal selection",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Structural causal model",
+          "aliases": [
+            "SCM",
+            "structural equation model"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Backdoor criterion",
+          "aliases": [
+            "backdoor adjustment"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Instrumental variable",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Granger causality",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Correlation vs causation",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Counterfactual simulation model",
+          "aliases": [
+            "CSM"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Causal structure learning",
+          "aliases": [
+            "structure learning"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Mediator",
+          "aliases": [
+            "mediation"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Ladder of causation",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Causal chain",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Necessity and sufficiency",
+          "aliases": [
+            "necessary cause",
+            "sufficient cause"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a concept from moral judgment or value alignment",
+      "answers": [
+        {
+          "text": "Trolley problem",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Footbridge dilemma",
+          "aliases": [
+            "footbridge"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Doctrine of double effect",
+          "aliases": [
+            "double effect"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Utilitarianism",
+          "aliases": [
+            "consequentialism"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Deontology",
+          "aliases": [
+            "deontological ethics"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Virtue ethics",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Contractualism",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Intentions",
+          "aliases": [
+            "intent"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Outcomes",
+          "aliases": [
+            "consequences"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Blame",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Praise",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Responsibility",
+          "aliases": [
+            "moral responsibility"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Harm",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Fairness",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Moral luck",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Universalization",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Moral dilemma",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Side-effect effect",
+          "aliases": [
+            "Knobe effect"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Value alignment",
+          "aliases": [
+            "alignment"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Inverse reinforcement learning",
+          "aliases": [
+            "IRL"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Reward hacking",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Specification gaming",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Cooperative inverse reinforcement learning",
+          "aliases": [
+            "CIRL",
+            "assistance game"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "RLHF",
+          "aliases": [
+            "reinforcement learning from human feedback"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Corrigibility",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Rule-based morality",
+          "aliases": [
+            "rules"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Agreement",
+          "aliases": [
+            "virtual bargaining"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Norms",
+          "aliases": [
+            "social norms"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Punishment",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Dual-process theory of moral judgment",
+          "aliases": [
+            "dual process"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a part of an AI or cognitive modeling framework from the \"reverse-engineering the mind\" perspective",
+      "answers": [
+        {
+          "text": "World model",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Agent model",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Model-based reasoning",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Computational level",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Algorithmic level",
+          "aliases": [
+            "representation and algorithm level"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Implementational level",
+          "aliases": [
+            "implementation level",
+            "hardware level"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Marr's three levels",
+          "aliases": [
+            "Marr's levels"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Generative model",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Inverse graphics",
+          "aliases": [
+            "analysis by synthesis"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Resource rationality",
+          "aliases": [
+            "bounded rationality"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Rational analysis",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Probabilistic language of thought",
+          "aliases": [
+            "PLoT",
+            "language of thought"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Probabilistic programming",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Intuitive theories",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Core knowledge",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Start-up software",
+          "aliases": [
+            "developmental start-up software"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Child as scientist",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Program induction",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Inductive bias",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Simulation",
+          "aliases": [
+            "mental simulation"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Game engine in the head",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Amortization",
+          "aliases": [
+            "amortized inference"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Neuro-symbolic models",
+          "aliases": [
+            "neurosymbolic"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Hybrid models",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    }
+  ]
+}

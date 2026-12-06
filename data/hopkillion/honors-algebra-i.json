@@ -1,0 +1,4063 @@
+{
+  "course": {
+    "id": "honors-algebra-i",
+    "code": "AS.110.411",
+    "name": "Honors Algebra I",
+    "year": "2026-2027",
+    "department": "Mathematics"
+  },
+  "questions": [
+    {
+      "prompt": "Name a nonabelian group",
+      "answers": [
+        {
+          "text": "Symmetric group S3",
+          "aliases": [
+            "S3",
+            "Sym(3)",
+            "symmetric group on 3 letters"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Symmetric group Sn (n ≥ 3)",
+          "aliases": [
+            "Sn",
+            "symmetric group",
+            "permutation group"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Quaternion group Q8",
+          "aliases": [
+            "Q8",
+            "quaternion group",
+            "quaternions group"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Dihedral group",
+          "aliases": [
+            "Dn",
+            "D2n",
+            "dihedral"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "D4 (symmetries of the square)",
+          "aliases": [
+            "D4",
+            "dihedral group of order 8",
+            "D8",
+            "symmetries of a square"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Alternating group A4",
+          "aliases": [
+            "A4",
+            "tetrahedral group"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Alternating group An (n ≥ 4)",
+          "aliases": [
+            "An",
+            "alternating group"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "A5",
+          "aliases": [
+            "icosahedral group",
+            "alternating group A5"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "S4",
+          "aliases": [
+            "octahedral group",
+            "symmetric group S4"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "General linear group GLn(R)",
+          "aliases": [
+            "GLn",
+            "general linear group",
+            "GL2(R)",
+            "invertible matrices"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Special linear group SLn(R)",
+          "aliases": [
+            "SLn",
+            "special linear group",
+            "SL2(R)",
+            "SL2(Z)"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Orthogonal group O(n)",
+          "aliases": [
+            "O(n)",
+            "orthogonal group"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Rotation group SO(3)",
+          "aliases": [
+            "SO(3)",
+            "rotation group",
+            "special orthogonal group"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Unitary group U(n)",
+          "aliases": [
+            "U(n)",
+            "unitary group"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "SU(2)",
+          "aliases": [
+            "special unitary group"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Heisenberg group",
+          "aliases": [
+            "Heisenberg"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Free group on two generators",
+          "aliases": [
+            "F2",
+            "free group",
+            "free group of rank 2"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Rubik's cube group",
+          "aliases": [
+            "Rubik's cube"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Monster group",
+          "aliases": [
+            "Monster",
+            "Fischer-Griess monster"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Mathieu group M11",
+          "aliases": [
+            "Mathieu group",
+            "M11"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "PSL(2,7)",
+          "aliases": [
+            "PSL2(F7)",
+            "GL(3,2)"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Dicyclic group",
+          "aliases": [
+            "dicyclic",
+            "binary dihedral group"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Affine group of the line",
+          "aliases": [
+            "affine group",
+            "Aff(1)",
+            "ax+b group"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Semidirect product Z7 ⋊ Z3",
+          "aliases": [
+            "nonabelian group of order 21",
+            "Z7 semidirect Z3"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Projective linear group PGL",
+          "aliases": [
+            "PGL2",
+            "PGL(2,C)",
+            "Möbius group"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Braid group",
+          "aliases": [
+            "braid group B3"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a theorem, lemma, or principle from group theory",
+      "answers": [
+        {
+          "text": "Lagrange's theorem",
+          "aliases": [
+            "Lagrange"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Sylow theorems",
+          "aliases": [
+            "Sylow",
+            "Sylow's theorem",
+            "first Sylow theorem",
+            "Sylow I"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Cauchy's theorem",
+          "aliases": [
+            "Cauchy"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "First isomorphism theorem",
+          "aliases": [
+            "fundamental homomorphism theorem",
+            "first isomorphism"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Second isomorphism theorem",
+          "aliases": [
+            "diamond isomorphism theorem",
+            "second isomorphism"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Third isomorphism theorem",
+          "aliases": [
+            "third isomorphism"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Correspondence theorem",
+          "aliases": [
+            "lattice isomorphism theorem",
+            "fourth isomorphism theorem"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Cayley's theorem",
+          "aliases": [
+            "Cayley"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Orbit-stabilizer theorem",
+          "aliases": [
+            "orbit stabilizer"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Class equation",
+          "aliases": [
+            "class formula"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Jordan-Hölder theorem",
+          "aliases": [
+            "Jordan-Holder",
+            "Jordan Hoelder"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Schreier refinement theorem",
+          "aliases": [
+            "Schreier's theorem",
+            "Schreier"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Zassenhaus lemma",
+          "aliases": [
+            "butterfly lemma"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Burnside's lemma",
+          "aliases": [
+            "Cauchy-Frobenius lemma",
+            "orbit-counting lemma"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Fundamental theorem of finitely generated abelian groups",
+          "aliases": [
+            "structure theorem for finitely generated abelian groups",
+            "classification of finitely generated abelian groups",
+            "FTFGAG"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Nielsen-Schreier theorem",
+          "aliases": [
+            "Nielsen-Schreier"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Burnside's paqb theorem",
+          "aliases": [
+            "Burnside's theorem",
+            "Burnside p^a q^b"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Feit-Thompson theorem",
+          "aliases": [
+            "odd order theorem"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Frattini argument",
+          "aliases": [
+            "Frattini"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Schur-Zassenhaus theorem",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Fermat's little theorem",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Euler's theorem",
+          "aliases": [
+            "Euler-Fermat theorem"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Classification of finite simple groups",
+          "aliases": [
+            "CFSG"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Simplicity of An for n ≥ 5",
+          "aliases": [
+            "An is simple",
+            "A5 is simple"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Krull-Schmidt theorem",
+          "aliases": [
+            "Krull-Remak-Schmidt"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Centers of p-groups are nontrivial",
+          "aliases": [
+            "p-group has nontrivial center"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Groups of prime order are cyclic",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Groups of order p² are abelian",
+          "aliases": [
+            "order p squared is abelian"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Hall's theorem",
+          "aliases": [
+            "Hall subgroups"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a specific subgroup (or kind of subgroup) attached to a group",
+      "answers": [
+        {
+          "text": "Center",
+          "aliases": [
+            "Z(G)",
+            "center of a group"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Normal subgroup",
+          "aliases": [
+            "normal"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Commutator subgroup",
+          "aliases": [
+            "derived subgroup",
+            "[G,G]"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Normalizer",
+          "aliases": [
+            "N(H)",
+            "normaliser"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Centralizer",
+          "aliases": [
+            "C(a)",
+            "centraliser"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Sylow p-subgroup",
+          "aliases": [
+            "Sylow subgroup",
+            "Sylow"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Kernel",
+          "aliases": [
+            "kernel of a homomorphism",
+            "ker"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Image",
+          "aliases": [
+            "image of a homomorphism"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Stabilizer",
+          "aliases": [
+            "isotropy subgroup",
+            "stabiliser",
+            "isotropy group"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Cyclic subgroup generated by an element",
+          "aliases": [
+            "cyclic subgroup"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Trivial subgroup",
+          "aliases": [
+            "identity subgroup",
+            "{e}"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Improper subgroup (G itself)",
+          "aliases": [
+            "whole group",
+            "improper subgroup"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Torsion subgroup",
+          "aliases": [
+            "torsion"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Frattini subgroup",
+          "aliases": [
+            "Φ(G)"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Fitting subgroup",
+          "aliases": [
+            "F(G)"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Characteristic subgroup",
+          "aliases": [
+            "characteristic"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Maximal subgroup",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Normal core",
+          "aliases": [
+            "core"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Normal closure",
+          "aliases": [
+            "conjugate closure"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Socle",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hall subgroup",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Maximal normal subgroup",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Subnormal subgroup",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Index-2 subgroup",
+          "aliases": [
+            "subgroup of index 2"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Alternating subgroup An of Sn",
+          "aliases": [
+            "An in Sn"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Conjugate subgroup",
+          "aliases": [
+            "gHg^-1"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Terms of the lower central series",
+          "aliases": [
+            "lower central series term"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Terms of the upper central series",
+          "aliases": [
+            "upper central series term",
+            "second center"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Subgroup generated by a subset",
+          "aliases": [
+            "generated subgroup"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Rotation subgroup of a dihedral group",
+          "aliases": [
+            "rotations"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a construction that builds a new group from old ones",
+      "answers": [
+        {
+          "text": "Direct product",
+          "aliases": [
+            "product"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Direct sum",
+          "aliases": [
+            "weak direct product",
+            "weak product"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Quotient group",
+          "aliases": [
+            "factor group",
+            "G/N",
+            "quotient"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Semidirect product",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Free product",
+          "aliases": [
+            "coproduct of groups",
+            "coproduct"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Free group",
+          "aliases": [
+            "free group on a set"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Amalgamated free product",
+          "aliases": [
+            "pushout",
+            "free product with amalgamation"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Fiber product",
+          "aliases": [
+            "pullback"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Wreath product",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Abelianization",
+          "aliases": [
+            "G/[G,G]"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Subgroup",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Automorphism group",
+          "aliases": [
+            "Aut(G)"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Inner automorphism group",
+          "aliases": [
+            "Inn(G)"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Outer automorphism group",
+          "aliases": [
+            "Out(G)"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Holomorph",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "HNN extension",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Tensor product (of abelian groups)",
+          "aliases": [
+            "tensor product"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Hom group Hom(A,B)",
+          "aliases": [
+            "Hom(A,B)",
+            "hom group"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Inverse limit",
+          "aliases": [
+            "projective limit"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Direct limit",
+          "aliases": [
+            "inductive limit",
+            "colimit"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Group presentation",
+          "aliases": [
+            "generators and relations",
+            "presentation"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Grothendieck group",
+          "aliases": [
+            "group completion"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Group of units of a ring",
+          "aliases": [
+            "units",
+            "unit group"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Central product",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Opposite group",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Kernel of a homomorphism",
+          "aliases": [
+            "kernel"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Profinite completion",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Cokernel",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a concept or piece of vocabulary from category theory",
+      "answers": [
+        {
+          "text": "Category",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Morphism",
+          "aliases": [
+            "arrow"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Object",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Functor",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Natural transformation",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Isomorphism",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Monomorphism",
+          "aliases": [
+            "mono"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Epimorphism",
+          "aliases": [
+            "epi"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Universal property",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Initial object",
+          "aliases": [
+            "initial"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Terminal object",
+          "aliases": [
+            "final object",
+            "terminal"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Zero object",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Product",
+          "aliases": [
+            "categorical product"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Coproduct",
+          "aliases": [
+            "sum"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Limit",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Colimit",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Pullback",
+          "aliases": [
+            "fibered product",
+            "fiber product"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Pushout",
+          "aliases": [
+            "fibered coproduct"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Equalizer",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Coequalizer",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Adjoint functor",
+          "aliases": [
+            "adjunction",
+            "adjoint"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Forgetful functor",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Free functor",
+          "aliases": [
+            "free object"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Yoneda lemma",
+          "aliases": [
+            "Yoneda"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Opposite category",
+          "aliases": [
+            "dual category"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Commutative diagram",
+          "aliases": [
+            "diagram"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Identity morphism",
+          "aliases": [
+            "identity"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Composition",
+          "aliases": [
+            "composition of morphisms"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Full subcategory",
+          "aliases": [
+            "subcategory"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Faithful functor",
+          "aliases": [
+            "full functor",
+            "fully faithful"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Contravariant functor",
+          "aliases": [
+            "contravariant"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Covariant functor",
+          "aliases": [
+            "covariant"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Endomorphism",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Automorphism",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Groupoid",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Concrete category",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hom-set",
+          "aliases": [
+            "Hom(A,B)"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Equivalence of categories",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a category (in the category-theory sense)",
+      "answers": [
+        {
+          "text": "Sets",
+          "aliases": [
+            "Set",
+            "category of sets"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Groups",
+          "aliases": [
+            "Grp",
+            "category of groups"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Abelian groups",
+          "aliases": [
+            "Ab"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Rings",
+          "aliases": [
+            "Ring"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Commutative rings",
+          "aliases": [
+            "CRing"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Topological spaces",
+          "aliases": [
+            "Top"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Vector spaces over a field",
+          "aliases": [
+            "Vect",
+            "vector spaces"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Modules over a ring",
+          "aliases": [
+            "R-Mod",
+            "modules"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Monoids",
+          "aliases": [
+            "Mon"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Fields",
+          "aliases": [
+            "Field"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Posets",
+          "aliases": [
+            "partially ordered sets",
+            "poset (as a category)"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Pointed sets",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Small categories",
+          "aliases": [
+            "Cat"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Metric spaces",
+          "aliases": [
+            "Met"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Smooth manifolds",
+          "aliases": [
+            "Man",
+            "manifolds"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Graphs",
+          "aliases": [
+            "Grph"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Schemes",
+          "aliases": [
+            "Sch"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Rel",
+          "aliases": [
+            "sets and relations"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Pointed topological spaces",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Banach spaces",
+          "aliases": [
+            "Ban"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Groupoids",
+          "aliases": [
+            "Grpd"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "G-sets",
+          "aliases": [
+            "sets with a group action"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Hilbert spaces",
+          "aliases": [
+            "Hilb"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Semigroups",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Algebras over a field",
+          "aliases": [
+            "k-Alg",
+            "algebras"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Chain complexes",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Finite sets",
+          "aliases": [
+            "FinSet"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a term related to group actions",
+      "answers": [
+        {
+          "text": "Orbit",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Stabilizer",
+          "aliases": [
+            "isotropy subgroup",
+            "stabiliser"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Fixed point",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Transitive action",
+          "aliases": [
+            "transitive"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Faithful action",
+          "aliases": [
+            "faithful",
+            "effective action"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Free action",
+          "aliases": [
+            "free"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Regular action",
+          "aliases": [
+            "simply transitive"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Conjugation",
+          "aliases": [
+            "action by conjugation"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Left multiplication",
+          "aliases": [
+            "action by left translation",
+            "left regular action"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Conjugacy class",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Centralizer",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Class equation",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Orbit-stabilizer theorem",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Burnside's lemma",
+          "aliases": [
+            "orbit-counting lemma"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "G-set",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Permutation representation",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Kernel of the action",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Primitive action",
+          "aliases": [
+            "primitive"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "k-transitive",
+          "aliases": [
+            "doubly transitive",
+            "multiply transitive"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Action on cosets",
+          "aliases": [
+            "coset action"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Equivariant map",
+          "aliases": [
+            "G-map"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Homogeneous space",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Orbit space",
+          "aliases": [
+            "quotient set G\\X"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Fixed-point set",
+          "aliases": [
+            "X^G"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Trivial action",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Right action",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Normalizer (stabilizer under conjugation)",
+          "aliases": [],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a ring",
+      "answers": [
+        {
+          "text": "Integers Z",
+          "aliases": [
+            "Z",
+            "integers"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Rational numbers Q",
+          "aliases": [
+            "Q",
+            "rationals"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Real numbers R",
+          "aliases": [
+            "R",
+            "reals"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Complex numbers C",
+          "aliases": [
+            "C",
+            "complex numbers"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Integers mod n Z/nZ",
+          "aliases": [
+            "Z/nZ",
+            "Zn",
+            "Z mod n"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Gaussian integers Z[i]",
+          "aliases": [
+            "Z[i]",
+            "Gaussian integers"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Polynomial ring F[x]",
+          "aliases": [
+            "polynomial ring",
+            "F[x]",
+            "R[x]"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Z[x]",
+          "aliases": [
+            "integer polynomials"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Matrix ring Mn(R)",
+          "aliases": [
+            "matrix ring",
+            "Mn(R)",
+            "n by n matrices"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Quaternions H",
+          "aliases": [
+            "quaternions",
+            "Hamilton's quaternions",
+            "H"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Formal power series ring",
+          "aliases": [
+            "power series ring"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Laurent series ring",
+          "aliases": [
+            "Laurent series"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Z[√-5]",
+          "aliases": [
+            "Z[sqrt(-5)]"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Eisenstein integers Z[ω]",
+          "aliases": [
+            "Eisenstein integers",
+            "Z[omega]"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Ring of continuous functions C[0,1]",
+          "aliases": [
+            "continuous functions",
+            "C[0,1]"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Endomorphism ring End(A)",
+          "aliases": [
+            "End(A)",
+            "endomorphism ring"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Group ring Z[G]",
+          "aliases": [
+            "group ring",
+            "group algebra"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Zero ring",
+          "aliases": [
+            "trivial ring"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "p-adic integers Zp",
+          "aliases": [
+            "p-adic integers"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Rational functions F(x)",
+          "aliases": [
+            "field of rational functions"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Dual numbers R[ε]/(ε²)",
+          "aliases": [
+            "dual numbers"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Boolean ring of subsets",
+          "aliases": [
+            "power set ring",
+            "Boolean ring"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Localization Z(p)",
+          "aliases": [
+            "Z localized at p",
+            "Z_(p)"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Dyadic rationals Z[1/2]",
+          "aliases": [
+            "Z[1/2]"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Finite field Fq",
+          "aliases": [
+            "Fq",
+            "Galois field",
+            "GF(q)",
+            "finite field"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Even integers 2Z (rng without 1)",
+          "aliases": [
+            "2Z",
+            "even integers"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Ring of algebraic integers",
+          "aliases": [
+            "algebraic integers"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Z[√2]",
+          "aliases": [
+            "Z[sqrt2]"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Weyl algebra",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Upper triangular matrices",
+          "aliases": [
+            "upper triangular matrix ring"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a type or class of ring (a property a ring can have)",
+      "answers": [
+        {
+          "text": "Commutative ring",
+          "aliases": [
+            "commutative"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Ring with identity",
+          "aliases": [
+            "unital ring",
+            "unital",
+            "ring with unity"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Integral domain",
+          "aliases": [
+            "domain"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Field",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Division ring",
+          "aliases": [
+            "skew field",
+            "division algebra"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Principal ideal domain",
+          "aliases": [
+            "PID"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Unique factorization domain",
+          "aliases": [
+            "UFD",
+            "factorial ring"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Euclidean domain",
+          "aliases": [
+            "Euclidean ring"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Local ring",
+          "aliases": [
+            "local"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Noetherian ring",
+          "aliases": [
+            "Noetherian"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Artinian ring",
+          "aliases": [
+            "Artinian"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Reduced ring",
+          "aliases": [
+            "reduced"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Boolean ring",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Simple ring",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Semisimple ring",
+          "aliases": [
+            "semisimple"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Von Neumann regular ring",
+          "aliases": [
+            "regular ring"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Dedekind domain",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "GCD domain",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Bézout domain",
+          "aliases": [
+            "Bezout domain"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Discrete valuation ring",
+          "aliases": [
+            "DVR"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Valuation ring",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Finite ring",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Polynomial ring",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Jacobson ring",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Zero ring",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Prime ring",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Graded ring",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Integrally closed domain",
+          "aliases": [
+            "normal domain"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a type of ideal",
+      "answers": [
+        {
+          "text": "Prime ideal",
+          "aliases": [
+            "prime"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Maximal ideal",
+          "aliases": [
+            "maximal"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Principal ideal",
+          "aliases": [
+            "principal"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Zero ideal",
+          "aliases": [
+            "trivial ideal",
+            "(0)"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Unit ideal",
+          "aliases": [
+            "whole ring",
+            "(1)"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Proper ideal",
+          "aliases": [
+            "proper"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Left ideal",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Right ideal",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Two-sided ideal",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Nilradical",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Jacobson radical",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Radical ideal",
+          "aliases": [
+            "radical",
+            "semiprime ideal"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Primary ideal",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Finitely generated ideal",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Kernel of a ring homomorphism",
+          "aliases": [
+            "kernel"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Annihilator ideal",
+          "aliases": [
+            "annihilator"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Sum of ideals",
+          "aliases": [
+            "ideal sum"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Product of ideals",
+          "aliases": [
+            "ideal product"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Intersection of ideals",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Ideal quotient",
+          "aliases": [
+            "colon ideal"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Nilpotent ideal",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Minimal ideal",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Fractional ideal",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Irreducible ideal",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Ideal generated by a set",
+          "aliases": [
+            "generated ideal"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Extended ideal",
+          "aliases": [
+            "extension of an ideal"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Contracted ideal",
+          "aliases": [
+            "contraction of an ideal"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a special kind of element in a ring",
+      "answers": [
+        {
+          "text": "Unit",
+          "aliases": [
+            "invertible element"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Zero divisor",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Nilpotent element",
+          "aliases": [
+            "nilpotent"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Idempotent",
+          "aliases": [
+            "idempotent element"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Irreducible element",
+          "aliases": [
+            "irreducible"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Prime element",
+          "aliases": [
+            "prime"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Associate",
+          "aliases": [
+            "associates"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Multiplicative identity",
+          "aliases": [
+            "identity",
+            "one",
+            "unity"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Additive identity",
+          "aliases": [
+            "zero"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Non-zero-divisor",
+          "aliases": [
+            "regular element",
+            "cancellable element"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Greatest common divisor",
+          "aliases": [
+            "gcd"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Least common multiple",
+          "aliases": [
+            "lcm"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Root of unity",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Central element",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Square-free element",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Divisor",
+          "aliases": [
+            "factor"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Primitive polynomial",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Monic polynomial",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Root of a polynomial",
+          "aliases": [
+            "root",
+            "zero of a polynomial"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Torsion element",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Unipotent element",
+          "aliases": [
+            "unipotent"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a theorem, lemma, criterion, or algorithm about rings, polynomials, or factorization",
+      "answers": [
+        {
+          "text": "Chinese remainder theorem",
+          "aliases": [
+            "CRT",
+            "Sunzi's theorem"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Eisenstein's criterion",
+          "aliases": [
+            "Eisenstein"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Gauss's lemma",
+          "aliases": [
+            "Gauss lemma"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Division algorithm",
+          "aliases": [
+            "long division"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Euclidean algorithm",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Bézout's identity",
+          "aliases": [
+            "Bezout"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Fundamental theorem of arithmetic",
+          "aliases": [
+            "unique factorization of integers"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Every PID is a UFD",
+          "aliases": [
+            "PID implies UFD"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Every Euclidean domain is a PID",
+          "aliases": [
+            "ED implies PID"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Krull's theorem (maximal ideals exist)",
+          "aliases": [
+            "Krull's theorem",
+            "existence of maximal ideals"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "First isomorphism theorem for rings",
+          "aliases": [
+            "first isomorphism theorem"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "R/I is a field iff I is maximal",
+          "aliases": [
+            "quotient by maximal ideal is a field"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "R/P is an integral domain iff P is prime",
+          "aliases": [
+            "quotient by prime ideal is a domain"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Hilbert basis theorem",
+          "aliases": [
+            "Hilbert's basis theorem"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Rational root theorem",
+          "aliases": [
+            "rational root test"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Factor theorem",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Remainder theorem",
+          "aliases": [
+            "polynomial remainder theorem"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Fermat's theorem on sums of two squares",
+          "aliases": [
+            "Fermat two squares"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Wedderburn's little theorem",
+          "aliases": [
+            "Wedderburn"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Fermat's little theorem",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Wilson's theorem",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Universal property of polynomial rings",
+          "aliases": [
+            "universal property of R[x]"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Universal property of localization",
+          "aliases": [
+            "localization universal property"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Correspondence theorem for rings",
+          "aliases": [
+            "correspondence theorem"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Reduction mod p criterion",
+          "aliases": [
+            "mod p irreducibility test"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Fundamental theorem of algebra",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Zorn's lemma",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name an axiom, principle, or theorem of basic set theory",
+      "answers": [
+        {
+          "text": "Axiom of choice",
+          "aliases": [
+            "AC",
+            "choice"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Zorn's lemma",
+          "aliases": [
+            "Zorn"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Well-ordering theorem",
+          "aliases": [
+            "well-ordering principle",
+            "well ordering"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Principle of mathematical induction",
+          "aliases": [
+            "induction"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Transfinite induction",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Axiom of extensionality",
+          "aliases": [
+            "extensionality"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Axiom of pairing",
+          "aliases": [
+            "pairing"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Axiom of union",
+          "aliases": [
+            "union axiom"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Axiom of power set",
+          "aliases": [
+            "power set axiom"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Axiom of infinity",
+          "aliases": [
+            "infinity"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Axiom schema of separation",
+          "aliases": [
+            "axiom of specification",
+            "comprehension",
+            "separation"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Axiom schema of replacement",
+          "aliases": [
+            "replacement"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Axiom of foundation",
+          "aliases": [
+            "axiom of regularity",
+            "regularity",
+            "foundation"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Axiom of the empty set",
+          "aliases": [
+            "empty set axiom"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Hausdorff maximal principle",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Continuum hypothesis",
+          "aliases": [
+            "CH"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Schröder-Bernstein theorem",
+          "aliases": [
+            "Cantor-Schroder-Bernstein",
+            "Schroeder-Bernstein"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Cantor's theorem",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Cantor's diagonal argument",
+          "aliases": [
+            "diagonalization",
+            "diagonal argument"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "ZFC",
+          "aliases": [
+            "Zermelo-Fraenkel set theory"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Trichotomy of cardinals",
+          "aliases": [
+            "comparability of cardinals"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Russell's paradox",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Well-ordering of the natural numbers",
+          "aliases": [
+            "well-ordering principle of N"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Strong induction",
+          "aliases": [
+            "complete induction"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "κ·κ = κ for infinite cardinals",
+          "aliases": [
+            "kappa times kappa equals kappa"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Axiom of countable choice",
+          "aliases": [
+            "countable choice"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Burali-Forti paradox",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a countably infinite set",
+      "answers": [
+        {
+          "text": "Natural numbers N",
+          "aliases": [
+            "N",
+            "natural numbers",
+            "positive integers"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Integers Z",
+          "aliases": [
+            "Z",
+            "integers"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Rational numbers Q",
+          "aliases": [
+            "Q",
+            "rationals"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Even numbers",
+          "aliases": [
+            "even integers"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Prime numbers",
+          "aliases": [
+            "primes"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Algebraic numbers",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "N × N",
+          "aliases": [
+            "pairs of natural numbers",
+            "N x N",
+            "Z x Z"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Finite strings over a finite alphabet",
+          "aliases": [
+            "finite words",
+            "finite strings"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Polynomials with integer coefficients",
+          "aliases": [
+            "Z[x]"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Polynomials with rational coefficients",
+          "aliases": [
+            "Q[x]"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Finite subsets of N",
+          "aliases": [
+            "finite subsets of the naturals"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Gaussian integers",
+          "aliases": [
+            "Z[i]"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Computable numbers",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Constructible numbers",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Turing machines",
+          "aliases": [
+            "computer programs"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Rational points in the plane",
+          "aliases": [
+            "Q²",
+            "Q x Q"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Eventually-zero sequences of integers",
+          "aliases": [
+            "finitely supported sequences"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Perfect squares",
+          "aliases": [
+            "squares"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Algebraic integers",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Odd numbers",
+          "aliases": [
+            "odd integers"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Multiples of n",
+          "aliases": [
+            "nZ"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Rational numbers in [0,1]",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Gaussian rationals",
+          "aliases": [
+            "Q(i)"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name an uncountable set",
+      "answers": [
+        {
+          "text": "Real numbers R",
+          "aliases": [
+            "R",
+            "reals",
+            "real numbers"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Complex numbers C",
+          "aliases": [
+            "C"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Irrational numbers",
+          "aliases": [
+            "irrationals"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Power set of N",
+          "aliases": [
+            "P(N)",
+            "subsets of the naturals",
+            "2^N"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Cantor set",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Interval [0,1]",
+          "aliases": [
+            "unit interval",
+            "[0,1]"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Transcendental numbers",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Infinite binary sequences",
+          "aliases": [
+            "binary sequences",
+            "{0,1}^N"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Functions from N to N",
+          "aliases": [
+            "N^N",
+            "Baire space"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Euclidean space Rⁿ",
+          "aliases": [
+            "R^n",
+            "R²"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "p-adic integers",
+          "aliases": [
+            "Zp",
+            "p-adic numbers"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Continuous functions C[0,1]",
+          "aliases": [
+            "C[0,1]"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Real sequences",
+          "aliases": [
+            "sequences of real numbers"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Uncomputable numbers",
+          "aliases": [
+            "noncomputable reals"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Ordinals ω₁ (countable ordinals)",
+          "aliases": [
+            "omega one",
+            "first uncountable ordinal"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Hilbert space ℓ²",
+          "aliases": [
+            "l2"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Permutations of N",
+          "aliases": [
+            "Sym(N)",
+            "bijections of the naturals"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Unit circle",
+          "aliases": [
+            "circle S¹",
+            "S1"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Sphere S²",
+          "aliases": [
+            "sphere"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Real functions R → R",
+          "aliases": [
+            "functions on the reals"
+          ],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a property (adjective) a group can have",
+      "answers": [
+        {
+          "text": "Abelian",
+          "aliases": [
+            "commutative"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Cyclic",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Finite",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Simple",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Solvable",
+          "aliases": [
+            "soluble"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Nilpotent",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "p-group",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Free",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Finitely generated",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Torsion",
+          "aliases": [
+            "periodic"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Torsion-free",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Perfect",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Centerless",
+          "aliases": [
+            "trivial center"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Complete",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hamiltonian",
+          "aliases": [
+            "Dedekind group"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Divisible",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Polycyclic",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Supersolvable",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Residually finite",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Finitely presented",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Metabelian",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Elementary abelian",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Indecomposable",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Hopfian",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Trivial",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Infinite",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Countable",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Nonabelian",
+          "aliases": [
+            "noncommutative"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Characteristically simple",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Cyclic of prime order",
+          "aliases": [
+            "prime order"
+          ],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a specific group homomorphism or kind of homomorphism",
+      "answers": [
+        {
+          "text": "Isomorphism",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Monomorphism",
+          "aliases": [
+            "injective homomorphism",
+            "embedding"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Epimorphism",
+          "aliases": [
+            "surjective homomorphism"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Automorphism",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Endomorphism",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Inner automorphism",
+          "aliases": [
+            "conjugation map",
+            "conjugation"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Sign homomorphism",
+          "aliases": [
+            "sign",
+            "sgn",
+            "parity of permutations"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Determinant",
+          "aliases": [
+            "det"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Exponential map",
+          "aliases": [
+            "exp",
+            "exponential"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Logarithm",
+          "aliases": [
+            "log"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Trivial homomorphism",
+          "aliases": [
+            "trivial map"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Inclusion",
+          "aliases": [
+            "inclusion map"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Quotient map",
+          "aliases": [
+            "canonical projection",
+            "natural projection",
+            "projection"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Identity homomorphism",
+          "aliases": [
+            "identity map"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Reduction mod n",
+          "aliases": [
+            "Z to Z/nZ",
+            "reduction map"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Projection onto a factor",
+          "aliases": [
+            "coordinate projection"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Diagonal embedding",
+          "aliases": [
+            "diagonal map"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Inversion in an abelian group",
+          "aliases": [
+            "inverse map",
+            "x maps to x inverse"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Multiplication by n",
+          "aliases": [
+            "[n]",
+            "n-th power map"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Cayley embedding into Sym(G)",
+          "aliases": [
+            "Cayley embedding",
+            "left regular representation"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Abelianization map",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Trace (on additive matrices)",
+          "aliases": [
+            "trace"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Absolute value C* → R>0",
+          "aliases": [
+            "modulus map",
+            "absolute value"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Norm map",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Frobenius endomorphism",
+          "aliases": [
+            "Frobenius"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Evaluation map",
+          "aliases": [
+            "evaluation"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Outer automorphism",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Permutation representation",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a term related to normal/composition series, solvability, or nilpotency",
+      "answers": [
+        {
+          "text": "Composition series",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Normal series",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Subnormal series",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Composition factors",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Jordan-Hölder theorem",
+          "aliases": [
+            "Jordan-Holder"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Refinement",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Derived series",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Lower central series",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Upper central series",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Solvable group",
+          "aliases": [
+            "solvable",
+            "soluble"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Nilpotent group",
+          "aliases": [
+            "nilpotent"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Simple group",
+          "aliases": [
+            "simple"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Maximal normal subgroup",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Equivalent series",
+          "aliases": [
+            "equivalence of series"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Chief series",
+          "aliases": [
+            "principal series"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Length of a series",
+          "aliases": [
+            "composition length"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Schreier refinement theorem",
+          "aliases": [
+            "Schreier"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Zassenhaus lemma",
+          "aliases": [
+            "butterfly lemma"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Commutator subgroup",
+          "aliases": [
+            "derived subgroup"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Abelian factors",
+          "aliases": [
+            "abelian quotients"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Nilpotency class",
+          "aliases": [
+            "class"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Derived length",
+          "aliases": [
+            "solvable length"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Polycyclic series",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Abelian series",
+          "aliases": [],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a finite simple group or family of finite simple groups",
+      "answers": [
+        {
+          "text": "Cyclic group of prime order Zp",
+          "aliases": [
+            "Zp",
+            "Z/pZ",
+            "cyclic of prime order",
+            "Cp"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "A5",
+          "aliases": [
+            "alternating group A5",
+            "icosahedral group"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Alternating group An (n ≥ 5)",
+          "aliases": [
+            "An",
+            "alternating groups"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "PSL(2,7)",
+          "aliases": [
+            "GL(3,2)",
+            "simple group of order 168"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Projective special linear group PSL(n,q)",
+          "aliases": [
+            "PSL",
+            "PSL(2,q)"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Monster group",
+          "aliases": [
+            "Monster",
+            "Fischer-Griess monster"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Baby Monster",
+          "aliases": [
+            "baby monster group"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Mathieu groups",
+          "aliases": [
+            "Mathieu group"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "M11",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "M12",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "M22",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "M23",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "M24",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Janko groups",
+          "aliases": [
+            "Janko group",
+            "J1"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Conway groups",
+          "aliases": [
+            "Conway group",
+            "Co1"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Fischer groups",
+          "aliases": [
+            "Fischer group",
+            "Fi22"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Tits group",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Suzuki groups",
+          "aliases": [
+            "Suzuki group"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Ree groups",
+          "aliases": [
+            "Ree group"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Groups of Lie type",
+          "aliases": [
+            "Chevalley groups",
+            "Lie type"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "A6",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Higman-Sims group",
+          "aliases": [
+            "Higman-Sims"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Lyons group",
+          "aliases": [
+            "Lyons"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Held group",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "McLaughlin group",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Rudvalis group",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "O'Nan group",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Harada-Norton group",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Thompson group (sporadic)",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Sporadic groups",
+          "aliases": [
+            "sporadic group"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a term related to modules",
+      "answers": [
+        {
+          "text": "Module",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Submodule",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Quotient module",
+          "aliases": [
+            "factor module"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Free module",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Basis",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Vector space",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Module homomorphism",
+          "aliases": [
+            "R-linear map",
+            "linear map"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Direct sum",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Direct product",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Torsion module",
+          "aliases": [
+            "torsion"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Torsion-free",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Cyclic module",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Finitely generated module",
+          "aliases": [
+            "finitely generated"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Annihilator",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Rank",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Scalar multiplication",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Abelian group as a Z-module",
+          "aliases": [
+            "Z-module"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Bimodule",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Left module",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Right module",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Exact sequence",
+          "aliases": [
+            "short exact sequence"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Projective module",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Injective module",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Tensor product",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Linear independence",
+          "aliases": [
+            "linearly independent"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Spanning set",
+          "aliases": [
+            "generating set",
+            "generators"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Dimension",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Simple module",
+          "aliases": [
+            "irreducible module"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Kernel (of a module map)",
+          "aliases": [
+            "kernel"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Hom module",
+          "aliases": [
+            "Hom(M,N)"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a positive integer n such that every group of order n is cyclic",
+      "answers": [
+        {
+          "text": "1",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "2",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "3",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "5",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "7",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "11",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "13",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "15",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "17",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "19",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "23",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "29",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "31",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "33",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "35",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "37",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "41",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "43",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "47",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "51",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "53",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "59",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "61",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "65",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "67",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "69",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "71",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "73",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "77",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "79",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "83",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "85",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "87",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "89",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "91",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "95",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "97",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "101",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "103",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "107",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "109",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "113",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "115",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "119",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "123",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "127",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "131",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "133",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "137",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "139",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "141",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "143",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "145",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "149",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    }
+  ]
+}

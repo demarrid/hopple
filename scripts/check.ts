@@ -1,0 +1,180 @@
+// Checks for the pure game logic: answer matching and scoring, the wormparty
+// engine, and the hopple ranking. No database. Run with `npm run check`.
+import assert from "node:assert/strict";
+
+import seed from "@/lib/generated/hopkillion-seed.json";
+import { answerKey, matchAnswer, parseAnswerLines, pointsFor, rarity } from "@/lib/hopkillion/rules";
+import { ENTITY_COUNT, findEntity, guess, hint, secretFor, vocabulary } from "@/lib/hopple/game";
+import { mulberry32 } from "@/lib/rng";
+import type { Answer } from "@/lib/schema";
+import { normalize } from "@/lib/text";
+import { isWord } from "@/lib/wormparty/dictionary";
+import { apply, newRoom, tick, type RoomState } from "@/lib/wormparty/engine";
+
+let passed = 0;
+function test(name: string, run: () => void) {
+    try {
+        run();
+        passed++;
+    } catch (error) {
+        console.error(`FAIL ${name}`);
+        throw error;
+    }
+}
+
+// --- hopkillion -------------------------------------------------------------
+
+const sorts: Answer[] = [
+    { text: "Quicksort", aliases: ["quick sort"], commonness: 5 },
+    { text: "Merge sort", aliases: ["mergesort"], commonness: 5 },
+    { text: "Heapsort", aliases: [], commonness: 3 },
+    { text: "Introsort", aliases: [], commonness: 1 },
+    { text: "A* search", aliases: ["A star"], commonness: 3 },
+];
+
+test("matching forgives case, spacing and small typos", () => {
+    assert.equal(matchAnswer("quick-sort", sorts)?.text, "Quicksort");
+    assert.equal(matchAnswer("MERGE SORT", sorts)?.text, "Merge sort");
+    assert.equal(matchAnswer("heapsrot", sorts)?.text, "Heapsort");
+    assert.equal(matchAnswer("A*", sorts), null);
+    assert.equal(matchAnswer("a star", sorts)?.text, "A* search");
+    assert.equal(matchAnswer("bubble sort", sorts), null);
+    assert.equal(matchAnswer("", sorts), null);
+});
+
+test("rarer answers score more; misses score zero", () => {
+    const counts = new Map([[answerKey(sorts[0]!), 10], [answerKey(sorts[1]!), 4]]);
+    const r = rarity(sorts, counts);
+    const quick = pointsFor(answerKey(sorts[0]!), r);
+    const intro = pointsFor(answerKey(sorts[3]!), r);
+    assert.equal(quick, 100);
+    assert.ok(intro > 900, `introsort scored ${intro}`);
+    assert.equal(pointsFor(null, r), 0);
+});
+
+test("the prior alone ranks answers by commonness", () => {
+    const r = rarity(sorts, new Map());
+    assert.ok(pointsFor(answerKey(sorts[3]!), r) > pointsFor(answerKey(sorts[2]!), r));
+    assert.ok(pointsFor(answerKey(sorts[2]!), r) > pointsFor(answerKey(sorts[0]!), r));
+});
+
+test("contribution parsing", () => {
+    const parsed = parseAnswerLines("Quicksort; quick sort\n\nquicksort\nMerge sort");
+    assert.equal(parsed.length, 2);
+    assert.deepEqual(parsed[0]!.aliases, ["quick sort"]);
+});
+
+test("seed bank: no question has two answers that normalise the same", () => {
+    const problems: string[] = [];
+    for (const q of (seed as { questions: { prompt: string; answers: Answer[] }[] }).questions) {
+        const seen = new Map<string, string>();
+        for (const a of q.answers) {
+            const key = normalize(a.text);
+            if (seen.has(key)) problems.push(`${q.prompt}: "${a.text}" vs "${seen.get(key)}"`);
+            seen.set(key, a.text);
+            // Every answer must match itself.
+            if (matchAnswer(a.text, q.answers) !== a && normalize(matchAnswer(a.text, q.answers)?.text ?? "") !== key) {
+                problems.push(`${q.prompt}: "${a.text}" does not match itself`);
+            }
+        }
+    }
+    assert.deepEqual(problems, []);
+});
+
+// --- wormparty --------------------------------------------------------------
+
+test("dictionary", () => {
+    assert.ok(isWord("hopkins") || isWord("worm"));
+    assert.ok(isWord("worm"));
+    assert.ok(!isWord("qzxv"));
+});
+
+test("a two-player game: words pass the worm, fuses take lives, last one wins", () => {
+    const random = mulberry32(42);
+    let t = 1_000_000;
+    let s: RoomState = newRoom("TEST", "a", t);
+    s = apply(s, "a", { type: "join", name: "Ada" }, t, random).state;
+    s = apply(s, "b", { type: "join", name: "Bo" }, t, random).state;
+    assert.equal(s.players.length, 2);
+    assert.ok(apply(s, "b", { type: "start" }, t, random).error, "non-host cannot start");
+    s = apply(s, "a", { type: "start" }, t, random).state;
+    assert.equal(s.status, "playing");
+
+    // A valid word passes the turn and keeps the fuse.
+    const holder = s.turn!.playerId;
+    const other = holder === "a" ? "b" : "a";
+    const prompt = s.turn!.prompt;
+    const fuseBefore = s.turn!.fuseEndsAt;
+    const word = (["worm", "party", "hopkins", "blue", "jay"].find((w) => w.includes(prompt) && isWord(w)) ??
+        findWord(prompt))!;
+    t += 3000;
+    const wrongTurn = apply(s, other, { type: "submit", word }, t, random);
+    assert.ok(wrongTurn.error);
+    const played = apply(s, holder, { type: "submit", word }, t, random);
+    assert.equal(played.error, undefined, `submit ${word} for ${prompt}`);
+    s = played.state;
+    assert.equal(s.turn!.playerId, other);
+    assert.ok(s.turn!.fuseEndsAt >= fuseBefore);
+    // The same word can't be used again.
+    const again = apply(s, other, { type: "submit", word }, t, random);
+    assert.ok(again.error);
+
+    // Let fuses run out until somebody wins.
+    for (let i = 0; i < 20 && s.status === "playing"; i++) {
+        t = s.turn!.fuseEndsAt + 1;
+        s = tick(s, t, random).state;
+    }
+    assert.equal(s.status, "over");
+    assert.ok(s.winnerId === "a" || s.winnerId === "b");
+    assert.ok(s.log.some((e) => e.kind === "boom"));
+});
+
+test("solo games run until the player is out", () => {
+    const random = mulberry32(7);
+    let t = 5_000_000;
+    let s = newRoom("SOLO", "a", t);
+    s = apply(s, "a", { type: "join", name: "Ada" }, t, random).state;
+    s = apply(s, "a", { type: "start" }, t, random).state;
+    t = s.turn!.fuseEndsAt + 1;
+    s = tick(s, t, random).state;
+    assert.equal(s.status, "playing");
+    t = s.turn!.fuseEndsAt + 1;
+    s = tick(s, t, random).state;
+    assert.equal(s.status, "over");
+});
+
+function findWord(prompt: string): string | undefined {
+    for (const w of ["action", "station", "running", "interest", "another", "together", "starter", "remember"]) {
+        if (w.includes(prompt) && isWord(w)) return w;
+    }
+    const letters = "abcdefghijklmnopqrstuvwxyz";
+    for (const a of letters) for (const b of letters) {
+        for (const w of [prompt + a + b, a + prompt + b, a + b + prompt, prompt + "s", prompt + "ed", prompt + "ing", "un" + prompt]) {
+            if (isWord(w)) return w;
+        }
+    }
+    return undefined;
+}
+
+// --- hopple -----------------------------------------------------------------
+
+test("hopple: every name finds itself, the secret ranks first, ranks are a permutation", () => {
+    assert.ok(ENTITY_COUNT > 50, `only ${ENTITY_COUNT} entities`);
+    const day = "2026-12-06";
+    const names = vocabulary().map((v) => v.name);
+    const ranks = new Set<number>();
+    for (const name of names) {
+        const g = guess(day, name);
+        assert.ok(g, `${name} not found`);
+        assert.equal(g!.name, name);
+        ranks.add(g!.rank);
+    }
+    assert.equal(ranks.size, names.length);
+    assert.ok(ranks.has(1));
+    const h = hint(day, null, []);
+    assert.ok(h && h.rank > 1);
+    assert.notEqual(secretFor("2026-12-06"), secretFor("2026-12-07"));
+    assert.equal(findEntity("zzzz not a place"), null);
+});
+
+console.log(`${passed} checks passed`);

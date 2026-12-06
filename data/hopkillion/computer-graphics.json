@@ -1,0 +1,2988 @@
+{
+  "course": {
+    "id": "computer-graphics",
+    "code": "EN.601.457",
+    "name": "Computer Graphics",
+    "year": "2026-2027",
+    "department": "Computer Science"
+  },
+  "questions": [
+    {
+      "prompt": "Name an image processing operation",
+      "answers": [
+        {
+          "text": "Brighten",
+          "aliases": [
+            "brightness",
+            "brightening"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Contrast",
+          "aliases": [
+            "contrast adjustment"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Saturation",
+          "aliases": [
+            "saturate"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Grayscale",
+          "aliases": [
+            "luminance",
+            "desaturate"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Quantization",
+          "aliases": [
+            "quantize"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Random dithering",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Ordered dithering",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Floyd-Steinberg dithering",
+          "aliases": [
+            "Floyd-Steinberg",
+            "error diffusion"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Blur",
+          "aliases": [
+            "blurring",
+            "Gaussian blur",
+            "box blur"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Edge detection",
+          "aliases": [
+            "edge detect"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Sharpen",
+          "aliases": [
+            "sharpening",
+            "unsharp mask"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Add noise",
+          "aliases": [
+            "random noise",
+            "noise"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Scaling",
+          "aliases": [
+            "scale",
+            "resize"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Rotation",
+          "aliases": [
+            "rotate"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Warping",
+          "aliases": [
+            "image warp"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Morphing",
+          "aliases": [
+            "Beier-Neely morph",
+            "morph"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Cross-dissolve",
+          "aliases": [
+            "crossfade",
+            "dissolve"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Compositing",
+          "aliases": [
+            "alpha blending",
+            "alpha compositing",
+            "composite"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Crop",
+          "aliases": [
+            "cropping"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Histogram equalization",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Gamma correction",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Convolution",
+          "aliases": [
+            "filtering"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Median filter",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Invert",
+          "aliases": [
+            "negative",
+            "color inversion"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Thresholding",
+          "aliases": [
+            "threshold"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Swirl",
+          "aliases": [
+            "fun filter"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Flip",
+          "aliases": [
+            "mirror"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Translation",
+          "aliases": [
+            "shift"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Downsampling",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Upsampling",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Bilateral filter",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Emboss",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Tone mapping",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Dilation",
+          "aliases": [
+            "erosion",
+            "morphological operations"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name an interpolation or reconstruction filter used when resampling an image",
+      "answers": [
+        {
+          "text": "Nearest neighbor",
+          "aliases": [
+            "point sampling",
+            "nearest"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Bilinear",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Gaussian",
+          "aliases": [
+            "Gaussian filter"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Bicubic",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Box filter",
+          "aliases": [
+            "box"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Tent filter",
+          "aliases": [
+            "triangle filter",
+            "hat filter",
+            "linear filter"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Sinc",
+          "aliases": [
+            "sinc filter",
+            "ideal low-pass"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Lanczos",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Mitchell-Netravali",
+          "aliases": [
+            "Mitchell filter"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "B-spline filter",
+          "aliases": [
+            "cubic B-spline"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Catmull-Rom filter",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Trilinear",
+          "aliases": [
+            "trilinear filtering"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Mipmapping",
+          "aliases": [
+            "mipmaps"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Anisotropic filtering",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hamming window",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Kaiser window",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Supersampling",
+          "aliases": [
+            "area averaging"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Hermite filter",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a dithering, halftoning, or quantization method",
+      "answers": [
+        {
+          "text": "Floyd-Steinberg",
+          "aliases": [
+            "Floyd-Steinberg dithering"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Random dithering",
+          "aliases": [
+            "random noise dithering"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Ordered dithering",
+          "aliases": [
+            "Bayer dithering",
+            "Bayer matrix"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Uniform quantization",
+          "aliases": [
+            "quantization",
+            "thresholding",
+            "threshold"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Error diffusion",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Jarvis-Judice-Ninke",
+          "aliases": [
+            "JJN"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Stucki",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Atkinson dithering",
+          "aliases": [
+            "Atkinson"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Burkes",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Sierra dithering",
+          "aliases": [
+            "Sierra"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Blue-noise dithering",
+          "aliases": [
+            "blue noise"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Halftoning",
+          "aliases": [
+            "halftone"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Clustered-dot dithering",
+          "aliases": [
+            "clustered dot"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Void-and-cluster",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Median cut",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Octree quantization",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "K-means color quantization",
+          "aliases": [
+            "k-means"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Popularity algorithm",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Riemersma dithering",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a color space or color model",
+      "answers": [
+        {
+          "text": "RGB",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "CMY",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "CMYK",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "HSV",
+          "aliases": [
+            "HSB"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "HSL",
+          "aliases": [
+            "HLS"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "YUV",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "YIQ",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "YCbCr",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "CIE XYZ",
+          "aliases": [
+            "XYZ"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "CIELAB",
+          "aliases": [
+            "Lab"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "CIELUV",
+          "aliases": [
+            "Luv"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "sRGB",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Adobe RGB",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "LMS",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "xyY",
+          "aliases": [
+            "CIE xyY"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Grayscale",
+          "aliases": [
+            "luminance"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "RGBA",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "ProPhoto RGB",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Rec. 709",
+          "aliases": [
+            "BT.709"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Rec. 2020",
+          "aliases": [
+            "BT.2020"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "ACES",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "OKLab",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "HCL",
+          "aliases": [
+            "LCh"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Display P3",
+          "aliases": [
+            "P3"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Munsell",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a primitive shape you could ray-trace",
+      "answers": [
+        {
+          "text": "Sphere",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Triangle",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Plane",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Box",
+          "aliases": [
+            "cube",
+            "axis-aligned box"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Cylinder",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Cone",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Torus",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Disk",
+          "aliases": [
+            "disc"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Quadric",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Polygon",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Triangle mesh",
+          "aliases": [
+            "mesh"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Ellipsoid",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Capsule",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Paraboloid",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hyperboloid",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Implicit surface",
+          "aliases": [
+            "metaball",
+            "metaballs"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Bezier patch",
+          "aliases": [
+            "Bezier surface"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "NURBS surface",
+          "aliases": [
+            "NURBS"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Voxel",
+          "aliases": [
+            "voxels"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Point cloud",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Signed distance field",
+          "aliases": [
+            "SDF"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Rectangle",
+          "aliases": [
+            "quad"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Subdivision surface",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a component of a local (Phong-style) illumination model, including light sources and their parameters",
+      "answers": [
+        {
+          "text": "Ambient",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Diffuse",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Specular",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Emissive",
+          "aliases": [
+            "emission"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Shininess",
+          "aliases": [
+            "specular exponent",
+            "Phong exponent"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Surface normal",
+          "aliases": [
+            "normal",
+            "normal vector"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Light direction",
+          "aliases": [
+            "light vector"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "View direction",
+          "aliases": [
+            "eye vector"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Reflection vector",
+          "aliases": [
+            "reflected direction"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Halfway vector",
+          "aliases": [
+            "half vector"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Attenuation",
+          "aliases": [
+            "distance attenuation",
+            "constant linear quadratic attenuation"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Lambert's cosine law",
+          "aliases": [
+            "Lambertian",
+            "N dot L"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Point light",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Directional light",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Spotlight",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Cutoff angle",
+          "aliases": [
+            "spotlight cutoff"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Drop-off exponent",
+          "aliases": [
+            "spotlight falloff"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Area light",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Sphere light",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Light color",
+          "aliases": [
+            "light intensity"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Material color",
+          "aliases": [
+            "diffuse color",
+            "ambient color"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Global ambient light",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Shadow",
+          "aliases": [
+            "shadow ray"
+          ],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a ray tracing feature or rendering effect",
+      "answers": [
+        {
+          "text": "Shadows",
+          "aliases": [
+            "hard shadows"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Soft shadows",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Reflection",
+          "aliases": [
+            "mirror reflection",
+            "mirrors"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Refraction",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Transparency",
+          "aliases": [
+            "translucency"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Snell's law",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Total internal reflection",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Fresnel effect",
+          "aliases": [
+            "Fresnel"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Anti-aliasing",
+          "aliases": [
+            "supersampling"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Depth of field",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Motion blur",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Global illumination",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Caustics",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Ambient occlusion",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Recursion depth limit",
+          "aliases": [
+            "ray depth cutoff",
+            "cutoff"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Texture mapping",
+          "aliases": [
+            "textures"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Bump mapping",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Normal mapping",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Constructive solid geometry",
+          "aliases": [
+            "CSG"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Acceleration structure",
+          "aliases": [
+            "BVH",
+            "bounding volume hierarchy"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Path tracing",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Photon mapping",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Glossy reflection",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Subsurface scattering",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Participating media",
+          "aliases": [
+            "fog",
+            "volumetric"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Distributed ray tracing",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Environment mapping",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Russian roulette",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Multithreading",
+          "aliases": [
+            "parallel rendering"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Color bleeding",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Partial shadows (shadow from transparent objects)",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a spatial acceleration structure or bounding volume",
+      "answers": [
+        {
+          "text": "Bounding volume hierarchy",
+          "aliases": [
+            "BVH"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "k-d tree",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Octree",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Uniform grid",
+          "aliases": [
+            "grid",
+            "regular grid"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "BSP tree",
+          "aliases": [
+            "binary space partitioning"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Axis-aligned bounding box",
+          "aliases": [
+            "AABB",
+            "bounding box"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Bounding sphere",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Oriented bounding box",
+          "aliases": [
+            "OBB"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Quadtree",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "R-tree",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hierarchical bounding boxes",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Sphere tree",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Spatial hashing",
+          "aliases": [
+            "hash grid"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "k-DOP",
+          "aliases": [
+            "discrete oriented polytope"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Multi-level grid",
+          "aliases": [
+            "hierarchical grid"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Bounding interval hierarchy",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Sparse voxel octree",
+          "aliases": [
+            "SVO"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a geometric transformation or matrix used in graphics",
+      "answers": [
+        {
+          "text": "Translation",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Rotation",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Scaling",
+          "aliases": [
+            "scale"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Shear",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Reflection",
+          "aliases": [
+            "mirror"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Affine transformation",
+          "aliases": [
+            "affine"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Perspective projection",
+          "aliases": [
+            "projective transformation",
+            "perspective"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Orthographic projection",
+          "aliases": [
+            "orthographic",
+            "parallel projection"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "View matrix",
+          "aliases": [
+            "camera transform",
+            "lookAt",
+            "viewing transformation"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Model matrix",
+          "aliases": [
+            "modeling transformation"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Modelview matrix",
+          "aliases": [
+            "modelview"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Normal matrix",
+          "aliases": [
+            "inverse transpose"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Homogeneous coordinates",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Rigid transformation",
+          "aliases": [
+            "rigid body transform",
+            "Euclidean transformation"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Similarity transformation",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Viewport transformation",
+          "aliases": [
+            "viewport transform"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Projection matrix",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Identity matrix",
+          "aliases": [
+            "identity"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Change of basis",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Linear transformation",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Frustum",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Inverse transformation",
+          "aliases": [
+            "inverse matrix"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a way to represent 3D rotations",
+      "answers": [
+        {
+          "text": "Rotation matrix",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Euler angles",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Quaternion",
+          "aliases": [
+            "quaternions",
+            "unit quaternion"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Axis-angle",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Exponential map",
+          "aliases": [
+            "matrix exponential",
+            "skew-symmetric matrix"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Rodrigues' formula",
+          "aliases": [
+            "Rodrigues rotation formula",
+            "Rodrigues"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Rotation vector",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Yaw, pitch, roll",
+          "aliases": [
+            "Tait-Bryan angles"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Cayley transform",
+          "aliases": [
+            "Cayley parameterization"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Dual quaternion",
+          "aliases": [
+            "dual quaternions"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Orthonormal basis",
+          "aliases": [
+            "frame"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Two-vector (look-at) representation",
+          "aliases": [
+            "look-at"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Gibbs vector",
+          "aliases": [
+            "Rodrigues parameters"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Spinor",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name an interpolation or curve method used for keyframe animation",
+      "answers": [
+        {
+          "text": "Linear interpolation",
+          "aliases": [
+            "lerp",
+            "linear"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Slerp",
+          "aliases": [
+            "spherical linear interpolation"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Catmull-Rom spline",
+          "aliases": [
+            "Catmull-Rom"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Bezier curve",
+          "aliases": [
+            "Bezier"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "B-spline",
+          "aliases": [
+            "uniform cubic B-spline"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Hermite spline",
+          "aliases": [
+            "cubic Hermite"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Cubic spline",
+          "aliases": [
+            "natural cubic spline"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Kochanek-Bartels spline",
+          "aliases": [
+            "TCB spline"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Nlerp",
+          "aliases": [
+            "normalized lerp"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Squad",
+          "aliases": [
+            "spherical quadrangle interpolation"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Step interpolation",
+          "aliases": [
+            "constant interpolation"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Ease-in/ease-out",
+          "aliases": [
+            "easing"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "NURBS",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Cardinal spline",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "de Casteljau algorithm",
+          "aliases": [
+            "de Casteljau"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Bezier spline (composite)",
+          "aliases": [
+            "piecewise Bezier"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Polynomial interpolation",
+          "aliases": [
+            "Lagrange interpolation"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name an animation technique or concept",
+      "answers": [
+        {
+          "text": "Keyframing",
+          "aliases": [
+            "keyframe animation",
+            "keyframes"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Inverse kinematics",
+          "aliases": [
+            "IK"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Forward kinematics",
+          "aliases": [
+            "FK"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Skeletal animation",
+          "aliases": [
+            "skinning",
+            "linear blend skinning"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Motion capture",
+          "aliases": [
+            "mocap"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Physically based simulation",
+          "aliases": [
+            "physics simulation"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Particle systems",
+          "aliases": [
+            "particles"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Rigid body dynamics",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Mass-spring system",
+          "aliases": [
+            "springs"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Flocking",
+          "aliases": [
+            "boids"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Procedural animation",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Morphing",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Tweening",
+          "aliases": [
+            "in-betweening"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Cloth simulation",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Euler integration",
+          "aliases": [
+            "explicit Euler"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Verlet integration",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Runge-Kutta",
+          "aliases": [
+            "RK4"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Collision detection",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Squash and stretch",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Blend shapes",
+          "aliases": [
+            "morph targets",
+            "shape keys"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Rotoscoping",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Stop motion",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Cel animation",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Implicit Euler",
+          "aliases": [
+            "backward Euler"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Fluid simulation",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Crowd simulation",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Scene graph",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Frame rate",
+          "aliases": [
+            "frames per second"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Motion blur",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a stage or concept of the OpenGL / rasterization pipeline",
+      "answers": [
+        {
+          "text": "Vertex shader",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Fragment shader",
+          "aliases": [
+            "pixel shader"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Geometry shader",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Tessellation shader",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Rasterization",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Primitive assembly",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Clipping",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Z-buffer",
+          "aliases": [
+            "depth buffer",
+            "depth test"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Stencil test",
+          "aliases": [
+            "stencil buffer"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Blending",
+          "aliases": [
+            "alpha blending"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Backface culling",
+          "aliases": [
+            "culling"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Vertex buffer object",
+          "aliases": [
+            "VBO"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Vertex array object",
+          "aliases": [
+            "VAO"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Framebuffer",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Texture",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Uniform",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "GLSL",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Perspective divide",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Viewport transform",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Double buffering",
+          "aliases": [
+            "swap buffers"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Compute shader",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Mipmaps",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Alpha test",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Scissor test",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Display list",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Immediate mode",
+          "aliases": [
+            "glBegin"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Index buffer",
+          "aliases": [
+            "element buffer",
+            "EBO",
+            "IBO"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Shader program",
+          "aliases": [
+            "program object"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Frustum culling",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Draw call",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Render buffer",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a shading or reflectance model",
+      "answers": [
+        {
+          "text": "Phong shading",
+          "aliases": [
+            "Phong"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Gouraud shading",
+          "aliases": [
+            "Gouraud"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Flat shading",
+          "aliases": [
+            "flat"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Blinn-Phong",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Lambertian",
+          "aliases": [
+            "Lambert"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Cook-Torrance",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Oren-Nayar",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Toon shading",
+          "aliases": [
+            "cel shading"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Ward model",
+          "aliases": [
+            "Ward"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Physically based rendering",
+          "aliases": [
+            "PBR"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "GGX",
+          "aliases": [
+            "Trowbridge-Reitz"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Disney BRDF",
+          "aliases": [
+            "principled BRDF"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Minnaert",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Ashikhmin-Shirley",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Torrance-Sparrow",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "BRDF",
+          "aliases": [
+            "bidirectional reflectance distribution function"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Microfacet model",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Schlick approximation",
+          "aliases": [
+            "Schlick's approximation"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a term related to texture mapping",
+      "answers": [
+        {
+          "text": "Texture coordinates",
+          "aliases": [
+            "UV coordinates",
+            "UVs",
+            "uv"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Mipmap",
+          "aliases": [
+            "mipmapping"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Bilinear filtering",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Trilinear filtering",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Anisotropic filtering",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Bump map",
+          "aliases": [
+            "bump mapping"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Normal map",
+          "aliases": [
+            "normal mapping"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Displacement map",
+          "aliases": [
+            "displacement mapping"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Environment map",
+          "aliases": [
+            "environment mapping"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Cube map",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Sphere map",
+          "aliases": [
+            "spherical mapping"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Shadow map",
+          "aliases": [
+            "shadow mapping"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Light map",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Procedural texture",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Perlin noise",
+          "aliases": [
+            "noise texture"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Texel",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Wrap mode",
+          "aliases": [
+            "repeat",
+            "tiling"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Clamp to edge",
+          "aliases": [
+            "clamp"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Magnification",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Minification",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Aliasing",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Perspective-correct interpolation",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Barycentric coordinates",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Texture atlas",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "UV unwrapping",
+          "aliases": [
+            "parameterization"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Specular map",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Alpha map",
+          "aliases": [
+            "opacity map"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a concept related to sampling, aliasing, or anti-aliasing",
+      "answers": [
+        {
+          "text": "Aliasing",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Nyquist rate",
+          "aliases": [
+            "Nyquist frequency",
+            "Nyquist"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Supersampling",
+          "aliases": [
+            "SSAA"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Jittered sampling",
+          "aliases": [
+            "jittering"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Stratified sampling",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Poisson disk sampling",
+          "aliases": [
+            "Poisson disk"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Low-pass filter",
+          "aliases": [
+            "prefiltering"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Box filter",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "MSAA",
+          "aliases": [
+            "multisample anti-aliasing"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "FXAA",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "TAA",
+          "aliases": [
+            "temporal anti-aliasing"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Adaptive sampling",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Moiré pattern",
+          "aliases": [
+            "moire"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Jaggies",
+          "aliases": [
+            "staircasing"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Sampling theorem",
+          "aliases": [
+            "Shannon sampling theorem",
+            "Nyquist-Shannon"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Reconstruction",
+          "aliases": [
+            "reconstruction filter"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Postfiltering",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Fourier transform",
+          "aliases": [
+            "frequency domain"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Bandlimited signal",
+          "aliases": [
+            "band-limited"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Convolution",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Random sampling",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Blue noise",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Temporal aliasing",
+          "aliases": [
+            "wagon-wheel effect"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a famous test model, scene, or image used in graphics",
+      "answers": [
+        {
+          "text": "Utah teapot",
+          "aliases": [
+            "teapot",
+            "Newell teapot"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Stanford bunny",
+          "aliases": [
+            "bunny"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Cornell box",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Lena",
+          "aliases": [
+            "Lenna"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Stanford dragon",
+          "aliases": [
+            "dragon"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Sponza",
+          "aliases": [
+            "Crytek Sponza"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Suzanne",
+          "aliases": [
+            "Blender monkey"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Happy Buddha",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Stanford armadillo",
+          "aliases": [
+            "armadillo"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Mandrill",
+          "aliases": [
+            "baboon"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Lucy",
+          "aliases": [
+            "Stanford Lucy"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Spot the cow",
+          "aliases": [
+            "Spot"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "San Miguel",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Sintel",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Big Buck Bunny",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Amazon Lumberyard Bistro",
+          "aliases": [
+            "Bistro"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Cameraman image",
+          "aliases": [
+            "cameraman"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Peppers image",
+          "aliases": [
+            "peppers"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Barbara image",
+          "aliases": [
+            "Barbara"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Kodak image suite",
+          "aliases": [
+            "Kodak images"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Sibenik cathedral",
+          "aliases": [
+            "Sibenik"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Stanford Thai statue",
+          "aliases": [
+            "Thai statue"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a person whose name is attached to a graphics algorithm or concept",
+      "answers": [
+        {
+          "text": "Phong",
+          "aliases": [
+            "Bui Tuong Phong"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Gouraud",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Blinn",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Bresenham",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Catmull",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Rom",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Bézier",
+          "aliases": [
+            "Bezier"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Floyd",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Steinberg",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Lambert",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Snell",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Fresnel",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Perlin",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Cook",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Torrance",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Whitted",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Kajiya",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Beier",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Neely",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Sutherland",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Hodgman",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Cohen",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "de Casteljau",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Rodrigues",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hamilton",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Shoemake",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Bayer",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Hermite",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Lanczos",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Oren",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Nayar",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Jensen",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Veach",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Reynolds",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Warnock",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Newell",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Kazhdan",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Liang",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Barsky",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Cyrus",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Beck",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Atherton",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Weiler",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Loop",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Clark",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Doo",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Sabin",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Mitchell",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Netravali",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Schlick",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Möbius",
+          "aliases": [
+            "Mobius"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Nyquist",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Shannon",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Gauss",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Kochanek",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Bartels",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a rasterization, clipping, or visibility (hidden-surface) algorithm",
+      "answers": [
+        {
+          "text": "Z-buffer",
+          "aliases": [
+            "depth buffer",
+            "Z-buffer algorithm"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Bresenham's line algorithm",
+          "aliases": [
+            "Bresenham"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "DDA",
+          "aliases": [
+            "digital differential analyzer"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Xiaolin Wu's line algorithm",
+          "aliases": [
+            "Wu's algorithm"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Midpoint circle algorithm",
+          "aliases": [
+            "midpoint algorithm"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Scanline polygon fill",
+          "aliases": [
+            "scanline",
+            "scan conversion"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Flood fill",
+          "aliases": [
+            "seed fill"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Edge functions",
+          "aliases": [
+            "half-space rasterization"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Cohen-Sutherland",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Liang-Barsky",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Cyrus-Beck",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Sutherland-Hodgman",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Weiler-Atherton",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Painter's algorithm",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Warnock's algorithm",
+          "aliases": [
+            "Warnock"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Backface culling",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Ray casting",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "A-buffer",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Reyes",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Frustum culling",
+          "aliases": [
+            "view frustum culling"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Occlusion culling",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Portal culling",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "BSP tree rendering",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hierarchical Z-buffer",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    }
+  ]
+}

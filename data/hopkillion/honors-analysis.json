@@ -1,0 +1,2524 @@
+{
+  "course": {
+    "id": "honors-analysis",
+    "code": "AS.110.415/AS.110.416",
+    "name": "Honors Analysis I & II",
+    "year": "2025-2026",
+    "department": "Mathematics"
+  },
+  "questions": [
+    {
+      "prompt": "Name a theorem from undergraduate real analysis (sequences, continuity, differentiation)",
+      "answers": [
+        {
+          "text": "Bolzano-Weierstrass theorem",
+          "aliases": [
+            "Bolzano Weierstrass"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Heine-Borel theorem",
+          "aliases": [
+            "Heine Borel"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Intermediate value theorem",
+          "aliases": [
+            "IVT"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Extreme value theorem",
+          "aliases": [
+            "EVT"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Mean value theorem",
+          "aliases": [
+            "MVT"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Rolle's theorem",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Taylor's theorem",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Fundamental theorem of calculus",
+          "aliases": [
+            "FTC"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Monotone convergence theorem (sequences)",
+          "aliases": [
+            "monotone sequence theorem"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Cauchy criterion",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Weierstrass M-test",
+          "aliases": [
+            "M-test"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Stone-Weierstrass theorem",
+          "aliases": [
+            "Stone Weierstrass"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Weierstrass approximation theorem",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Arzelà-Ascoli theorem",
+          "aliases": [
+            "Arzela-Ascoli",
+            "Ascoli"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Baire category theorem",
+          "aliases": [
+            "Baire"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Contraction mapping theorem",
+          "aliases": [
+            "Banach fixed-point theorem"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Heine-Cantor theorem",
+          "aliases": [
+            "uniform continuity on compact sets"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "L'Hôpital's rule",
+          "aliases": [
+            "L'Hopital's rule",
+            "L'Hospital"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Riemann rearrangement theorem",
+          "aliases": [
+            "Riemann series theorem"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Dini's theorem",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Inverse function theorem",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Implicit function theorem",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Squeeze theorem",
+          "aliases": [
+            "sandwich theorem"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Archimedean property",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Least upper bound property",
+          "aliases": [
+            "completeness axiom"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Nested interval theorem",
+          "aliases": [
+            "nested intervals"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Cantor's intersection theorem",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Darboux's theorem",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Abel's theorem",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Mertens' theorem",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Cauchy mean value theorem",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Cantor's theorem (uncountability of R)",
+          "aliases": [
+            "Cantor's diagonal argument"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a theorem from measure theory or Lebesgue integration",
+      "answers": [
+        {
+          "text": "Monotone convergence theorem",
+          "aliases": [
+            "MCT"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Dominated convergence theorem",
+          "aliases": [
+            "DCT",
+            "Lebesgue dominated convergence"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Fatou's lemma",
+          "aliases": [
+            "Fatou"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Fubini's theorem",
+          "aliases": [
+            "Fubini"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Tonelli's theorem",
+          "aliases": [
+            "Tonelli"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Egorov's theorem",
+          "aliases": [
+            "Egoroff"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Lusin's theorem",
+          "aliases": [
+            "Luzin"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Borel-Cantelli lemma",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Carathéodory's criterion",
+          "aliases": [
+            "Caratheodory"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Lebesgue differentiation theorem",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Vitali covering lemma",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Riesz-Fischer theorem",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Hardy-Littlewood maximal theorem",
+          "aliases": [
+            "maximal theorem"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Littlewood's three principles",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Radon-Nikodym theorem",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Plancherel theorem",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Riesz representation theorem",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Lebesgue density theorem",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Bounded convergence theorem",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Absolute continuity of the integral",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Lebesgue's criterion for Riemann integrability",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Existence of a non-measurable set",
+          "aliases": [
+            "Vitali's theorem"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Steinhaus theorem",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Lebesgue decomposition theorem",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Riesz's theorem on a.e. convergent subsequences",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Approximation by continuous functions",
+          "aliases": [
+            "density of continuous functions in L1"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name an inequality from analysis",
+      "answers": [
+        {
+          "text": "Cauchy-Schwarz inequality",
+          "aliases": [
+            "Cauchy Schwarz"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Triangle inequality",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Hölder's inequality",
+          "aliases": [
+            "Holder"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Minkowski's inequality",
+          "aliases": [
+            "Minkowski"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Young's inequality",
+          "aliases": [
+            "Young's convolution inequality"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Bessel's inequality",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Jensen's inequality",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Chebyshev's inequality",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Markov's inequality",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "AM-GM inequality",
+          "aliases": [
+            "AM-GM"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Bernoulli's inequality",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Reverse triangle inequality",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Hardy-Littlewood maximal inequality",
+          "aliases": [
+            "weak type (1,1) inequality"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Hausdorff-Young inequality",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Poincaré inequality",
+          "aliases": [
+            "Poincare"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Sobolev inequality",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hardy's inequality",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Grönwall's inequality",
+          "aliases": [
+            "Gronwall"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Wirtinger's inequality",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Isoperimetric inequality",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Heisenberg uncertainty principle",
+          "aliases": [
+            "uncertainty principle"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a convergence test for series",
+      "answers": [
+        {
+          "text": "Ratio test",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Root test",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Comparison test",
+          "aliases": [
+            "direct comparison test"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Limit comparison test",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Integral test",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Alternating series test",
+          "aliases": [
+            "Leibniz test"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Divergence test",
+          "aliases": [
+            "nth term test"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Cauchy condensation test",
+          "aliases": [
+            "condensation test"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "p-series test",
+          "aliases": [
+            "p-series"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Dirichlet's test",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Abel's test",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Absolute convergence test",
+          "aliases": [
+            "absolute convergence"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Raabe's test",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Gauss's test",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Kummer's test",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Cauchy criterion",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Weierstrass M-test",
+          "aliases": [
+            "M-test"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Geometric series test",
+          "aliases": [
+            "geometric series"
+          ],
+          "commonness": 3
+        }
+      ]
+    },
+    {
+      "prompt": "Name a mode of convergence for a sequence of functions",
+      "answers": [
+        {
+          "text": "Pointwise convergence",
+          "aliases": [
+            "pointwise"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Uniform convergence",
+          "aliases": [
+            "uniform"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Almost everywhere convergence",
+          "aliases": [
+            "a.e. convergence",
+            "almost everywhere"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Convergence in measure",
+          "aliases": [
+            "in measure"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "L1 convergence",
+          "aliases": [
+            "convergence in mean",
+            "in L1"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "L2 convergence",
+          "aliases": [
+            "mean-square convergence",
+            "in L2"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Lp convergence",
+          "aliases": [
+            "in Lp"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Weak convergence",
+          "aliases": [
+            "weakly"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Almost uniform convergence",
+          "aliases": [
+            "almost uniformly"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Norm convergence",
+          "aliases": [
+            "in norm"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Locally uniform convergence",
+          "aliases": [
+            "uniform convergence on compact sets"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Weak star convergence",
+          "aliases": [
+            "weak-star"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Convergence in distribution",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Strong operator convergence",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Cesàro convergence",
+          "aliases": [
+            "Cesaro summability"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Abel summability",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Monotone convergence",
+          "aliases": [
+            "increasing sequence"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a topological property a subset of a metric space can have",
+      "answers": [
+        {
+          "text": "Open",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Closed",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Compact",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Connected",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Bounded",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Totally bounded",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Complete",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Perfect",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Dense",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Nowhere dense",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Separable",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Countable",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Uncountable",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Sequentially compact",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Path-connected",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Clopen",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Convex",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Meager",
+          "aliases": [
+            "first category"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Residual",
+          "aliases": [
+            "comeager"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Discrete",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "G-delta",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "F-sigma",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Borel",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Measurable",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Measure zero",
+          "aliases": [
+            "null set"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Precompact",
+          "aliases": [
+            "relatively compact"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a famous counterexample or pathological object in analysis",
+      "answers": [
+        {
+          "text": "Cantor set",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Cantor function",
+          "aliases": [
+            "devil's staircase",
+            "Cantor-Lebesgue function"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Vitali set",
+          "aliases": [
+            "non-measurable set"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Weierstrass function",
+          "aliases": [
+            "continuous nowhere differentiable function"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Dirichlet function",
+          "aliases": [
+            "indicator of the rationals"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Thomae's function",
+          "aliases": [
+            "popcorn function",
+            "Riemann function"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Topologist's sine curve",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "sin(1/x)",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "x sin(1/x)",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Volterra's function",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Fat Cantor set",
+          "aliases": [
+            "Smith-Volterra-Cantor set"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Banach-Tarski paradox",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Harmonic series",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Conway base 13 function",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Space-filling curve",
+          "aliases": [
+            "Peano curve"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Hilbert curve",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Koch snowflake",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "e^(-1/x^2)",
+          "aliases": [
+            "smooth non-analytic function"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Typewriter sequence",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Moving bump",
+          "aliases": [
+            "escaping bump"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "x^n on [0,1]",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Alternating harmonic series rearrangement",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Gibbs phenomenon",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a function space or Banach/Hilbert space",
+      "answers": [
+        {
+          "text": "L1",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "L2",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Lp",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "L-infinity",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Little l2",
+          "aliases": [
+            "ell 2",
+            "square-summable sequences"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Little lp",
+          "aliases": [
+            "ell p"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "C[a,b]",
+          "aliases": [
+            "continuous functions"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "C^k",
+          "aliases": [
+            "C^k functions"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "C-infinity",
+          "aliases": [
+            "smooth functions"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Schwartz space",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Sobolev space",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "H^1",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hardy space",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "BV",
+          "aliases": [
+            "bounded variation functions"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Lipschitz functions",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hölder space",
+          "aliases": [
+            "Holder space"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "c0",
+          "aliases": [
+            "sequences converging to zero"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Little l-infinity",
+          "aliases": [
+            "ell infinity",
+            "bounded sequences"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Little l1",
+          "aliases": [
+            "ell 1",
+            "absolutely summable sequences"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "R^n",
+          "aliases": [
+            "Euclidean space"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Bergman space",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "C_c",
+          "aliases": [
+            "compactly supported continuous functions"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a concept from Hilbert space theory",
+      "answers": [
+        {
+          "text": "Inner product",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Orthonormal basis",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Orthogonal complement",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Orthogonal projection",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Parseval's identity",
+          "aliases": [
+            "Parseval"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Bessel's inequality",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Riesz representation theorem",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Completeness",
+          "aliases": [
+            "complete"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Separability",
+          "aliases": [
+            "separable"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Gram-Schmidt",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Linear functional",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Bounded operator",
+          "aliases": [
+            "bounded linear operator"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Adjoint",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Compact operator",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Self-adjoint operator",
+          "aliases": [
+            "self-adjoint"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Spectral theorem",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Unitary operator",
+          "aliases": [
+            "unitary"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Hilbert-Schmidt operator",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Weak convergence",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Riesz-Fischer theorem",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Pythagorean theorem",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Parallelogram law",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Isomorphic to l2",
+          "aliases": [
+            "every separable Hilbert space is l2"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Cauchy-Schwarz inequality",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Closed subspace",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Dual space",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a concept from Fourier analysis",
+      "answers": [
+        {
+          "text": "Fourier series",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Fourier transform",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Fourier coefficients",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Convolution",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Dirichlet kernel",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Fejér kernel",
+          "aliases": [
+            "Fejer kernel"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Poisson kernel",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Good kernels",
+          "aliases": [
+            "approximation to the identity",
+            "approximate identity"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Cesàro summation",
+          "aliases": [
+            "Cesaro means"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Abel summation",
+          "aliases": [
+            "Abel means"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Parseval's identity",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Plancherel theorem",
+          "aliases": [
+            "Plancherel"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Riemann-Lebesgue lemma",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Gibbs phenomenon",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Heat equation",
+          "aliases": [
+            "heat kernel"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Schwartz space",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Fourier inversion formula",
+          "aliases": [
+            "inversion"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Poisson summation formula",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Gaussian is its own Fourier transform",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Heisenberg uncertainty principle",
+          "aliases": [
+            "uncertainty principle"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Fourier multiplier",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Hausdorff-Young inequality",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Fejér's theorem",
+          "aliases": [
+            "Fejer's theorem"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Uniqueness of Fourier coefficients",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Trigonometric polynomial",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Isoperimetric inequality",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Wave equation",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Dirichlet problem",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a concept from Lebesgue measure theory",
+      "answers": [
+        {
+          "text": "Lebesgue measure",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Outer measure",
+          "aliases": [
+            "exterior measure"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Measurable set",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Measurable function",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Sigma-algebra",
+          "aliases": [
+            "σ-algebra"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Borel set",
+          "aliases": [
+            "Borel sets"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Borel sigma-algebra",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Measure zero",
+          "aliases": [
+            "null set"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Almost everywhere",
+          "aliases": [
+            "a.e."
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Simple function",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Step function",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Carathéodory measurability",
+          "aliases": [
+            "Caratheodory"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "G-delta set",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "F-sigma set",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Countable additivity",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Translation invariance",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Lebesgue integral",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Characteristic function",
+          "aliases": [
+            "indicator function"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Rectangles",
+          "aliases": [
+            "cubes",
+            "boxes"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Non-measurable set",
+          "aliases": [
+            "Vitali set"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Product measure",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Littlewood's three principles",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Regularity of Lebesgue measure",
+          "aliases": [
+            "outer regularity"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Dilation invariance",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Countable subadditivity",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Cantor set",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a concept from differentiation and integration (maximal functions, BV, absolute continuity)",
+      "answers": [
+        {
+          "text": "Hardy-Littlewood maximal function",
+          "aliases": [
+            "maximal function"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Vitali covering lemma",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Lebesgue differentiation theorem",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Lebesgue point",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Lebesgue set",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Density point",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Approximation to the identity",
+          "aliases": [
+            "approximate identity"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Bounded variation",
+          "aliases": [
+            "BV"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Total variation",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Absolute continuity",
+          "aliases": [
+            "absolutely continuous"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Cantor function",
+          "aliases": [
+            "singular function"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Rectifiable curve",
+          "aliases": [
+            "rectifiable"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Rising sun lemma",
+          "aliases": [
+            "Riesz rising sun lemma"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Dini derivatives",
+          "aliases": [
+            "Dini numbers"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Jump function",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Weak type (1,1)",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Positive variation",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Negative variation",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Jordan decomposition",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Fundamental theorem of calculus for Lebesgue integrals",
+          "aliases": [
+            "FTC"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Arc length",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Monotone functions are differentiable a.e.",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Isoperimetric inequality",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a property of the real numbers (or a way to construct them)",
+      "answers": [
+        {
+          "text": "Least upper bound property",
+          "aliases": [
+            "supremum property",
+            "completeness"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Archimedean property",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Density of the rationals",
+          "aliases": [
+            "rationals are dense"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Ordered field",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Dedekind cuts",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Cauchy sequences construction",
+          "aliases": [
+            "equivalence classes of Cauchy sequences"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Field axioms",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Uncountable",
+          "aliases": [
+            "uncountability"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Nested interval property",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Monotone convergence property",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Bolzano-Weierstrass property",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Trichotomy",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Triangle inequality",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Decimal expansions",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Connected",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Every Cauchy sequence converges",
+          "aliases": [
+            "Cauchy complete"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Unique complete ordered field",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Irrationals are dense",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Greatest lower bound property",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a property a real-valued function can have",
+      "answers": [
+        {
+          "text": "Continuous",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Uniformly continuous",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Lipschitz",
+          "aliases": [
+            "Lipschitz continuous"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Hölder continuous",
+          "aliases": [
+            "Holder continuous"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Absolutely continuous",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Differentiable",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Smooth",
+          "aliases": [
+            "C-infinity"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Analytic",
+          "aliases": [
+            "real analytic"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Monotone",
+          "aliases": [
+            "monotonic",
+            "increasing",
+            "decreasing"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Bounded variation",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Riemann integrable",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Lebesgue integrable",
+          "aliases": [
+            "integrable"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Measurable",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Convex",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Bounded",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Upper semicontinuous",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Lower semicontinuous",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Equicontinuous",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Periodic",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Compactly supported",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Rapidly decreasing",
+          "aliases": [
+            "Schwartz"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Borel measurable",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Darboux property",
+          "aliases": [
+            "intermediate value property"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Injective",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Odd",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Even",
+          "aliases": [],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a mathematician whose name is attached to a result in analysis",
+      "answers": [
+        {
+          "text": "Riemann",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Lebesgue",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Cauchy",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Weierstrass",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Bolzano",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Heine",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Borel",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Cantor",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Dedekind",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Fatou",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Fubini",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Tonelli",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Egorov",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Lusin",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Vitali",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Hardy",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Littlewood",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Hilbert",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Banach",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Riesz",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Fischer",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Fourier",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Parseval",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Plancherel",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Dirichlet",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Fejér",
+          "aliases": [
+            "Fejer"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Poisson",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Hölder",
+          "aliases": [
+            "Holder"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Minkowski",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Schwarz",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Carathéodory",
+          "aliases": [
+            "Caratheodory"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Baire",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Arzelà",
+          "aliases": [
+            "Arzela"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Ascoli",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Stone",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Darboux",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Stieltjes",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Dini",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Abel",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Taylor",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Rolle",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Bessel",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Jensen",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Young",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Schwartz",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Sobolev",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Radon",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Nikodym",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Lipschitz",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Volterra",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Stein",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Shakarchi",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Rudin",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Zygmund",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Steinhaus",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a theory or type of integral",
+      "answers": [
+        {
+          "text": "Riemann integral",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Lebesgue integral",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Darboux integral",
+          "aliases": [
+            "upper and lower sums"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Riemann-Stieltjes integral",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Lebesgue-Stieltjes integral",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Improper integral",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Henstock-Kurzweil integral",
+          "aliases": [
+            "gauge integral"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Bochner integral",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Daniell integral",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Contour integral",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Line integral",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Itô integral",
+          "aliases": [
+            "Ito integral"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Double integral",
+          "aliases": [
+            "multiple integral"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Surface integral",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Cauchy principal value",
+          "aliases": [
+            "principal value integral"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a property or notion associated with a sequence of real numbers",
+      "answers": [
+        {
+          "text": "Cauchy",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Convergent",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Bounded",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Monotone",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Increasing",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Decreasing",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Divergent",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Subsequence",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Limit superior",
+          "aliases": [
+            "limsup"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Limit inferior",
+          "aliases": [
+            "liminf"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Oscillating",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Eventually constant",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Summable",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Square-summable",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Uniformly bounded",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Limit point",
+          "aliases": [
+            "accumulation point",
+            "subsequential limit"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Null sequence",
+          "aliases": [
+            "converges to zero"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Limit",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Contractive",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Recursive",
+          "aliases": [
+            "recursively defined"
+          ],
+          "commonness": 1
+        }
+      ]
+    }
+  ]
+}

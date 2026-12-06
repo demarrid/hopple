@@ -1,0 +1,2413 @@
+{
+  "course": {
+    "id": "intro-algorithms",
+    "code": "EN.601.433",
+    "name": "Introduction to Algorithms",
+    "year": "2025-2026",
+    "department": "Computer Science"
+  },
+  "questions": [
+    {
+      "prompt": "Name an algorithm design paradigm",
+      "answers": [
+        {
+          "text": "Greedy",
+          "aliases": [
+            "greedy algorithms"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Divide and conquer",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Dynamic programming",
+          "aliases": [
+            "DP"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Brute force",
+          "aliases": [
+            "exhaustive search"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Backtracking",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Branch and bound",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Randomized algorithms",
+          "aliases": [
+            "randomization"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Approximation algorithms",
+          "aliases": [
+            "approximation"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Local search",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Reduction",
+          "aliases": [
+            "reductions"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Network flow",
+          "aliases": [
+            "reduction to network flow"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Memoization",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Recursion",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Linear programming",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Incremental construction",
+          "aliases": [
+            "incremental"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Sweep line",
+          "aliases": [
+            "plane sweep"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Prune and search",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Two pointers",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Iterative improvement",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Meet in the middle",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Decrease and conquer",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a sorting algorithm with O(n log n) worst-case running time",
+      "answers": [
+        {
+          "text": "Merge sort",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Heapsort",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Tree sort with a balanced BST",
+          "aliases": [
+            "AVL tree sort",
+            "balanced tree sort"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Introsort",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Timsort",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Smoothsort",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Block sort",
+          "aliases": [
+            "WikiSort"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Tournament sort",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Quicksort with median-of-medians pivot",
+          "aliases": [
+            "deterministic quicksort"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Cartesian tree sort",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Bottom-up merge sort",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Natural merge sort",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "AKS sorting network",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Patience sort",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Multiway merge sort",
+          "aliases": [
+            "k-way merge sort"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Binary tree sort with red-black tree",
+          "aliases": [
+            "red-black tree sort"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a graph algorithm covered in an algorithms course",
+      "answers": [
+        {
+          "text": "Breadth-first search",
+          "aliases": [
+            "BFS"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Depth-first search",
+          "aliases": [
+            "DFS"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Dijkstra's algorithm",
+          "aliases": [
+            "Dijkstra"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Bellman-Ford",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Floyd-Warshall",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Prim's algorithm",
+          "aliases": [
+            "Prim",
+            "Prim-Jarník"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Kruskal's algorithm",
+          "aliases": [
+            "Kruskal"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Borůvka's algorithm",
+          "aliases": [
+            "Boruvka"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Reverse-delete algorithm",
+          "aliases": [
+            "reverse delete"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Topological sort",
+          "aliases": [
+            "topological sorting"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Kosaraju's algorithm",
+          "aliases": [
+            "Kosaraju"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Tarjan's algorithm",
+          "aliases": [
+            "Tarjan"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Ford-Fulkerson",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Edmonds-Karp",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Dinic's algorithm",
+          "aliases": [
+            "Dinic"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Push-relabel",
+          "aliases": [
+            "preflow-push"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Johnson's algorithm",
+          "aliases": [
+            "Johnson"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "A* search",
+          "aliases": [
+            "A star"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Hopcroft-Karp",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hungarian algorithm",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Kahn's algorithm",
+          "aliases": [
+            "Kahn"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Capacity scaling",
+          "aliases": [
+            "scaling max-flow"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Bipartiteness testing",
+          "aliases": [
+            "two-coloring"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a concept tied to minimum spanning trees",
+      "answers": [
+        {
+          "text": "Kruskal's algorithm",
+          "aliases": [
+            "Kruskal"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Prim's algorithm",
+          "aliases": [
+            "Prim",
+            "Jarník"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Borůvka's algorithm",
+          "aliases": [
+            "Boruvka"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Reverse-delete algorithm",
+          "aliases": [
+            "reverse delete"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Cut property",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Cycle property",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Cut",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Crossing edge",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Light edge",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Union-find",
+          "aliases": [
+            "disjoint set",
+            "disjoint-set union"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Spanning tree",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Distinct edge weights",
+          "aliases": [
+            "uniqueness of MST"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "n - 1 edges",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Greedy",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Safe edge",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Clustering",
+          "aliases": [
+            "single-linkage clustering",
+            "maximum spacing clustering"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Karger-Klein-Tarjan",
+          "aliases": [
+            "randomized MST"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Chazelle's algorithm",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Priority queue",
+          "aliases": [
+            "heap"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Exchange argument",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Minimum bottleneck spanning tree",
+          "aliases": [
+            "bottleneck"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Path compression",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Union by rank",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a problem with a classic greedy solution",
+      "answers": [
+        {
+          "text": "Interval scheduling",
+          "aliases": [
+            "activity selection"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Interval partitioning",
+          "aliases": [
+            "classroom scheduling"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Scheduling to minimize lateness",
+          "aliases": [
+            "minimizing maximum lateness"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Optimal caching",
+          "aliases": [
+            "farthest-in-future",
+            "Belady's algorithm"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Shortest paths",
+          "aliases": [
+            "single-source shortest paths"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Minimum spanning tree",
+          "aliases": [
+            "MST"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Huffman coding",
+          "aliases": [
+            "Huffman codes",
+            "optimal prefix codes"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "k-clustering",
+          "aliases": [
+            "maximum spacing clustering"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Fractional knapsack",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Coin change with standard denominations",
+          "aliases": [
+            "making change",
+            "coin changing"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Set cover approximation",
+          "aliases": [
+            "greedy set cover"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Minimum-cost arborescence",
+          "aliases": [
+            "arborescence"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Job sequencing with deadlines",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Egyptian fractions",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Gas station problem",
+          "aliases": [
+            "refueling"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Scheduling to minimize completion time",
+          "aliases": [
+            "shortest processing time first"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Two-stage job scheduling",
+          "aliases": [
+            "supercomputer scheduling"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a classic dynamic programming problem",
+      "answers": [
+        {
+          "text": "0/1 knapsack",
+          "aliases": [
+            "knapsack"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Weighted interval scheduling",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Longest common subsequence",
+          "aliases": [
+            "LCS"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Edit distance",
+          "aliases": [
+            "Levenshtein distance"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Sequence alignment",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Segmented least squares",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "RNA secondary structure",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Subset sum",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Longest increasing subsequence",
+          "aliases": [
+            "LIS"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Matrix chain multiplication",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Coin change",
+          "aliases": [
+            "minimum coins"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Rod cutting",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Bellman-Ford",
+          "aliases": [
+            "shortest paths with negative weights"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Floyd-Warshall",
+          "aliases": [
+            "all-pairs shortest paths"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Fibonacci numbers",
+          "aliases": [
+            "Fibonacci"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Maximum subarray",
+          "aliases": [
+            "Kadane's algorithm"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Optimal binary search tree",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Traveling salesman via Held-Karp",
+          "aliases": [
+            "Held-Karp"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Longest path in a DAG",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Word break",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Stock buy and sell",
+          "aliases": [
+            "maximum profit"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Counting lattice paths",
+          "aliases": [
+            "grid paths"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Egg dropping",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Longest palindromic subsequence",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Partition problem",
+          "aliases": [
+            "equal subset sum"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Unbounded knapsack",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Viterbi algorithm",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "CYK parsing",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name an NP-complete problem",
+      "answers": [
+        {
+          "text": "SAT",
+          "aliases": [
+            "Boolean satisfiability",
+            "satisfiability"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "3-SAT",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Circuit-SAT",
+          "aliases": [
+            "circuit satisfiability"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Vertex cover",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Independent set",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Clique",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Set cover",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Hamiltonian cycle",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Hamiltonian path",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Traveling salesman",
+          "aliases": [
+            "TSP"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Graph coloring",
+          "aliases": [
+            "3-coloring",
+            "k-coloring"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Subset sum",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Knapsack",
+          "aliases": [
+            "knapsack decision version",
+            "0-1 knapsack"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Partition",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "3D matching",
+          "aliases": [
+            "three-dimensional matching"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Set packing",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Exact cover",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "0-1 integer programming",
+          "aliases": [
+            "integer programming"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Bin packing",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Generalized Sudoku",
+          "aliases": [
+            "Sudoku"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Max cut",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Dominating set",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Feedback vertex set",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Longest path",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Steiner tree",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Minesweeper consistency",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Subgraph isomorphism",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Graph bandwidth",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a problem solved by reduction to network flow",
+      "answers": [
+        {
+          "text": "Bipartite matching",
+          "aliases": [
+            "maximum matching in bipartite graphs"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Edge-disjoint paths",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Node-disjoint paths",
+          "aliases": [
+            "vertex-disjoint paths"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Image segmentation",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Baseball elimination",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Project selection",
+          "aliases": [
+            "open-pit mining"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Circulation with demands",
+          "aliases": [
+            "circulations"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Survey design",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Airline scheduling",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Minimum s-t cut",
+          "aliases": [
+            "min cut"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Minimum vertex cover in bipartite graphs",
+          "aliases": [
+            "König's theorem"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Assignment problem",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Circulation with lower bounds",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Maximum independent set in bipartite graphs",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Disjoint path cover of a DAG",
+          "aliases": [
+            "minimum path cover"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Tournament or sports elimination",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Exam or task scheduling with capacities",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a proof technique or analysis tool for algorithms",
+      "answers": [
+        {
+          "text": "Induction",
+          "aliases": [
+            "proof by induction"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Exchange argument",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Greedy stays ahead",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Loop invariant",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Big-O",
+          "aliases": [
+            "asymptotic notation"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Big-Theta",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Big-Omega",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Master theorem",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Recursion tree",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Substitution method",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Recurrence relation",
+          "aliases": [
+            "recurrence"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Proof by contradiction",
+          "aliases": [
+            "contradiction"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Amortized analysis",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Potential function",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Akra-Bazzi",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Worst-case analysis",
+          "aliases": [
+            "worst case"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Average-case analysis",
+          "aliases": [
+            "average case"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Expected running time",
+          "aliases": [
+            "linearity of expectation"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Comparison-based lower bound",
+          "aliases": [
+            "n log n lower bound"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Adversary argument",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Decision tree lower bound",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Polynomial-time reduction",
+          "aliases": [
+            "reduction"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Cut property argument",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Pigeonhole principle",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a divide-and-conquer algorithm",
+      "answers": [
+        {
+          "text": "Merge sort",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Quicksort",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Binary search",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Karatsuba multiplication",
+          "aliases": [
+            "Karatsuba"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Strassen's algorithm",
+          "aliases": [
+            "Strassen"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Closest pair of points",
+          "aliases": [
+            "closest pair"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Counting inversions",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Median of medians",
+          "aliases": [
+            "linear-time selection",
+            "BFPRT"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Quickselect",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Fast Fourier transform",
+          "aliases": [
+            "FFT",
+            "Cooley-Tukey"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Maximum subarray",
+          "aliases": [
+            "max subarray"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Merge hull",
+          "aliases": [
+            "divide-and-conquer convex hull"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Exponentiation by squaring",
+          "aliases": [
+            "fast exponentiation"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Toom-Cook",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Schönhage-Strassen",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Search in a sorted matrix",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Finding a peak element",
+          "aliases": [
+            "peak finding"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Fixed point search A[i] = i",
+          "aliases": [
+            "magic index"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Tower of Hanoi",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Bitonic sort",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a data structure that efficient algorithms rely on",
+      "answers": [
+        {
+          "text": "Priority queue",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Binary heap",
+          "aliases": [
+            "heap"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Union-find",
+          "aliases": [
+            "disjoint set"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Adjacency list",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Adjacency matrix",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Hash table",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Stack",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Queue",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Array",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Linked list",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Binary search tree",
+          "aliases": [
+            "BST"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Balanced BST",
+          "aliases": [
+            "AVL tree",
+            "red-black tree"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Fibonacci heap",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "d-ary heap",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Graph",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Residual graph",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "DP table",
+          "aliases": [
+            "memo table",
+            "memoization table"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Trie",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Segment tree",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Deque",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a concept from stable matching (Gale-Shapley)",
+      "answers": [
+        {
+          "text": "Gale-Shapley",
+          "aliases": [
+            "Gale Shapley algorithm"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Stable matching",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Perfect matching",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Instability",
+          "aliases": [
+            "unstable pair",
+            "blocking pair"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Proposals",
+          "aliases": [
+            "propose"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Proposer-optimal",
+          "aliases": [
+            "men-optimal"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Receiver-pessimal",
+          "aliases": [
+            "women-pessimal"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Free",
+          "aliases": [
+            "free man"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Engaged",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Preference lists",
+          "aliases": [
+            "preferences"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Deferred acceptance",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "National Resident Matching Program",
+          "aliases": [
+            "residency matching",
+            "NRMP"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Stable roommates",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Rogue couple",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "O(n^2) running time",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Matching",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Hospital-residents problem",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a concept from network flow",
+      "answers": [
+        {
+          "text": "Maximum flow",
+          "aliases": [
+            "max flow"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Minimum cut",
+          "aliases": [
+            "min cut"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Residual graph",
+          "aliases": [
+            "residual network"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Augmenting path",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Capacity",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Bottleneck",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Ford-Fulkerson",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Edmonds-Karp",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Max-flow min-cut theorem",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Integrality theorem",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Source",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Sink",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Flow conservation",
+          "aliases": [
+            "conservation constraint"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Capacity constraint",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "s-t cut",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Backward edge",
+          "aliases": [
+            "reverse edge"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Circulation",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Demands",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Lower bounds",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Preflow",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Push-relabel",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Blocking flow",
+          "aliases": [
+            "Dinic"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Capacity scaling",
+          "aliases": [
+            "scaling"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Flow value",
+          "aliases": [
+            "value of the flow"
+          ],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a computational complexity term",
+      "answers": [
+        {
+          "text": "P",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "NP",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "NP-hard",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "NP-complete",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "co-NP",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "PSPACE",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "EXP",
+          "aliases": [
+            "EXPTIME"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Polynomial-time reduction",
+          "aliases": [
+            "reduction"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Karp reduction",
+          "aliases": [
+            "many-one reduction"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Cook reduction",
+          "aliases": [
+            "Turing reduction"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Certificate",
+          "aliases": [
+            "witness"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Verifier",
+          "aliases": [
+            "certifier"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Cook-Levin theorem",
+          "aliases": [
+            "Cook's theorem"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Decision problem",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Optimization problem",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "P vs NP",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Polynomial time",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "PSPACE-complete",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Undecidable",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Halting problem",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Approximation algorithm",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Pseudo-polynomial time",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Nondeterministic Turing machine",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a problem solvable with BFS or DFS",
+      "answers": [
+        {
+          "text": "Connectivity",
+          "aliases": [
+            "connected components"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Shortest path in an unweighted graph",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Bipartiteness testing",
+          "aliases": [
+            "two-coloring"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Cycle detection",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Topological sort",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Strongly connected components",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "s-t connectivity",
+          "aliases": [
+            "path existence",
+            "reachability"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Flood fill",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Maze solving",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Articulation points",
+          "aliases": [
+            "cut vertices"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Bridges",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Biconnected components",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Spanning tree",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Distance layers",
+          "aliases": [
+            "BFS levels"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Back edge detection",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Finding an augmenting path",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Web crawling",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Word ladder",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a computer scientist whose name is on an algorithm or theorem in this course",
+      "answers": [
+        {
+          "text": "Dijkstra",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Kruskal",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Prim",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Bellman",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Ford",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Fulkerson",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Floyd",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Warshall",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Edmonds",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Karp",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Gale",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Shapley",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Tarjan",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Kosaraju",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Karatsuba",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Strassen",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Huffman",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Cook",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Levin",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hoare",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "von Neumann",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Borůvka",
+          "aliases": [
+            "Boruvka"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Jarník",
+          "aliases": [
+            "Jarnik"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Kleinberg",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Tardos",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Knuth",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Johnson",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hopcroft",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Cooley",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Tukey",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Belady",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Blum",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Rivest",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Pratt",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Kahn",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Levenshtein",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a term from dynamic programming",
+      "answers": [
+        {
+          "text": "Optimal substructure",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Overlapping subproblems",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Memoization",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Tabulation",
+          "aliases": [
+            "bottom-up"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Top-down",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Bellman equation",
+          "aliases": [
+            "recurrence"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Subproblem",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "OPT function",
+          "aliases": [
+            "OPT"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Base case",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Traceback",
+          "aliases": [
+            "backtracking the solution",
+            "reconstruction"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "DP table",
+          "aliases": [
+            "memo table"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "State",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Transition",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Pseudo-polynomial time",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Principle of optimality",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Space optimization",
+          "aliases": [
+            "rolling array"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Order of evaluation",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a problem known to be solvable in polynomial time",
+      "answers": [
+        {
+          "text": "Sorting",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Shortest path",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Minimum spanning tree",
+          "aliases": [
+            "MST"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Maximum flow",
+          "aliases": [
+            "max flow"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Bipartite matching",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "2-SAT",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Primality testing",
+          "aliases": [
+            "PRIMES"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Linear programming",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Stable matching",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Topological sort",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Bipartiteness",
+          "aliases": [
+            "2-coloring"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Eulerian circuit",
+          "aliases": [
+            "Euler tour"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Interval scheduling",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Longest common subsequence",
+          "aliases": [
+            "LCS"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Edit distance",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Minimum cut",
+          "aliases": [
+            "min cut"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Connectivity",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Matrix multiplication",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "GCD",
+          "aliases": [
+            "greatest common divisor"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Convex hull",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "General graph matching",
+          "aliases": [
+            "Edmonds' blossom algorithm"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Horn-SAT",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Searching a sorted array",
+          "aliases": [
+            "binary search"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Selection",
+          "aliases": [
+            "median finding"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Longest path in a DAG",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    }
+  ]
+}

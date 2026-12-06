@@ -1,0 +1,2517 @@
+{
+  "course": {
+    "id": "honors-linear-algebra",
+    "code": "AS.110.212",
+    "name": "Honors Linear Algebra",
+    "year": "2024-2025",
+    "department": "Mathematics"
+  },
+  "questions": [
+    {
+      "prompt": "Name a condition on a square matrix (or operator on a finite-dimensional space) that is equivalent to it being invertible",
+      "answers": [
+        {
+          "text": "Nonzero determinant",
+          "aliases": [
+            "det not zero",
+            "determinant nonzero",
+            "det ≠ 0"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Full rank",
+          "aliases": [
+            "rank n",
+            "maximal rank"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Injective",
+          "aliases": [
+            "one-to-one",
+            "1-1",
+            "injectivity"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Surjective",
+          "aliases": [
+            "onto",
+            "surjectivity",
+            "range is the whole space"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Bijective",
+          "aliases": [
+            "bijection"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Trivial null space",
+          "aliases": [
+            "null space is zero",
+            "kernel is zero",
+            "trivial kernel",
+            "nullity zero",
+            "nullity 0"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Linearly independent columns",
+          "aliases": [
+            "columns are linearly independent"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Linearly independent rows",
+          "aliases": [
+            "rows are linearly independent"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Columns span the space",
+          "aliases": [
+            "columns span",
+            "columns form a basis"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Zero is not an eigenvalue",
+          "aliases": [
+            "no zero eigenvalue",
+            "all eigenvalues nonzero",
+            "0 is not an eigenvalue"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Row reduces to the identity",
+          "aliases": [
+            "RREF is the identity",
+            "row equivalent to identity"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Ax = 0 has only the trivial solution",
+          "aliases": [
+            "only the trivial solution"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Ax = b has a unique solution for every b",
+          "aliases": [
+            "unique solution"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Has a left inverse",
+          "aliases": [
+            "left invertible"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Has a right inverse",
+          "aliases": [
+            "right invertible"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Isomorphism",
+          "aliases": [
+            "is an isomorphism"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Product of elementary matrices",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Transpose is invertible",
+          "aliases": [
+            "invertible transpose"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Minimal polynomial has nonzero constant term",
+          "aliases": [
+            "constant term of minimal polynomial nonzero"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "All singular values are positive",
+          "aliases": [
+            "positive singular values",
+            "no zero singular values"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Dual map is invertible",
+          "aliases": [
+            "invertible dual map"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Adjoint is invertible",
+          "aliases": [
+            "invertible adjoint"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a theorem, lemma, or named result from Axler's Linear Algebra Done Right",
+      "answers": [
+        {
+          "text": "Rank-nullity theorem",
+          "aliases": [
+            "fundamental theorem of linear maps",
+            "rank nullity"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Spectral theorem",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Real spectral theorem",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Complex spectral theorem",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Cauchy-Schwarz inequality",
+          "aliases": [
+            "Cauchy Schwarz"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Triangle inequality",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Pythagorean theorem",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Gram-Schmidt procedure",
+          "aliases": [
+            "Gram-Schmidt",
+            "Gram Schmidt process"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Cayley-Hamilton theorem",
+          "aliases": [
+            "Cayley Hamilton"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Singular value decomposition",
+          "aliases": [
+            "SVD"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Polar decomposition",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Jordan form",
+          "aliases": [
+            "Jordan normal form",
+            "Jordan canonical form"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Fundamental theorem of algebra",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Schur's theorem",
+          "aliases": [
+            "Schur decomposition",
+            "Schur"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Riesz representation theorem",
+          "aliases": [
+            "Riesz representation"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Linear dependence lemma",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Parallelogram equality",
+          "aliases": [
+            "parallelogram law"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Every operator on a complex vector space has an eigenvalue",
+          "aliases": [
+            "existence of eigenvalues"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Length of linearly independent list is at most length of spanning list",
+          "aliases": [
+            "Steinitz exchange lemma",
+            "replacement theorem",
+            "exchange lemma"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Bessel's inequality",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Division algorithm for polynomials",
+          "aliases": [
+            "polynomial division"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Upper-triangular matrix exists over C",
+          "aliases": [
+            "every complex operator has an upper triangular matrix"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Generalized eigenspace decomposition",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Orthogonal decomposition",
+          "aliases": [
+            "V equals U direct sum U perp"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Dimension of a sum",
+          "aliases": [
+            "dim(U1 + U2) formula"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Determinant is multiplicative",
+          "aliases": [
+            "det(AB) = det(A)det(B)"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Simultaneous diagonalizability of commuting operators",
+          "aliases": [
+            "commuting operators are simultaneously diagonalizable"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a type of matrix or operator (by structure or special property)",
+      "answers": [
+        {
+          "text": "Diagonal",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Symmetric",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Upper triangular",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Lower triangular",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Triangular",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Identity",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Zero matrix",
+          "aliases": [
+            "zero operator",
+            "zero map"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Orthogonal",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Unitary",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Hermitian",
+          "aliases": [
+            "self-adjoint"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Normal",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Positive definite",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Positive semidefinite",
+          "aliases": [
+            "positive operator",
+            "PSD"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Skew-symmetric",
+          "aliases": [
+            "antisymmetric"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Skew-Hermitian",
+          "aliases": [
+            "skew-adjoint",
+            "anti-Hermitian"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Invertible",
+          "aliases": [
+            "nonsingular"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Singular",
+          "aliases": [
+            "non-invertible"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Diagonalizable",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Nilpotent",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Idempotent",
+          "aliases": [
+            "projection",
+            "orthogonal projection"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Isometry",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Permutation matrix",
+          "aliases": [
+            "permutation"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Elementary matrix",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Block diagonal",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Jordan block",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Companion matrix",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Vandermonde matrix",
+          "aliases": [
+            "Vandermonde"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Rotation matrix",
+          "aliases": [
+            "rotation"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Reflection matrix",
+          "aliases": [
+            "reflection",
+            "Householder matrix"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Square",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Stochastic matrix",
+          "aliases": [
+            "Markov matrix"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Tridiagonal",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Toeplitz",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Circulant",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hessenberg",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Involution",
+          "aliases": [
+            "involutory"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Row echelon form",
+          "aliases": [
+            "echelon matrix"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a matrix decomposition or factorization",
+      "answers": [
+        {
+          "text": "Singular value decomposition",
+          "aliases": [
+            "SVD"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Eigendecomposition",
+          "aliases": [
+            "diagonalization",
+            "spectral decomposition"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Jordan decomposition",
+          "aliases": [
+            "Jordan form",
+            "Jordan normal form",
+            "Jordan canonical form"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "QR decomposition",
+          "aliases": [
+            "QR factorization",
+            "QR"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "LU decomposition",
+          "aliases": [
+            "LU factorization",
+            "LU"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Polar decomposition",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Cholesky decomposition",
+          "aliases": [
+            "Cholesky"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Schur decomposition",
+          "aliases": [
+            "Schur form"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "PLU decomposition",
+          "aliases": [
+            "LUP decomposition",
+            "PA = LU"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "LDL transpose decomposition",
+          "aliases": [
+            "LDLT"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Rank factorization",
+          "aliases": [
+            "CR decomposition"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Rational canonical form",
+          "aliases": [
+            "Frobenius normal form"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Hessenberg decomposition",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Smith normal form",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Generalized eigenspace decomposition",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Jordan-Chevalley decomposition",
+          "aliases": [
+            "diagonalizable plus nilpotent",
+            "SN decomposition"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name an example of a vector space",
+      "answers": [
+        {
+          "text": "R^n",
+          "aliases": [
+            "F^n"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "C^n",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Polynomials",
+          "aliases": [
+            "P(F)",
+            "polynomial space",
+            "space of polynomials"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Polynomials of degree at most m",
+          "aliases": [
+            "P_m(F)"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Matrices",
+          "aliases": [
+            "F^(m,n)",
+            "m by n matrices",
+            "space of matrices"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Continuous functions",
+          "aliases": [
+            "C[0,1]",
+            "space of continuous functions"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Differentiable functions",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Sequences",
+          "aliases": [
+            "F^infinity",
+            "infinite sequences"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Zero vector space",
+          "aliases": [
+            "trivial vector space"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Linear maps from V to W",
+          "aliases": [
+            "L(V,W)",
+            "space of linear maps"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Dual space",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Quotient space",
+          "aliases": [
+            "V/U"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Null space of a linear map",
+          "aliases": [
+            "kernel"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Range of a linear map",
+          "aliases": [
+            "image"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Solutions of a homogeneous linear system",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Solutions of a homogeneous linear differential equation",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Functions from a set to F",
+          "aliases": [
+            "F^S"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Bounded sequences",
+          "aliases": [
+            "l^infinity"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Square-summable sequences",
+          "aliases": [
+            "l^2",
+            "little l2"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Real numbers",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Complex numbers",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Rational numbers",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Upper triangular matrices",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Symmetric matrices",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Trace-zero matrices",
+          "aliases": [
+            "traceless matrices"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Eigenspace",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Generalized eigenspace",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Tensor product",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Product of vector spaces",
+          "aliases": [
+            "direct product"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Direct sum",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Bilinear forms",
+          "aliases": [
+            "space of bilinear forms"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Sequences converging to zero",
+          "aliases": [
+            "c0"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Convergent sequences",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Real-valued functions on R",
+          "aliases": [
+            "functions from R to R"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a concept defined in the early chapters on vector spaces and finite-dimensional spaces",
+      "answers": [
+        {
+          "text": "Vector space",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Subspace",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Span",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Basis",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Dimension",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Linear independence",
+          "aliases": [
+            "linearly independent"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Linear dependence",
+          "aliases": [
+            "linearly dependent"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Linear combination",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Spanning list",
+          "aliases": [
+            "spans"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Direct sum",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Sum of subspaces",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Finite-dimensional",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Infinite-dimensional",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Field",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Standard basis",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "List",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Length of a list",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Zero vector",
+          "aliases": [
+            "additive identity"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Additive inverse",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Scalar multiplication",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Vector addition",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Polynomial",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Degree of a polynomial",
+          "aliases": [
+            "degree"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Complement of a subspace",
+          "aliases": [
+            "complementary subspace"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Tuple",
+          "aliases": [
+            "n-tuple"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a concept from the eigenvalue/eigenvector chapters",
+      "answers": [
+        {
+          "text": "Eigenvalue",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Eigenvector",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Eigenspace",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Invariant subspace",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Characteristic polynomial",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Minimal polynomial",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Diagonalizable",
+          "aliases": [
+            "diagonalization"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Upper-triangular matrix",
+          "aliases": [
+            "upper triangular form"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Generalized eigenvector",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Generalized eigenspace",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Algebraic multiplicity",
+          "aliases": [
+            "multiplicity"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Geometric multiplicity",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Nilpotent operator",
+          "aliases": [
+            "nilpotent"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Jordan block",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Jordan basis",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Trace",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Determinant",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Spectrum",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Restriction operator",
+          "aliases": [
+            "restriction to an invariant subspace"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Quotient operator",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Commuting operators",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Simultaneously diagonalizable",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Block diagonal matrix",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Polynomial applied to an operator",
+          "aliases": [
+            "p(T)"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Square root of an operator",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Cyclic subspace",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a concept from inner product spaces",
+      "answers": [
+        {
+          "text": "Inner product",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Norm",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Orthogonal",
+          "aliases": [
+            "orthogonality"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Orthonormal basis",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Orthonormal list",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Gram-Schmidt",
+          "aliases": [
+            "Gram Schmidt process"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Orthogonal complement",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Orthogonal projection",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Adjoint",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Cauchy-Schwarz inequality",
+          "aliases": [
+            "Cauchy Schwarz"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Triangle inequality",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Pythagorean theorem",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Parallelogram equality",
+          "aliases": [
+            "parallelogram law"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Riesz representation theorem",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Bessel's inequality",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Unit vector",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Dot product",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Euclidean inner product",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Least squares",
+          "aliases": [
+            "minimization problem"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Pseudoinverse",
+          "aliases": [
+            "Moore-Penrose inverse"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Conjugate symmetry",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Positivity",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Definiteness",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Angle between vectors",
+          "aliases": [
+            "angle"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Distance",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Orthogonal decomposition",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Linear functional",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Isometry",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a quantity or object you can compute from a square matrix",
+      "answers": [
+        {
+          "text": "Determinant",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Trace",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Eigenvalues",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Eigenvectors",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Rank",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Nullity",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Inverse",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Transpose",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Adjoint",
+          "aliases": [
+            "conjugate transpose",
+            "Hermitian transpose"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Characteristic polynomial",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Minimal polynomial",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Singular values",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Null space",
+          "aliases": [
+            "kernel"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Column space",
+          "aliases": [
+            "range",
+            "image"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Row space",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Reduced row echelon form",
+          "aliases": [
+            "RREF",
+            "row echelon form"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Jordan form",
+          "aliases": [
+            "Jordan normal form"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Adjugate",
+          "aliases": [
+            "classical adjoint"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Cofactors",
+          "aliases": [
+            "cofactor matrix"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Minors",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Pivots",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Frobenius norm",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Operator norm",
+          "aliases": [
+            "spectral norm"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Condition number",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Spectral radius",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Permanent",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Matrix exponential",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a mathematician whose name is attached to a linear algebra concept",
+      "answers": [
+        {
+          "text": "Gauss",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Jordan",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Gram",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Schmidt",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Cauchy",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Schwarz",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Cayley",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Hamilton",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Hermite",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Schur",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Riesz",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Hilbert",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Sylvester",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Frobenius",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Cholesky",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Vandermonde",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Kronecker",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Laplace",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Cramer",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Lagrange",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Pythagoras",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Bessel",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Fourier",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Moore",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Penrose",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Householder",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Givens",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Gershgorin",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Rayleigh",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Banach",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hadamard",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Toeplitz",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Grassmann",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Steinitz",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Euclid",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Leibniz",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a subspace naturally associated with a linear map T",
+      "answers": [
+        {
+          "text": "Null space",
+          "aliases": [
+            "kernel",
+            "null T"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Range",
+          "aliases": [
+            "image",
+            "range T"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Eigenspace",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Generalized eigenspace",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Invariant subspace",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Column space",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Row space",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Left null space",
+          "aliases": [
+            "null space of the transpose",
+            "cokernel"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Orthogonal complement of the null space",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Orthogonal complement of the range",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Null space of the adjoint",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Range of the adjoint",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Annihilator",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Fixed-point subspace",
+          "aliases": [
+            "eigenspace for eigenvalue 1",
+            "fixed points"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Graph of T",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Null space of T^k",
+          "aliases": [
+            "null T^n"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Range of T^k",
+          "aliases": [
+            "range T^n"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Cyclic subspace",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a property or quantity preserved under similarity (A vs. P^-1 A P)",
+      "answers": [
+        {
+          "text": "Determinant",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Trace",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Eigenvalues",
+          "aliases": [
+            "spectrum"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Characteristic polynomial",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Minimal polynomial",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Rank",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Nullity",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Jordan form",
+          "aliases": [
+            "Jordan normal form"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Diagonalizability",
+          "aliases": [
+            "diagonalizable"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Invertibility",
+          "aliases": [
+            "invertible"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Nilpotency",
+          "aliases": [
+            "nilpotent"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Algebraic multiplicities",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Geometric multiplicities",
+          "aliases": [
+            "dimensions of eigenspaces"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Index of nilpotency",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Rational canonical form",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Number of Jordan blocks",
+          "aliases": [
+            "Jordan block sizes"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Idempotence",
+          "aliases": [
+            "idempotent"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a method for solving a linear system or computing a determinant",
+      "answers": [
+        {
+          "text": "Gaussian elimination",
+          "aliases": [
+            "row reduction"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Gauss-Jordan elimination",
+          "aliases": [
+            "Gauss Jordan"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Cramer's rule",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Cofactor expansion",
+          "aliases": [
+            "Laplace expansion",
+            "expansion by minors"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "LU decomposition",
+          "aliases": [
+            "LU factorization"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Matrix inverse",
+          "aliases": [
+            "multiply by the inverse"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Back substitution",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Forward substitution",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Leibniz formula",
+          "aliases": [
+            "sum over permutations"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Product of eigenvalues",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Product of diagonal entries of a triangular matrix",
+          "aliases": [
+            "product of the diagonal"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Rule of Sarrus",
+          "aliases": [
+            "Sarrus"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "QR decomposition",
+          "aliases": [
+            "QR factorization"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Cholesky decomposition",
+          "aliases": [
+            "Cholesky"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Jacobi method",
+          "aliases": [
+            "Jacobi iteration"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Gauss-Seidel",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Conjugate gradient",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Least squares",
+          "aliases": [
+            "normal equations"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Pseudoinverse",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Elementary row operations",
+          "aliases": [
+            "row operations"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a norm or inner product you can put on a vector space",
+      "answers": [
+        {
+          "text": "Dot product",
+          "aliases": [
+            "Euclidean inner product",
+            "standard inner product"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Euclidean norm",
+          "aliases": [
+            "2-norm",
+            "L2 norm"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "1-norm",
+          "aliases": [
+            "L1 norm",
+            "taxicab norm",
+            "Manhattan norm"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Infinity norm",
+          "aliases": [
+            "sup norm",
+            "max norm",
+            "L infinity norm"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "p-norm",
+          "aliases": [
+            "Lp norm"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Integral inner product",
+          "aliases": [
+            "integral of f times g"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Frobenius norm",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Frobenius inner product",
+          "aliases": [
+            "trace inner product"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Operator norm",
+          "aliases": [
+            "spectral norm"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Weighted inner product",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hermitian inner product",
+          "aliases": [
+            "complex inner product"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "l^2 inner product",
+          "aliases": [
+            "sequence inner product"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Nuclear norm",
+          "aliases": [
+            "trace norm"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Norm induced by a positive definite matrix",
+          "aliases": [
+            "A-norm",
+            "energy norm"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a property guaranteed for every self-adjoint operator on a finite-dimensional inner product space",
+      "answers": [
+        {
+          "text": "Real eigenvalues",
+          "aliases": [
+            "eigenvalues are real"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Orthonormal basis of eigenvectors",
+          "aliases": [
+            "orthonormal eigenbasis"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Diagonalizable",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Normal",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Equals its adjoint",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Eigenvectors for distinct eigenvalues are orthogonal",
+          "aliases": [
+            "orthogonal eigenvectors"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Has an eigenvalue",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Inner product of Tv with v is real",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Symmetric or Hermitian matrix in an orthonormal basis",
+          "aliases": [
+            "Hermitian matrix"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Spectral theorem applies",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Unitarily diagonalizable",
+          "aliases": [
+            "orthogonally diagonalizable"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Space is the orthogonal direct sum of eigenspaces",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Minimal polynomial has distinct real roots",
+          "aliases": [
+            "minimal polynomial splits into distinct linear factors"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Characteristic polynomial splits over R",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Null space is orthogonal to range",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Operator norm equals largest absolute eigenvalue",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name something always true of an operator on a finite-dimensional complex vector space",
+      "answers": [
+        {
+          "text": "Has an eigenvalue",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Has an upper-triangular matrix",
+          "aliases": [
+            "upper triangularizable"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Upper triangular with respect to an orthonormal basis",
+          "aliases": [
+            "Schur's theorem"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Has a Jordan form",
+          "aliases": [
+            "Jordan normal form exists"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Space is a direct sum of generalized eigenspaces",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Characteristic polynomial splits into linear factors",
+          "aliases": [
+            "characteristic polynomial splits"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Cayley-Hamilton holds",
+          "aliases": [
+            "Cayley-Hamilton"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Minimal polynomial divides characteristic polynomial",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Determinant equals product of eigenvalues",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Trace equals sum of eigenvalues",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Algebraic multiplicities sum to the dimension",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Diagonalizable plus nilpotent decomposition",
+          "aliases": [
+            "Jordan-Chevalley decomposition"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Has an invariant subspace of every dimension",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Invertible operators have a square root",
+          "aliases": [
+            "has a square root if invertible"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Has a one-dimensional invariant subspace",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Minimal polynomial has degree at most dim V",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a concept about linear maps and duality",
+      "answers": [
+        {
+          "text": "Linear map",
+          "aliases": [
+            "linear transformation"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Null space",
+          "aliases": [
+            "kernel"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Range",
+          "aliases": [
+            "image"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Rank",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Nullity",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Matrix of a linear map",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Isomorphism",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Invertible",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Composition",
+          "aliases": [
+            "product of linear maps"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Dual space",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Dual basis",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Dual map",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Annihilator",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Quotient space",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Affine subset",
+          "aliases": [
+            "translate"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Product of vector spaces",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Transpose",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Column rank",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Row rank",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Linear functional",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Change of basis",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Operator",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Coordinates",
+          "aliases": [
+            "matrix of a vector"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Injective",
+          "aliases": [
+            "injectivity"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Surjective",
+          "aliases": [
+            "surjectivity"
+          ],
+          "commonness": 2
+        }
+      ]
+    }
+  ]
+}

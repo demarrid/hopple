@@ -1,44 +1,33 @@
-# Hopple
+# hopple
 
-Multiplayer rare-answer trivia for four courses: General Chemistry, Honors Analysis I, Honors Analysis II,
-and Intermediate Probability & Statistics.
+Daily games for Hopkins.
 
-Everyone gets the same prompt ("Name a convergence test for series."). Any correct answer scores,
-but rarer answers score more. You get a solo bonus if nobody else gave your answer. You get three tries per round.
+- **Hopkillion**: a Krillion-style daily dive. You get seven course prompts with 25 seconds each, and a correct answer scores more the fewer of today's divers gave it. There is a daily leaderboard. Students write questions and vote on them; a community question joins the daily pool at +3.
+- **Hopple**: Contexto for Hopkins. There is one secret building, place, group or body per day, and each guess is ranked by how close it is.
+- **Wormparty**: a word-bomb party game with a worm. Rooms use four-letter codes, and you can play as a guest.
 
-| Rarity   | Points |
-|----------|--------|
-| Obvious  | 100    |
-| Solid    | 200    |
-| Sharp    | 300    |
-| Deep cut | 450    |
-| Obscure  | 650    |
-| Solo find | +100  |
+Sign-in uses a jh.edu address and a six-digit code sent through Resend. There are no passwords. A session lasts until you sign out. Only a keyed HMAC of your email is stored. The design follows jhusga.org's forum login (`lib/login.ts` there).
 
-## Run
+## Run it
 
-```bash
-npm install
-npm run dev        # http://localhost:3000
+Node lives in WSL on this machine:
+
+```
+wsl -d kali-linux --cd "/mnt/c/Users/thera/Claude Code/hopple" -- bash -lc "source ~/.nvm/nvm.sh; npm run dev"
 ```
 
-Production: `npm run build && npm start`. Set `PORT` to change the port.
+Without `DATABASE_URL`, development uses an embedded PGlite database in `./.pglite`, so you don't need to install anything. Without `RESEND_API_KEY`, the sign-in page shows the code on screen, in development only. Migrations and the question seed run automatically on first request.
 
-The app needs a long-running Node server, because it uses a custom Next.js server with Socket.IO and keeps rooms in memory.
-Host it on something like Render, Railway, Fly or a VPS. Vercel's serverless functions won't work.
+- `npm run check`: logic checks for matching and scoring, the wormparty engine, hopple ranking, and seed-bank collisions.
+- `npm run typecheck`
 
-## Layout
+## Data
 
-- `server.ts`: custom Next.js server and Socket.IO.
-- `server/rooms.ts`: rooms, rounds, timers and scoring. The server holds all game state, and answers never reach the client before the reveal.
-- `lib/questions/*.ts`: question banks, one file per course. Each answer is `a(name, rarity 1–5, ...aliases)`.
-- `lib/match.ts`: answer matching. It ignores case, accents, punctuation and filler words like "theorem", "law" and "test". It also forgives small typos.
-- `app/`, `components/`: home page, lobby, question, reveal and final screens.
+- `data/hopkillion/<course>.json`: the starter question bank, one file per course. `scripts/build-data.mjs` bundles it into `lib/generated/` before dev and build. Edited seed questions keep their votes and play history.
+- `data/hopple/entities.json`: the hopple vocabulary. Entries marked `daily: true` are candidates for the secret. Similarity is calculated in `lib/hopple/game.ts` from kind, tags, campus, `related` links, distance and description overlap.
 
-## Adding questions
+## Deploy (Vercel)
 
-Add a `p(id, prompt, [a(...), ...], note?)` entry to a course file. After editing, check that every alias still resolves to its own answer.
+Set these environment variables: `DATABASE_URL` (pooled Postgres), `AUTH_SECRET` (`openssl rand -hex 32`), `RESEND_API_KEY`, `RESEND_FROM` (a sender on a domain you have verified in Resend), `NEXT_PUBLIC_SITE_URL`, and optionally `MODERATOR_EMAILS` and `ALLOWED_EMAIL_DOMAINS` (default `jh.edu`). `vercel-build` migrates before it builds.
 
-## Credits
-
-Hopple was written entirely with [Claude Code](https://claude.com/claude-code).
+Wormparty uses long polling (requests of up to 15 seconds), not websockets, so it runs on serverless as is.

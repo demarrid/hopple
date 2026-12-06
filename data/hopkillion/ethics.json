@@ -1,0 +1,2542 @@
+{
+  "course": {
+    "id": "ethics",
+    "code": "",
+    "name": "AI Ethics",
+    "year": "2025-2026",
+    "department": ""
+  },
+  "questions": [
+    {
+      "prompt": "Name a normative ethical theory or framework",
+      "answers": [
+        {
+          "text": "Utilitarianism",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Consequentialism",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Deontology",
+          "aliases": [
+            "deontological ethics",
+            "duty ethics"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Kantian ethics",
+          "aliases": [
+            "Kantianism"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Virtue ethics",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Contractualism",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Social contract theory",
+          "aliases": [
+            "contractarianism"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Care ethics",
+          "aliases": [
+            "ethics of care"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Rights-based ethics",
+          "aliases": [
+            "rights theory"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Divine command theory",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Ethical egoism",
+          "aliases": [
+            "egoism"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Natural law theory",
+          "aliases": [
+            "natural law"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Pragmatism",
+          "aliases": [
+            "pragmatist ethics"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Moral relativism",
+          "aliases": [
+            "relativism"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Rule utilitarianism",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Act utilitarianism",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Justice as fairness",
+          "aliases": [
+            "Rawlsian ethics"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Capabilities approach",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Ross's prima facie duties",
+          "aliases": [
+            "prima facie duties"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Moral particularism",
+          "aliases": [
+            "particularism"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Existentialist ethics",
+          "aliases": [
+            "existentialism"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Ubuntu ethics",
+          "aliases": [
+            "Ubuntu"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Confucian ethics",
+          "aliases": [
+            "Confucianism"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Principlism",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Preference utilitarianism",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Feminist ethics",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a philosopher or thinker often cited in ethics of technology",
+      "answers": [
+        {
+          "text": "Immanuel Kant",
+          "aliases": [
+            "Kant"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "John Stuart Mill",
+          "aliases": [
+            "Mill"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Jeremy Bentham",
+          "aliases": [
+            "Bentham"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Aristotle",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "John Rawls",
+          "aliases": [
+            "Rawls"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Plato",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Socrates",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Thomas Hobbes",
+          "aliases": [
+            "Hobbes"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "John Locke",
+          "aliases": [
+            "Locke"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Jean-Jacques Rousseau",
+          "aliases": [
+            "Rousseau"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "David Hume",
+          "aliases": [
+            "Hume"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Friedrich Nietzsche",
+          "aliases": [
+            "Nietzsche"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Peter Singer",
+          "aliases": [
+            "Singer"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "T. M. Scanlon",
+          "aliases": [
+            "Scanlon"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Martha Nussbaum",
+          "aliases": [
+            "Nussbaum"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Amartya Sen",
+          "aliases": [
+            "Sen"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Philippa Foot",
+          "aliases": [
+            "Foot"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Judith Jarvis Thomson",
+          "aliases": [
+            "Thomson"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "W. D. Ross",
+          "aliases": [
+            "Ross"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Langdon Winner",
+          "aliases": [
+            "Winner"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Martin Heidegger",
+          "aliases": [
+            "Heidegger"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Karl Marx",
+          "aliases": [
+            "Marx"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Friedrich Engels",
+          "aliases": [
+            "Engels"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Nick Bostrom",
+          "aliases": [
+            "Bostrom"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Luciano Floridi",
+          "aliases": [
+            "Floridi"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Nel Noddings",
+          "aliases": [
+            "Noddings"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Carol Gilligan",
+          "aliases": [
+            "Gilligan"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Confucius",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Hannah Arendt",
+          "aliases": [
+            "Arendt"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Michel Foucault",
+          "aliases": [
+            "Foucault"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Donna Haraway",
+          "aliases": [
+            "Haraway"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Lewis Mumford",
+          "aliases": [
+            "Mumford"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Helen Nissenbaum",
+          "aliases": [
+            "Nissenbaum"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Shannon Vallor",
+          "aliases": [
+            "Vallor"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Timnit Gebru",
+          "aliases": [
+            "Gebru"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Joy Buolamwini",
+          "aliases": [
+            "Buolamwini"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Norbert Wiener",
+          "aliases": [
+            "Wiener"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Robert Nozick",
+          "aliases": [
+            "Nozick"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a formal (statistical) fairness criterion for ML models",
+      "answers": [
+        {
+          "text": "Demographic parity",
+          "aliases": [
+            "statistical parity"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Equalized odds",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Equal opportunity",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Predictive parity",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Calibration",
+          "aliases": [
+            "calibration within groups"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Individual fairness",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Counterfactual fairness",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Disparate impact",
+          "aliases": [
+            "80% rule",
+            "four-fifths rule"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Treatment equality",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Accuracy parity",
+          "aliases": [
+            "overall accuracy equality"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Conditional statistical parity",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Fairness through unawareness",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "False positive rate parity",
+          "aliases": [
+            "equal false positive rates"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "False negative rate parity",
+          "aliases": [
+            "equal false negative rates"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Sufficiency",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Separation",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Independence",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Conditional use accuracy equality",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Positive predictive value parity",
+          "aliases": [
+            "PPV parity"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Group fairness",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Equal calibration",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a type or source of bias in machine learning systems",
+      "answers": [
+        {
+          "text": "Historical bias",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Representation bias",
+          "aliases": [
+            "underrepresentation"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Measurement bias",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Aggregation bias",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Evaluation bias",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Deployment bias",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Sampling bias",
+          "aliases": [
+            "selection bias"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Label bias",
+          "aliases": [
+            "labeling bias"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Confirmation bias",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Automation bias",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Algorithmic bias",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Feedback loop",
+          "aliases": [
+            "feedback loop bias"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Survivorship bias",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Reporting bias",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Proxy discrimination",
+          "aliases": [
+            "proxy variables",
+            "proxies"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Distribution shift",
+          "aliases": [
+            "data shift",
+            "dataset shift"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Observer bias",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Implicit bias",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Anchoring bias",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Exclusion bias",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Popularity bias",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Omitted variable bias",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Training data bias",
+          "aliases": [
+            "biased training data"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Human bias",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Annotator bias",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Recency bias",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a well-known real-world case of algorithmic harm or controversy",
+      "answers": [
+        {
+          "text": "COMPAS",
+          "aliases": [
+            "COMPAS recidivism algorithm"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Amazon hiring algorithm",
+          "aliases": [
+            "Amazon recruiting tool"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Gender Shades",
+          "aliases": [
+            "facial recognition bias"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Google Photos gorilla labeling",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Optum health risk algorithm",
+          "aliases": [
+            "Obermeyer healthcare algorithm"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Microsoft Tay",
+          "aliases": [
+            "Tay chatbot"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Apple Card credit limits",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Cambridge Analytica",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Robodebt",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Dutch childcare benefits scandal",
+          "aliases": [
+            "toeslagenaffaire"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "UK A-level grading algorithm",
+          "aliases": [
+            "Ofqual algorithm"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Clearview AI",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Robert Williams wrongful arrest",
+          "aliases": [
+            "wrongful facial recognition arrest"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Uber self-driving fatality",
+          "aliases": [
+            "Elaine Herzberg"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Tesla Autopilot crashes",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Boeing 737 MAX MCAS",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Therac-25",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "PredPol",
+          "aliases": [
+            "predictive policing"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Facebook emotional contagion study",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "YouTube recommendation radicalization",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Facebook Files",
+          "aliases": [
+            "Instagram teen mental health"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Character.AI lawsuit",
+          "aliases": [
+            "chatbot teen suicide lawsuit"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Chest X-ray underdiagnosis",
+          "aliases": [
+            "Seyyed-Kalantari study"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "GPT-4o sycophancy update",
+          "aliases": [
+            "ChatGPT sycophancy rollback"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Pulse oximeter racial bias",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Google Gemini image generation controversy",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Deepfake scandals",
+          "aliases": [
+            "deepfakes"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name an example or idea from Langdon Winner's \"Do Artifacts Have Politics?\"",
+      "answers": [
+        {
+          "text": "Robert Moses's low bridges",
+          "aliases": [
+            "Long Island parkway bridges",
+            "Moses bridges"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Jones Beach",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "McCormick reaper works molding machines",
+          "aliases": [
+            "pneumatic molding machines",
+            "McCormick"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Mechanical tomato harvester",
+          "aliases": [
+            "tomato harvester"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Nuclear power",
+          "aliases": [
+            "nuclear power plants"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Atomic bomb",
+          "aliases": [
+            "nuclear weapons"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Inherently political technologies",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Technological determinism",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Social determination of technology",
+          "aliases": [
+            "social construction of technology"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Engels's On Authority",
+          "aliases": [
+            "Engels"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Authoritarian vs democratic technics",
+          "aliases": [
+            "Mumford"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Solar energy",
+          "aliases": [
+            "decentralized solar power"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Haussmann's Paris boulevards",
+          "aliases": [
+            "Paris boulevards"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Wheelchair accessibility",
+          "aliases": [
+            "curbs and handicapped access"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Railroads",
+          "aliases": [
+            "large-scale systems"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Technical arrangements as forms of order",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Designed to settle a social issue",
+          "aliases": [],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a stage or artifact of Raji et al.'s internal algorithmic auditing framework (SMACTR)",
+      "answers": [
+        {
+          "text": "Scoping",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Mapping",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Artifact collection",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Testing",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Reflection",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Post-audit",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Model cards",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Datasheets for datasets",
+          "aliases": [
+            "datasheets"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Ethical risk analysis chart",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Stakeholder map",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Social impact assessment",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Use case ideation",
+          "aliases": [
+            "ethical review of use case"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "FMEA",
+          "aliases": [
+            "failure modes and effects analysis"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Adversarial testing",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Algorithmic design history file",
+          "aliases": [
+            "design history file"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Audit summary report",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Remediation plan",
+          "aliases": [
+            "risk mitigation plan"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Accountability gap",
+          "aliases": [],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a measurement concept from Jacobs & Wallach's \"Measurement and Fairness\"",
+      "answers": [
+        {
+          "text": "Construct validity",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Construct reliability",
+          "aliases": [
+            "reliability"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Construct",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Operationalization",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Measurement model",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Face validity",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Content validity",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Convergent validity",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Discriminant validity",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Predictive validity",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Hypothesis validity",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Consequential validity",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Test-retest reliability",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Unobservable theoretical construct",
+          "aliases": [
+            "unobservable construct"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Proxy",
+          "aliases": [
+            "proxy variable"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Measurement error",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Latent variable",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Fairness as an essentially contested construct",
+          "aliases": [
+            "contested construct"
+          ],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a widely cited principle of responsible or ethical AI",
+      "answers": [
+        {
+          "text": "Fairness",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Transparency",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Accountability",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Privacy",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Explainability",
+          "aliases": [
+            "interpretability"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Beneficence",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Non-maleficence",
+          "aliases": [
+            "do no harm"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Autonomy",
+          "aliases": [
+            "human autonomy"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Justice",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Safety",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Robustness",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Security",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Human oversight",
+          "aliases": [
+            "human in the loop"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Sustainability",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Inclusiveness",
+          "aliases": [
+            "inclusion"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Contestability",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Reliability",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Trustworthiness",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Human dignity",
+          "aliases": [
+            "dignity"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Solidarity",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Responsibility",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Consent",
+          "aliases": [
+            "informed consent"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Non-discrimination",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Equity",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Honesty",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a concept related to data privacy and surveillance",
+      "answers": [
+        {
+          "text": "Informed consent",
+          "aliases": [
+            "consent"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Anonymization",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "De-identification",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Re-identification",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Differential privacy",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "k-anonymity",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Data minimization",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Purpose limitation",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Data brokers",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Commercially available information",
+          "aliases": [
+            "CAI"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Publicly available information",
+          "aliases": [
+            "PAI"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Surveillance",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Contextual integrity",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Right to be forgotten",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "GDPR",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "HIPAA",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "CCPA",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Fourth Amendment",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Carpenter v. United States",
+          "aliases": [
+            "Carpenter"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Third-party doctrine",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Metadata",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Location data",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Mosaic theory",
+          "aliases": [
+            "aggregation of data"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Notice and consent",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Federated learning",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Encryption",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Opt-in",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Opt-out",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "OSINT",
+          "aliases": [
+            "open-source intelligence"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Data breach",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Doxxing",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a law, regulation, or governance framework relevant to AI",
+      "answers": [
+        {
+          "text": "EU AI Act",
+          "aliases": [
+            "AI Act"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "GDPR",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "HIPAA",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "CCPA",
+          "aliases": [
+            "California Consumer Privacy Act"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "NIST AI Risk Management Framework",
+          "aliases": [
+            "NIST AI RMF"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Blueprint for an AI Bill of Rights",
+          "aliases": [
+            "AI Bill of Rights"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Executive Order 14110",
+          "aliases": [
+            "Biden AI executive order"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "OECD AI Principles",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "UNESCO Recommendation on the Ethics of AI",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Algorithmic Accountability Act",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Section 230",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Civil Rights Act Title VII",
+          "aliases": [
+            "Title VII"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Equal Credit Opportunity Act",
+          "aliases": [
+            "ECOA"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Fair Credit Reporting Act",
+          "aliases": [
+            "FCRA"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "ONC HTI-1 rule",
+          "aliases": [
+            "HTI-1"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "WHO guidance on ethics and governance of AI for health",
+          "aliases": [
+            "WHO AI ethics report"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Illinois BIPA",
+          "aliases": [
+            "Biometric Information Privacy Act"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "NYC Local Law 144",
+          "aliases": [
+            "NYC hiring algorithm law"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Colorado AI Act",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "COPPA",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "FERPA",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Digital Services Act",
+          "aliases": [
+            "DSA"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Asilomar AI Principles",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Montreal Declaration for Responsible AI",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "California SB 53",
+          "aliases": [
+            "Transparency in Frontier AI Act"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "California SB 1047",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "FDA software as a medical device guidance",
+          "aliases": [
+            "SaMD"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a concept from AI safety, alignment, or LLM behavior readings",
+      "answers": [
+        {
+          "text": "Sycophancy",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Hallucination",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "RLHF",
+          "aliases": [
+            "reinforcement learning from human feedback"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Persona vectors",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Activation steering",
+          "aliases": [
+            "steering vectors",
+            "steering"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Jailbreak",
+          "aliases": [
+            "jailbreaking"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Red-teaming",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Alignment",
+          "aliases": [
+            "AI alignment"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Reward hacking",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Deception",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Constitutional AI",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Interpretability",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Mechanistic interpretability",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Emergent misalignment",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Prompt injection",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Echo chambers",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Value alignment",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Guardrails",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Preventative steering",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Data poisoning",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Fine-tuning",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Specification gaming",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Corrigibility",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Scalable oversight",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Instrumental convergence",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Attitude extremity",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Overconfidence",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a stakeholder affected by AI used in healthcare",
+      "answers": [
+        {
+          "text": "Patients",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Doctors",
+          "aliases": [
+            "physicians",
+            "clinicians"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Nurses",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Hospitals",
+          "aliases": [
+            "health systems"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "AI developers",
+          "aliases": [
+            "tech companies"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Data providers",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Data subjects",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Regulators",
+          "aliases": [
+            "government"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Insurance companies",
+          "aliases": [
+            "insurers",
+            "payers"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Researchers",
+          "aliases": [
+            "medical researchers"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Pharmaceutical companies",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Caregivers",
+          "aliases": [
+            "family members"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Ethics boards",
+          "aliases": [
+            "IRBs"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Public health agencies",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Medical device manufacturers",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Society",
+          "aliases": [
+            "the public"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Marginalized communities",
+          "aliases": [
+            "minority patients"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Hospital administrators",
+          "aliases": [
+            "administrators"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Taxpayers",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a transparency, explainability, or documentation technique for AI",
+      "answers": [
+        {
+          "text": "Model cards",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Datasheets for datasets",
+          "aliases": [
+            "datasheets"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "LIME",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "SHAP",
+          "aliases": [
+            "Shapley values"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Saliency maps",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Counterfactual explanations",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Feature importance",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Partial dependence plots",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Attention visualization",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Grad-CAM",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Integrated gradients",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Interpretable models",
+          "aliases": [
+            "decision trees"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Audits",
+          "aliases": [
+            "algorithmic audits"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Nutrition labels",
+          "aliases": [
+            "AI nutrition labels"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "FactSheets",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "System cards",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Transparency reports",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Influence functions",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Probing",
+          "aliases": [
+            "linear probes"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Concept activation vectors",
+          "aliases": [
+            "TCAV"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Anchors",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Open-source models",
+          "aliases": [
+            "open weights"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Impact assessments",
+          "aliases": [
+            "algorithmic impact assessment"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a classic ethical thought experiment or dilemma",
+      "answers": [
+        {
+          "text": "Trolley problem",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Footbridge problem",
+          "aliases": [
+            "fat man variant"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Experience machine",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Veil of ignorance",
+          "aliases": [
+            "original position"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Ring of Gyges",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Chinese room",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Prisoner's dilemma",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Tragedy of the commons",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Drowning child",
+          "aliases": [
+            "shallow pond"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Utility monster",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Transplant surgeon case",
+          "aliases": [
+            "organ transplant dilemma"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "The Ones Who Walk Away from Omelas",
+          "aliases": [
+            "Omelas"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Lifeboat ethics",
+          "aliases": [
+            "lifeboat"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Thomson's violinist",
+          "aliases": [
+            "the violinist"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Paperclip maximizer",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Roko's basilisk",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Moral Machine",
+          "aliases": [
+            "self-driving car dilemma"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Euthyphro dilemma",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Heinz dilemma",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Newcomb's problem",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Repugnant conclusion",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Jim and the Indians",
+          "aliases": [
+            "Williams's Jim"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a harm or risk associated with AI systems",
+      "answers": [
+        {
+          "text": "Discrimination",
+          "aliases": [
+            "bias"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Privacy violations",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Surveillance",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Misinformation",
+          "aliases": [
+            "disinformation"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Deepfakes",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Job displacement",
+          "aliases": [
+            "automation of jobs"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Manipulation",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Sycophancy",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Hallucinations",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Over-reliance",
+          "aliases": [
+            "automation bias"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Loss of autonomy",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Concentration of power",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Environmental cost",
+          "aliases": [
+            "energy use",
+            "carbon emissions"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Security vulnerabilities",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Copyright infringement",
+          "aliases": [
+            "intellectual property"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Accountability gap",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Opacity",
+          "aliases": [
+            "black box"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Distribution shift failures",
+          "aliases": [
+            "data shift"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Misdiagnosis",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Autonomous weapons",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Existential risk",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Polarization",
+          "aliases": [
+            "echo chambers"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Erosion of trust",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Exploitation of data labelers",
+          "aliases": [
+            "ghost work"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Deskilling",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Emotional dependence",
+          "aliases": [
+            "parasocial relationships"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Academic dishonesty",
+          "aliases": [
+            "cheating"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a concept from Kantian or utilitarian ethics",
+      "answers": [
+        {
+          "text": "Categorical imperative",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Hypothetical imperative",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Universalizability",
+          "aliases": [
+            "universal law formulation"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Treat people as ends, never merely as means",
+          "aliases": [
+            "formula of humanity",
+            "ends not means"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Kingdom of ends",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Good will",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Duty",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Maxim",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Autonomy",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Hedonic calculus",
+          "aliases": [
+            "felicific calculus"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Greatest happiness principle",
+          "aliases": [
+            "greatest good for the greatest number"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Utility",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Act vs rule utilitarianism",
+          "aliases": [
+            "rule utilitarianism",
+            "act utilitarianism"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Pleasure and pain",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Higher and lower pleasures",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Harm principle",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Aggregation",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Impartiality",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Preference satisfaction",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Consequences",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Perfect and imperfect duties",
+          "aliases": [
+            "perfect duty",
+            "imperfect duty"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Moral worth",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Lying to the murderer at the door",
+          "aliases": [
+            "murderer at the door"
+          ],
+          "commonness": 1
+        }
+      ]
+    }
+  ]
+}

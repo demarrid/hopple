@@ -1,0 +1,2672 @@
+{
+  "course": {
+    "id": "machine-learning",
+    "code": "EN.601.475",
+    "name": "Machine Learning",
+    "year": "2025-2026",
+    "department": "Computer Science"
+  },
+  "questions": [
+    {
+      "prompt": "Name a supervised learning model or algorithm",
+      "answers": [
+        {
+          "text": "Linear regression",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Logistic regression",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Support vector machine",
+          "aliases": [
+            "SVM"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "k-nearest neighbors",
+          "aliases": [
+            "kNN"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Decision tree",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Random forest",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Naive Bayes",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Perceptron",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Neural network",
+          "aliases": [
+            "neural net"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Gradient boosting",
+          "aliases": [
+            "gradient boosted trees",
+            "XGBoost"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "AdaBoost",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Ridge regression",
+          "aliases": [
+            "ridge"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Lasso",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Kernel ridge regression",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Gaussian process regression",
+          "aliases": [
+            "Gaussian process"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Linear discriminant analysis",
+          "aliases": [
+            "LDA"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Quadratic discriminant analysis",
+          "aliases": [
+            "QDA"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Convolutional neural network",
+          "aliases": [
+            "CNN"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Recurrent neural network",
+          "aliases": [
+            "RNN"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Transformer",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Multilayer perceptron",
+          "aliases": [
+            "MLP"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Elastic net",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Bagging",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Polynomial regression",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Softmax regression",
+          "aliases": [
+            "multinomial logistic regression"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Kernel SVM",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "LSTM",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "LightGBM",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Support vector regression",
+          "aliases": [
+            "SVR"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a clustering algorithm",
+      "answers": [
+        {
+          "text": "k-means",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "k-means plus plus",
+          "aliases": [
+            "kmeans pp"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "k-medoids",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Gaussian mixture model",
+          "aliases": [
+            "GMM",
+            "mixture of Gaussians"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Hierarchical clustering",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Agglomerative clustering",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Divisive clustering",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "DBSCAN",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "HDBSCAN",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "OPTICS",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Spectral clustering",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Mean shift",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Affinity propagation",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "BIRCH",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Single-linkage clustering",
+          "aliases": [
+            "single linkage"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Complete-linkage clustering",
+          "aliases": [
+            "complete linkage"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Average-linkage clustering",
+          "aliases": [
+            "average linkage"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Ward's method",
+          "aliases": [
+            "Ward linkage"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Fuzzy c-means",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "k-medians",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Self-organizing map",
+          "aliases": [
+            "SOM"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "EM clustering",
+          "aliases": [
+            "expectation maximization"
+          ],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a loss function",
+      "answers": [
+        {
+          "text": "Squared loss",
+          "aliases": [
+            "mean squared error",
+            "MSE",
+            "L2 loss",
+            "squared error"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Absolute loss",
+          "aliases": [
+            "mean absolute error",
+            "MAE",
+            "L1 loss"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Hinge loss",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Cross-entropy",
+          "aliases": [
+            "log loss",
+            "logistic loss",
+            "binary cross-entropy"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "0-1 loss",
+          "aliases": [
+            "zero-one loss"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Exponential loss",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Huber loss",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Negative log-likelihood",
+          "aliases": [
+            "NLL"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "KL divergence",
+          "aliases": [
+            "Kullback-Leibler divergence"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Squared hinge loss",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Perceptron loss",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Categorical cross-entropy",
+          "aliases": [
+            "softmax loss"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Triplet loss",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Contrastive loss",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Focal loss",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Quantile loss",
+          "aliases": [
+            "pinball loss"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Epsilon-insensitive loss",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Log-cosh loss",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Dice loss",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Wasserstein loss",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a neural network activation function",
+      "answers": [
+        {
+          "text": "ReLU",
+          "aliases": [
+            "rectified linear unit"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Sigmoid",
+          "aliases": [
+            "logistic function"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Tanh",
+          "aliases": [
+            "hyperbolic tangent"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Softmax",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Leaky ReLU",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "ELU",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "GELU",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "SELU",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Swish",
+          "aliases": [
+            "SiLU"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Softplus",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Linear",
+          "aliases": [
+            "identity"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Step function",
+          "aliases": [
+            "Heaviside",
+            "sign function"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "PReLU",
+          "aliases": [
+            "parametric ReLU"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Maxout",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hard sigmoid",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hard tanh",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Mish",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "ReLU6",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "GLU",
+          "aliases": [
+            "gated linear unit"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "SwiGLU",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Softsign",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Gaussian activation",
+          "aliases": [
+            "RBF activation"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a kernel function",
+      "answers": [
+        {
+          "text": "Linear kernel",
+          "aliases": [
+            "linear"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Polynomial kernel",
+          "aliases": [
+            "polynomial"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "RBF kernel",
+          "aliases": [
+            "Gaussian kernel",
+            "radial basis function",
+            "RBF"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Laplacian kernel",
+          "aliases": [
+            "Laplace kernel"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Sigmoid kernel",
+          "aliases": [
+            "tanh kernel"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Periodic kernel",
+          "aliases": [
+            "periodic",
+            "exp-sine-squared"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Exponential kernel",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Matérn kernel",
+          "aliases": [
+            "Matern"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Rational quadratic kernel",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Cosine similarity kernel",
+          "aliases": [
+            "cosine kernel"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "String kernel",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Graph kernel",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Chi-squared kernel",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Histogram intersection kernel",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Spectral mixture kernel",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "ANOVA kernel",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Brownian motion kernel",
+          "aliases": [
+            "min kernel"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Quadratic kernel",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Fisher kernel",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Neural tangent kernel",
+          "aliases": [
+            "NTK"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Locally periodic kernel",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Sum of kernels",
+          "aliases": [
+            "product of kernels"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a regularization technique",
+      "answers": [
+        {
+          "text": "L2 regularization",
+          "aliases": [
+            "ridge",
+            "weight decay",
+            "Tikhonov"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "L1 regularization",
+          "aliases": [
+            "lasso"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Elastic net",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Dropout",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Early stopping",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Data augmentation",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Batch normalization",
+          "aliases": [
+            "batch norm"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Max-norm constraint",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Label smoothing",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Pruning",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Limiting tree depth",
+          "aliases": [
+            "max depth"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Ensembling",
+          "aliases": [
+            "bagging"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Noise injection",
+          "aliases": [
+            "adding noise"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Weight sharing",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Minimum samples per leaf",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Parameter norm penalty",
+          "aliases": [
+            "norm penalty"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Sparsity penalty",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Mixup",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Stochastic depth",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Gradient penalty",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name an optimization algorithm used to train models",
+      "answers": [
+        {
+          "text": "Gradient descent",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Stochastic gradient descent",
+          "aliases": [
+            "SGD"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Mini-batch gradient descent",
+          "aliases": [
+            "minibatch SGD"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Momentum",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Nesterov accelerated gradient",
+          "aliases": [
+            "Nesterov momentum"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Adam",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "AdamW",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "RMSProp",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Adagrad",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Adadelta",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Newton's method",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "L-BFGS",
+          "aliases": [
+            "BFGS"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Coordinate descent",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Normal equations",
+          "aliases": [
+            "closed-form solution"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Conjugate gradient",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Sequential minimal optimization",
+          "aliases": [
+            "SMO"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Expectation maximization",
+          "aliases": [
+            "EM"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Iteratively reweighted least squares",
+          "aliases": [
+            "IRLS"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Subgradient descent",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Lion",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Proximal gradient descent",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Quadratic programming",
+          "aliases": [],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a hyperparameter",
+      "answers": [
+        {
+          "text": "Learning rate",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Batch size",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Number of epochs",
+          "aliases": [
+            "epochs"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Regularization strength",
+          "aliases": [
+            "lambda"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "k (number of neighbors or clusters)",
+          "aliases": [
+            "k",
+            "number of clusters",
+            "number of neighbors"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Max depth",
+          "aliases": [
+            "maximum tree depth"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Number of trees",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "C (SVM penalty)",
+          "aliases": [
+            "C"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Gamma",
+          "aliases": [
+            "RBF bandwidth",
+            "kernel width",
+            "sigma"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Kernel choice",
+          "aliases": [
+            "kernel"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Number of layers",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Number of hidden units",
+          "aliases": [
+            "hidden layer size",
+            "width"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Dropout rate",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Momentum",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Weight decay",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Minimum samples per split",
+          "aliases": [
+            "min samples leaf"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Features per split",
+          "aliases": [
+            "max features",
+            "mtry"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Polynomial degree",
+          "aliases": [
+            "degree"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Number of attention heads",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Embedding dimension",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Temperature",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Epsilon (SVR)",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Activation function",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Optimizer choice",
+          "aliases": [
+            "optimizer"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Kernel size",
+          "aliases": [
+            "filter size"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Stride",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Padding",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a model evaluation metric",
+      "answers": [
+        {
+          "text": "Accuracy",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Precision",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Recall",
+          "aliases": [
+            "sensitivity",
+            "true positive rate"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "F1 score",
+          "aliases": [
+            "F1",
+            "F-score"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "AUC",
+          "aliases": [
+            "ROC AUC",
+            "area under the ROC curve"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Mean squared error",
+          "aliases": [
+            "MSE"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Root mean squared error",
+          "aliases": [
+            "RMSE"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Mean absolute error",
+          "aliases": [
+            "MAE"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "R-squared",
+          "aliases": [
+            "R^2",
+            "coefficient of determination"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Log loss",
+          "aliases": [
+            "cross-entropy"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Confusion matrix",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Specificity",
+          "aliases": [
+            "true negative rate"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "False positive rate",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Average precision",
+          "aliases": [
+            "PR AUC"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Top-k accuracy",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Perplexity",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "BLEU",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Matthews correlation coefficient",
+          "aliases": [
+            "MCC"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Balanced accuracy",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Silhouette score",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Adjusted Rand index",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Brier score",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Error rate",
+          "aliases": [
+            "misclassification rate"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a concept from decision trees and random forests",
+      "answers": [
+        {
+          "text": "Entropy",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Information gain",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Gini impurity",
+          "aliases": [
+            "Gini index"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "ID3",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "C4.5",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "CART",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Splitting criterion",
+          "aliases": [
+            "split"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Leaf node",
+          "aliases": [
+            "leaf"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Pruning",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Max depth",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Conditional entropy",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Mutual information",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Overfitting",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Root node",
+          "aliases": [
+            "root"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Greedy splitting",
+          "aliases": [
+            "greedy"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Threshold",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Misclassification error",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Bagging",
+          "aliases": [
+            "bootstrap aggregating"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Random forest",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Feature subsampling",
+          "aliases": [
+            "random feature subsets"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Out-of-bag error",
+          "aliases": [
+            "OOB error"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Bootstrap sample",
+          "aliases": [
+            "bootstrap"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Variance reduction",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Gain ratio",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Majority vote",
+          "aliases": [
+            "voting"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Feature importance",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a neural network architecture or layer type",
+      "answers": [
+        {
+          "text": "Fully connected layer",
+          "aliases": [
+            "dense layer",
+            "linear layer"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Convolutional layer",
+          "aliases": [
+            "convolution"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Max pooling",
+          "aliases": [
+            "pooling layer",
+            "pooling"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Average pooling",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Convolutional neural network",
+          "aliases": [
+            "CNN"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Recurrent neural network",
+          "aliases": [
+            "RNN"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "LSTM",
+          "aliases": [
+            "long short-term memory"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "GRU",
+          "aliases": [
+            "gated recurrent unit"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Transformer",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Self-attention",
+          "aliases": [
+            "attention"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Multi-head attention",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "ResNet",
+          "aliases": [
+            "residual network"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Skip connection",
+          "aliases": [
+            "residual connection"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Batch normalization",
+          "aliases": [
+            "batch norm"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Layer normalization",
+          "aliases": [
+            "layer norm"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Dropout layer",
+          "aliases": [
+            "dropout"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Embedding layer",
+          "aliases": [
+            "embedding"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Softmax layer",
+          "aliases": [
+            "softmax"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Autoencoder",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Variational autoencoder",
+          "aliases": [
+            "VAE"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "U-Net",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "GAN",
+          "aliases": [
+            "generative adversarial network"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Multilayer perceptron",
+          "aliases": [
+            "MLP"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Perceptron",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "VGG",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "AlexNet",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "LeNet",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Inception",
+          "aliases": [
+            "GoogLeNet"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Encoder-decoder",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Diffusion model",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Graph neural network",
+          "aliases": [
+            "GNN"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a concept from support vector machines",
+      "answers": [
+        {
+          "text": "Margin",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Support vectors",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Hinge loss",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Kernel trick",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Slack variables",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Soft margin",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Hard margin",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Hyperplane",
+          "aliases": [
+            "separating hyperplane"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Dual problem",
+          "aliases": [
+            "dual"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Lagrange multipliers",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "KKT conditions",
+          "aliases": [
+            "Karush-Kuhn-Tucker"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "C parameter",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Maximum margin",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Primal problem",
+          "aliases": [
+            "primal"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Gram matrix",
+          "aliases": [
+            "kernel matrix"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Feature map",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "RBF kernel",
+          "aliases": [
+            "Gaussian kernel"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "SMO",
+          "aliases": [
+            "sequential minimal optimization"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Functional margin",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Geometric margin",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "One-vs-rest",
+          "aliases": [
+            "one-vs-all"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "One-vs-one",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Mercer's theorem",
+          "aliases": [
+            "Mercer"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Quadratic programming",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Positive semidefinite kernel",
+          "aliases": [
+            "PSD kernel"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a probability distribution used in machine learning",
+      "answers": [
+        {
+          "text": "Gaussian",
+          "aliases": [
+            "normal"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Bernoulli",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Binomial",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Categorical",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Multinomial",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Poisson",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Exponential",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Uniform",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Beta",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Dirichlet",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Gamma",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Laplace",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Student's t",
+          "aliases": [
+            "t-distribution"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Multivariate Gaussian",
+          "aliases": [
+            "multivariate normal"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Geometric",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Chi-squared",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Log-normal",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Cauchy",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Weibull",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Wishart",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Gumbel",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Mixture of Gaussians",
+          "aliases": [
+            "Gaussian mixture"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Boltzmann",
+          "aliases": [
+            "Gibbs distribution"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a concept from the EM algorithm or Gaussian mixture models",
+      "answers": [
+        {
+          "text": "E-step",
+          "aliases": [
+            "expectation step"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "M-step",
+          "aliases": [
+            "maximization step"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Latent variable",
+          "aliases": [
+            "hidden variable"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Responsibilities",
+          "aliases": [
+            "responsibility"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Log-likelihood",
+          "aliases": [
+            "likelihood"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "ELBO",
+          "aliases": [
+            "evidence lower bound"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Jensen's inequality",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Mixing coefficients",
+          "aliases": [
+            "mixture weights",
+            "mixing proportions"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Means",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Covariance matrix",
+          "aliases": [
+            "covariance"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Soft assignment",
+          "aliases": [
+            "soft clustering"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "k-means",
+          "aliases": [
+            "hard EM"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Local optimum",
+          "aliases": [
+            "local maximum"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Initialization",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Maximum likelihood estimation",
+          "aliases": [
+            "MLE"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Posterior",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Complete-data log-likelihood",
+          "aliases": [
+            "complete data likelihood"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Q function",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "KL divergence",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Baum-Welch",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Monotonic improvement",
+          "aliases": [
+            "likelihood never decreases"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Exponential mixture",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a concept about generalization and model selection",
+      "answers": [
+        {
+          "text": "Overfitting",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Underfitting",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Bias",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Variance",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Bias-variance tradeoff",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Train-test split",
+          "aliases": [
+            "test set"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Validation set",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Cross-validation",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "k-fold cross-validation",
+          "aliases": [
+            "k-fold"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Leave-one-out cross-validation",
+          "aliases": [
+            "LOOCV",
+            "leave-one-out"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Regularization",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Generalization error",
+          "aliases": [
+            "test error"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Training error",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "VC dimension",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "PAC learning",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Occam's razor",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Double descent",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Model complexity",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Learning curve",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Data leakage",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Early stopping",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Rademacher complexity",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Empirical risk minimization",
+          "aliases": [
+            "ERM"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Structural risk minimization",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hyperparameter tuning",
+          "aliases": [
+            "grid search"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "No free lunch theorem",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a component or idea in attention and transformers",
+      "answers": [
+        {
+          "text": "Query",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Key",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Value",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Softmax",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Scaled dot-product attention",
+          "aliases": [
+            "dot product attention"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Multi-head attention",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Positional encoding",
+          "aliases": [
+            "positional embedding"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Self-attention",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Cross-attention",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Encoder",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Decoder",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Layer normalization",
+          "aliases": [
+            "layer norm"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Residual connection",
+          "aliases": [
+            "skip connection"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Feed-forward network",
+          "aliases": [
+            "MLP block"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Tokens",
+          "aliases": [
+            "tokenization"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Embeddings",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Causal mask",
+          "aliases": [
+            "masking",
+            "attention mask"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "BERT",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "GPT",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Attention weights",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Context window",
+          "aliases": [
+            "context length"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Scaling by square root of d_k",
+          "aliases": [
+            "sqrt(d_k)"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Key-value cache",
+          "aliases": [
+            "KV cache"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Attention heads",
+          "aliases": [
+            "heads"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a concept from training neural networks with backpropagation",
+      "answers": [
+        {
+          "text": "Backpropagation",
+          "aliases": [
+            "backprop"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Chain rule",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Gradient",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Vanishing gradients",
+          "aliases": [
+            "vanishing gradient"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Exploding gradients",
+          "aliases": [
+            "exploding gradient"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Dead ReLU",
+          "aliases": [
+            "dead units",
+            "dying ReLU"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Xavier initialization",
+          "aliases": [
+            "Glorot initialization"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "He initialization",
+          "aliases": [
+            "Kaiming initialization"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Weight initialization",
+          "aliases": [
+            "initialization"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Epoch",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Mini-batch",
+          "aliases": [
+            "batch"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Forward pass",
+          "aliases": [
+            "forward propagation"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Backward pass",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Computational graph",
+          "aliases": [
+            "computation graph"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Automatic differentiation",
+          "aliases": [
+            "autodiff",
+            "autograd"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Gradient clipping",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Skip connections",
+          "aliases": [
+            "residual connections"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Batch normalization",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Learning rate",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Loss surface",
+          "aliases": [
+            "loss landscape"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Local minimum",
+          "aliases": [
+            "local minima"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Saddle point",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Jacobian",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Gradient blocking",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Symmetry breaking",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a dimensionality reduction or feature representation technique",
+      "answers": [
+        {
+          "text": "Principal component analysis",
+          "aliases": [
+            "PCA"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Kernel PCA",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "t-SNE",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "UMAP",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Autoencoder",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Singular value decomposition",
+          "aliases": [
+            "SVD",
+            "truncated SVD"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Independent component analysis",
+          "aliases": [
+            "ICA"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Linear discriminant analysis",
+          "aliases": [
+            "LDA"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Random projection",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Feature selection",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Multidimensional scaling",
+          "aliases": [
+            "MDS"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Isomap",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Locally linear embedding",
+          "aliases": [
+            "LLE"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Non-negative matrix factorization",
+          "aliases": [
+            "NMF"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Factor analysis",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Embeddings",
+          "aliases": [
+            "word embeddings"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "One-hot encoding",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Polynomial features",
+          "aliases": [
+            "feature expansion"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Kernel feature maps",
+          "aliases": [
+            "feature map"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Random Fourier features",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Bag of words",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "TF-IDF",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Word2vec",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    }
+  ]
+}
