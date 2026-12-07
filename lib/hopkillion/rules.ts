@@ -18,29 +18,73 @@ export const answerKey = (answer: Answer) => normalize(answer.text);
  *
  * Exact on the normalised form first (text or any alias), then the closest
  * within a typo allowance that grows with length, so "Bolzano-Weirstrass"
- * counts but "ring" never becomes "rank".
+ * counts but "ring" never becomes "rank". Last, with the prompt given, the
+ * same again against short forms: an answer without the trailing words the
+ * prompt already says, so "Euclidean" counts for "Euclidean norm" when the
+ * prompt asks for a norm.
  */
-export function matchAnswer(raw: string, answers: Answer[]): Answer | null {
+export function matchAnswer(raw: string, answers: Answer[], prompt?: string): Answer | null {
     const typed = normalize(raw);
     if (!typed) return null;
+    const full = forms(answers, (form) => [normalize(form)]);
+    const found = exactOrClosest(typed, full);
+    if (found || !prompt) return found;
+    const said = promptWords(prompt);
+    return exactOrClosest(typed, forms(answers, (form) => shortForm(form, said)));
+}
 
-    for (const answer of answers) {
-        for (const form of [answer.text, ...answer.aliases]) {
-            if (normalize(form) === typed) return answer;
-        }
-    }
+type Form = { answer: Answer; target: string };
 
+/** Every form of every answer, main texts before aliases, so a tie goes to an answer's own name. */
+function forms(answers: Answer[], expand: (form: string) => string[]): Form[] {
+    const out: Form[] = [];
+    for (const answer of answers) for (const t of expand(answer.text)) out.push({ answer, target: t });
+    for (const answer of answers) for (const alias of answer.aliases) for (const t of expand(alias)) out.push({ answer, target: t });
+    return out;
+}
+
+function exactOrClosest(typed: string, candidates: Form[]): Answer | null {
+    const exact = candidates.find((c) => c.target === typed);
+    if (exact) return exact.answer;
     let best: { answer: Answer; distance: number } | null = null;
-    for (const answer of answers) {
-        for (const form of [answer.text, ...answer.aliases]) {
-            const target = normalize(form);
-            const allowance = typoAllowance(Math.min(target.length, typed.length));
-            if (allowance === 0) continue;
-            const distance = editDistance(typed, target, allowance);
-            if (distance <= allowance && (!best || distance < best.distance)) best = { answer, distance };
-        }
+    for (const { answer, target } of candidates) {
+        const allowance = typoAllowance(Math.min(target.length, typed.length));
+        if (allowance === 0) continue;
+        const distance = editDistance(typed, target, allowance);
+        if (distance <= allowance && (!best || distance < best.distance)) best = { answer, distance };
     }
     return best?.answer ?? null;
+}
+
+function words(text: string): string[] {
+    return text.split(/[\s-]+/).map(normalize).filter(Boolean);
+}
+
+function promptWords(prompt: string): Set<string> {
+    const set = new Set<string>();
+    for (const w of words(prompt)) {
+        set.add(w);
+        set.add(w.replace(/(es|s)$/, ""));
+    }
+    return set;
+}
+
+/** Small words that stop the stripping: "theorem of vector calculus" must not shrink to "theorem". */
+const STOP = new Set(["a", "an", "the", "of", "for", "on", "in", "to", "and", "or", "with", "by"]);
+
+/** The form minus trailing words the prompt already says, if anything worthwhile is left. */
+function shortForm(form: string, said: Set<string>): string[] {
+    const ws = words(form);
+    let end = ws.length;
+    while (end > 1) {
+        const w = ws[end - 1]!;
+        if (STOP.has(w) || !(said.has(w) || said.has(w.replace(/(es|s)$/, "")))) break;
+        end--;
+    }
+    if (STOP.has(ws[end - 1]!)) return [];
+    if (end === ws.length) return [];
+    const short = ws.slice(0, end).join("");
+    return short.length >= 3 ? [short] : [];
 }
 
 const PRIOR_WEIGHT: Record<number, number> = { 1: 1, 2: 2, 3: 4, 4: 8, 5: 16 };

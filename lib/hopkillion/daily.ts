@@ -303,7 +303,7 @@ export async function recordAnswer(
 
     const late = expired || Date.now() > play.servedAt.getTime() + (SECONDS_PER_PROMPT + GRACE_SECONDS) * 1000;
     const raw = typed.trim().slice(0, 120);
-    const match = late ? null : matchAnswer(raw, q.answers);
+    const match = late ? null : matchAnswer(raw, q.answers, q.prompt);
     if (!match && !late && !final && raw) return { ok: true, retry: true, typed: raw };
     const key = match ? answerKey(match) : null;
     const position = play.current;
@@ -473,7 +473,7 @@ export async function practiceAnswer(questionId: string, typed: string, userId: 
     const q = (await loadQuestions([questionId])).get(questionId);
     if (!q) return null;
     const raw = typed.trim().slice(0, 120);
-    const match = matchAnswer(raw, q.answers);
+    const match = matchAnswer(raw, q.answers, q.prompt);
     // Not on the list: shake it off and keep going until the clock runs out.
     if (!match && raw && !final) return { retry: true as const, typed: raw };
     const key = match ? answerKey(match) : null;

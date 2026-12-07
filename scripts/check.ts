@@ -42,6 +42,22 @@ test("matching forgives case, spacing and small typos", () => {
     assert.equal(matchAnswer("", sorts), null);
 });
 
+test("matching: words the prompt already says can be left off", () => {
+    const prompt = "Name a norm or inner product you can put on a vector space";
+    const norms: Answer[] = [
+        { text: "Dot product", aliases: ["Euclidean inner product"], commonness: 5 },
+        { text: "Euclidean norm", aliases: ["2-norm"], commonness: 5 },
+        { text: "Weighted inner product", aliases: [], commonness: 1 },
+        { text: "Frobenius norm", aliases: [], commonness: 3 },
+    ];
+    assert.equal(matchAnswer("euclidean", norms, prompt)?.text, "Euclidean norm");
+    assert.equal(matchAnswer("Euclidian", norms, prompt)?.text, "Euclidean norm");
+    assert.equal(matchAnswer("weighted", norms, prompt)?.text, "Weighted inner product");
+    assert.equal(matchAnswer("frobenius", norms, prompt)?.text, "Frobenius norm");
+    assert.equal(matchAnswer("euclidean", norms), null);
+    assert.equal(matchAnswer("vector", norms, prompt), null);
+});
+
 test("rarer answers score more; misses score zero", () => {
     const counts = new Map([[answerKey(sorts[0]!), 10], [answerKey(sorts[1]!), 4]]);
     const r = rarity(sorts, counts);
