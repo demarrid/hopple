@@ -1,0 +1,2556 @@
+{
+  "course": {
+    "id": "law",
+    "code": "",
+    "name": "Law",
+    "year": "",
+    "department": "Law"
+  },
+  "questions": [
+    {
+      "prompt": "Name a right or protection in the US Bill of Rights",
+      "answers": [
+        {
+          "text": "Freedom of speech",
+          "aliases": [
+            "free speech",
+            "speech",
+            "first amendment",
+            "1st amendment",
+            "freedom of religion",
+            "freedom of the press",
+            "freedom of assembly"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Right to bear arms",
+          "aliases": [
+            "bear arms",
+            "guns",
+            "gun rights",
+            "second amendment",
+            "2nd amendment"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Quartering of soldiers",
+          "aliases": [
+            "quartering",
+            "third amendment",
+            "3rd amendment"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Unreasonable searches and seizures",
+          "aliases": [
+            "search and seizure",
+            "searches and seizures",
+            "fourth amendment",
+            "4th amendment",
+            "privacy"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Right against self-incrimination",
+          "aliases": [
+            "self incrimination",
+            "pleading the fifth",
+            "fifth amendment",
+            "5th amendment",
+            "double jeopardy",
+            "due process",
+            "takings"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Right to a speedy trial",
+          "aliases": [
+            "speedy trial",
+            "right to counsel",
+            "sixth amendment",
+            "6th amendment",
+            "public trial"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Jury trial in civil cases",
+          "aliases": [
+            "civil jury",
+            "seventh amendment",
+            "7th amendment"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Cruel and unusual punishment",
+          "aliases": [
+            "excessive bail",
+            "eighth amendment",
+            "8th amendment"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Unenumerated rights",
+          "aliases": [
+            "ninth amendment",
+            "9th amendment",
+            "rights retained by the people"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Powers reserved to the states",
+          "aliases": [
+            "states rights",
+            "tenth amendment",
+            "10th amendment",
+            "reserved powers"
+          ],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a landmark US Supreme Court case",
+      "answers": [
+        {
+          "text": "Marbury v. Madison",
+          "aliases": [
+            "marbury"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Brown v. Board of Education",
+          "aliases": [
+            "brown v board",
+            "brown"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Roe v. Wade",
+          "aliases": [
+            "roe"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Miranda v. Arizona",
+          "aliases": [
+            "miranda"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Plessy v. Ferguson",
+          "aliases": [
+            "plessy"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Dred Scott v. Sandford",
+          "aliases": [
+            "dred scott"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Gideon v. Wainwright",
+          "aliases": [
+            "gideon"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Obergefell v. Hodges",
+          "aliases": [
+            "obergefell"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Loving v. Virginia",
+          "aliases": [
+            "loving"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "McCulloch v. Maryland",
+          "aliases": [
+            "mcculloch"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Mapp v. Ohio",
+          "aliases": [
+            "mapp"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Citizens United v. FEC",
+          "aliases": [
+            "citizens united"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Dobbs v. Jackson Women's Health Organization",
+          "aliases": [
+            "dobbs"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Gibbons v. Ogden",
+          "aliases": [
+            "gibbons"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Korematsu v. United States",
+          "aliases": [
+            "korematsu"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Tinker v. Des Moines",
+          "aliases": [
+            "tinker"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "New York Times v. Sullivan",
+          "aliases": [
+            "nyt v sullivan",
+            "new york times co v sullivan"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "United States v. Nixon",
+          "aliases": [
+            "us v nixon"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Bush v. Gore",
+          "aliases": [
+            "bush v gore"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Griswold v. Connecticut",
+          "aliases": [
+            "griswold"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Terry v. Ohio",
+          "aliases": [
+            "terry"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Lochner v. New York",
+          "aliases": [
+            "lochner"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Chevron v. NRDC",
+          "aliases": [
+            "chevron"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Baker v. Carr",
+          "aliases": [
+            "baker"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Engel v. Vitale",
+          "aliases": [
+            "engel"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Texas v. Johnson",
+          "aliases": [
+            "texas v johnson"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Lawrence v. Texas",
+          "aliases": [
+            "lawrence"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "District of Columbia v. Heller",
+          "aliases": [
+            "heller"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Regents of the University of California v. Bakke",
+          "aliases": [
+            "bakke"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Students for Fair Admissions v. Harvard",
+          "aliases": [
+            "sffa",
+            "students for fair admissions"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Schenck v. United States",
+          "aliases": [
+            "schenck"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name an element of a valid contract",
+      "answers": [
+        {
+          "text": "Offer",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Acceptance",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Consideration",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Capacity",
+          "aliases": [
+            "legal capacity",
+            "competence"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Mutual assent",
+          "aliases": [
+            "meeting of the minds",
+            "agreement",
+            "mutual agreement"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Legality",
+          "aliases": [
+            "lawful purpose",
+            "legal purpose",
+            "legal object"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Intention to create legal relations",
+          "aliases": [
+            "intent to be bound",
+            "intention"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Certainty of terms",
+          "aliases": [
+            "definite terms",
+            "certainty"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a type of intentional tort",
+      "answers": [
+        {
+          "text": "Battery",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Assault",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "False imprisonment",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Trespass to land",
+          "aliases": [
+            "trespass"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Trespass to chattels",
+          "aliases": [
+            "chattels"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Conversion",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Intentional infliction of emotional distress",
+          "aliases": [
+            "iied",
+            "emotional distress"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Defamation",
+          "aliases": [
+            "libel",
+            "slander"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Invasion of privacy",
+          "aliases": [
+            "privacy"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Fraud",
+          "aliases": [
+            "deceit",
+            "misrepresentation"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Malicious prosecution",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name an element of negligence",
+      "answers": [
+        {
+          "text": "Duty",
+          "aliases": [
+            "duty of care"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Breach",
+          "aliases": [
+            "breach of duty"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Causation",
+          "aliases": [
+            "cause in fact",
+            "but-for causation",
+            "actual cause"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Proximate cause",
+          "aliases": [
+            "legal cause"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Damages",
+          "aliases": [
+            "harm",
+            "injury"
+          ],
+          "commonness": 5
+        }
+      ]
+    },
+    {
+      "prompt": "Name a crime against the person",
+      "answers": [
+        {
+          "text": "Murder",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Manslaughter",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Assault",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Battery",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Kidnapping",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Robbery",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Rape",
+          "aliases": [
+            "sexual assault"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "False imprisonment",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Homicide",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Mayhem",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Stalking",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Harassment",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Domestic violence",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Human trafficking",
+          "aliases": [
+            "trafficking"
+          ],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a crime against property",
+      "answers": [
+        {
+          "text": "Theft",
+          "aliases": [
+            "larceny",
+            "stealing"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Burglary",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Robbery",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Arson",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Vandalism",
+          "aliases": [
+            "criminal damage",
+            "criminal mischief"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Embezzlement",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Shoplifting",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Fraud",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Trespass",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Extortion",
+          "aliases": [
+            "blackmail"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Receiving stolen property",
+          "aliases": [
+            "handling stolen goods"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Forgery",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Carjacking",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Motor vehicle theft",
+          "aliases": [
+            "car theft",
+            "grand theft auto"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Looting",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a Latin legal term or phrase",
+      "answers": [
+        {
+          "text": "Habeas corpus",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Pro bono",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Mens rea",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Actus reus",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Stare decisis",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Amicus curiae",
+          "aliases": [
+            "amicus"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Subpoena",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Prima facie",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Pro se",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Res judicata",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Bona fide",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "De facto",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "De jure",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Ex post facto",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "In absentia",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Quid pro quo",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Caveat emptor",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Certiorari",
+          "aliases": [
+            "cert"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Voir dire",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Per curiam",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Obiter dictum",
+          "aliases": [
+            "dicta",
+            "dictum",
+            "obiter"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Ratio decidendi",
+          "aliases": [
+            "ratio"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Mandamus",
+          "aliases": [
+            "writ of mandamus"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Sub judice",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Ultra vires",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Nolo contendere",
+          "aliases": [
+            "no contest"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Pro tem",
+          "aliases": [
+            "pro tempore"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Affidavit",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Res ipsa loquitur",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Corpus delicti",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Ad hoc",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "In camera",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Sui generis",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Inter alia",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Alibi",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Ipso facto",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Per se",
+          "aliases": [],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a branch or area of law",
+      "answers": [
+        {
+          "text": "Criminal law",
+          "aliases": [
+            "criminal"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Civil law",
+          "aliases": [
+            "civil"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Contract law",
+          "aliases": [
+            "contracts"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Tort law",
+          "aliases": [
+            "torts"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Constitutional law",
+          "aliases": [
+            "constitutional"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Property law",
+          "aliases": [
+            "property",
+            "real estate law"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Family law",
+          "aliases": [
+            "divorce law"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Corporate law",
+          "aliases": [
+            "company law",
+            "business law"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Administrative law",
+          "aliases": [
+            "administrative"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Tax law",
+          "aliases": [
+            "tax"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Environmental law",
+          "aliases": [
+            "environmental"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "International law",
+          "aliases": [
+            "public international law"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Intellectual property law",
+          "aliases": [
+            "intellectual property",
+            "ip law"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Employment law",
+          "aliases": [
+            "labor law",
+            "labour law"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Immigration law",
+          "aliases": [
+            "immigration"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Human rights law",
+          "aliases": [
+            "human rights"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Maritime law",
+          "aliases": [
+            "admiralty law",
+            "admiralty"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Bankruptcy law",
+          "aliases": [
+            "insolvency law"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Evidence",
+          "aliases": [
+            "law of evidence"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Civil procedure",
+          "aliases": [
+            "procedure"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Criminal procedure",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Trusts and estates",
+          "aliases": [
+            "wills",
+            "trusts",
+            "estates",
+            "probate"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Antitrust law",
+          "aliases": [
+            "competition law",
+            "antitrust"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Health law",
+          "aliases": [
+            "medical law"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Securities law",
+          "aliases": [
+            "securities"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Entertainment law",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Sports law",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Cyber law",
+          "aliases": [
+            "internet law"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Military law",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a type of intellectual property protection",
+      "answers": [
+        {
+          "text": "Copyright",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Patent",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Trademark",
+          "aliases": [
+            "trade mark"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Trade secret",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Service mark",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Industrial design",
+          "aliases": [
+            "design patent",
+            "registered design"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Geographical indication",
+          "aliases": [
+            "appellation of origin"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Trade dress",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Plant variety protection",
+          "aliases": [
+            "plant patent"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a famous legal document or code from history",
+      "answers": [
+        {
+          "text": "Code of Hammurabi",
+          "aliases": [
+            "hammurabi"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Magna Carta",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Twelve Tables",
+          "aliases": [
+            "laws of the twelve tables"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Napoleonic Code",
+          "aliases": [
+            "code napoleon",
+            "civil code"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Justinian Code",
+          "aliases": [
+            "corpus juris civilis",
+            "code of justinian"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "US Constitution",
+          "aliases": [
+            "constitution",
+            "united states constitution"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Bill of Rights",
+          "aliases": [
+            "english bill of rights"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Declaration of Independence",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Universal Declaration of Human Rights",
+          "aliases": [
+            "udhr"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Geneva Conventions",
+          "aliases": [
+            "geneva convention"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Declaration of the Rights of Man and of the Citizen",
+          "aliases": [
+            "rights of man"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Code of Ur-Nammu",
+          "aliases": [
+            "ur-nammu"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Draconian laws",
+          "aliases": [
+            "draco"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Articles of Confederation",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Emancipation Proclamation",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Treaty of Westphalia",
+          "aliases": [
+            "peace of westphalia"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Sharia",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Talmud",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Domesday Book",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a type of court in the US system",
+      "answers": [
+        {
+          "text": "Supreme Court",
+          "aliases": [
+            "us supreme court"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Court of appeals",
+          "aliases": [
+            "appellate court",
+            "circuit court",
+            "federal court of appeals"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "District court",
+          "aliases": [
+            "federal district court"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "State supreme court",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Bankruptcy court",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Family court",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Small claims court",
+          "aliases": [
+            "small claims"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Traffic court",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Probate court",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Juvenile court",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Tax court",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Municipal court",
+          "aliases": [
+            "city court"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Trial court",
+          "aliases": [
+            "superior court"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Court of Federal Claims",
+          "aliases": [
+            "claims court"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Court of International Trade",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Drug court",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Military court",
+          "aliases": [
+            "court martial",
+            "court-martial"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Immigration court",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Magistrate court",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a defense to a criminal charge",
+      "answers": [
+        {
+          "text": "Self-defense",
+          "aliases": [
+            "self defence",
+            "defense of self"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Insanity",
+          "aliases": [
+            "insanity defense",
+            "not guilty by reason of insanity"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Alibi",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Duress",
+          "aliases": [
+            "coercion"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Necessity",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Entrapment",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Mistake of fact",
+          "aliases": [
+            "mistake"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Intoxication",
+          "aliases": [
+            "involuntary intoxication"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Defense of others",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Defense of property",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Infancy",
+          "aliases": [
+            "age",
+            "minority"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Consent",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Statute of limitations",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Double jeopardy",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Diminished capacity",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Automatism",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Provocation",
+          "aliases": [
+            "heat of passion"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Lack of intent",
+          "aliases": [
+            "no mens rea"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a famous lawyer, judge or legal scholar",
+      "answers": [
+        {
+          "text": "Ruth Bader Ginsburg",
+          "aliases": [
+            "rbg",
+            "ginsburg"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Thurgood Marshall",
+          "aliases": [
+            "marshall"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "John Marshall",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Oliver Wendell Holmes",
+          "aliases": [
+            "holmes"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Sandra Day O'Connor",
+          "aliases": [
+            "oconnor"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Antonin Scalia",
+          "aliases": [
+            "scalia"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Clarence Darrow",
+          "aliases": [
+            "darrow"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Johnnie Cochran",
+          "aliases": [
+            "cochran"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Louis Brandeis",
+          "aliases": [
+            "brandeis"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Earl Warren",
+          "aliases": [
+            "warren"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "William Blackstone",
+          "aliases": [
+            "blackstone"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Abraham Lincoln",
+          "aliases": [
+            "lincoln"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "John Roberts",
+          "aliases": [
+            "roberts"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Sonia Sotomayor",
+          "aliases": [
+            "sotomayor"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Clarence Thomas",
+          "aliases": [
+            "thomas"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Elena Kagan",
+          "aliases": [
+            "kagan"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Amy Coney Barrett",
+          "aliases": [
+            "barrett"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Brett Kavanaugh",
+          "aliases": [
+            "kavanaugh"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Neil Gorsuch",
+          "aliases": [
+            "gorsuch"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Samuel Alito",
+          "aliases": [
+            "alito"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Ketanji Brown Jackson",
+          "aliases": [
+            "kbj",
+            "jackson"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Stephen Breyer",
+          "aliases": [
+            "breyer"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Anthony Kennedy",
+          "aliases": [
+            "kennedy"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Learned Hand",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Benjamin Cardozo",
+          "aliases": [
+            "cardozo"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Atticus Finch",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Alan Dershowitz",
+          "aliases": [
+            "dershowitz"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Gandhi",
+          "aliases": [
+            "mahatma gandhi",
+            "mohandas gandhi"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Nelson Mandela",
+          "aliases": [
+            "mandela"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Cicero",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "H. L. A. Hart",
+          "aliases": [
+            "hla hart",
+            "hart"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Ronald Dworkin",
+          "aliases": [
+            "dworkin"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Hugo Grotius",
+          "aliases": [
+            "grotius"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Edward Coke",
+          "aliases": [
+            "coke"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Bryan Stevenson",
+          "aliases": [
+            "stevenson"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a stage or step in a US criminal case",
+      "answers": [
+        {
+          "text": "Arrest",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Booking",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Arraignment",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Bail hearing",
+          "aliases": [
+            "bail"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Indictment",
+          "aliases": [
+            "grand jury"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Preliminary hearing",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Plea bargain",
+          "aliases": [
+            "plea deal",
+            "plea"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Discovery",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Pretrial motions",
+          "aliases": [
+            "motions"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Jury selection",
+          "aliases": [
+            "voir dire"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Opening statements",
+          "aliases": [
+            "opening statement"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Trial",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Closing arguments",
+          "aliases": [
+            "closing argument"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Jury deliberation",
+          "aliases": [
+            "deliberation"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Verdict",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Sentencing",
+          "aliases": [
+            "sentence"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Appeal",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Investigation",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Charging",
+          "aliases": [
+            "charges"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Initial appearance",
+          "aliases": [
+            "first appearance"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Parole",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Probation",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a type of property interest or estate in land",
+      "answers": [
+        {
+          "text": "Fee simple",
+          "aliases": [
+            "fee simple absolute"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Life estate",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Leasehold",
+          "aliases": [
+            "lease",
+            "tenancy"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Easement",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Fee tail",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Joint tenancy",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Tenancy in common",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Tenancy by the entirety",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Fee simple determinable",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Fee simple subject to condition subsequent",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Remainder",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Reversion",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Covenant",
+          "aliases": [
+            "restrictive covenant"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "License",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Profit",
+          "aliases": [
+            "profit a prendre"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Mortgage",
+          "aliases": [
+            "lien"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Freehold",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Adverse possession",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Future interest",
+          "aliases": [
+            "executory interest"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Community property",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name an official role in a courtroom",
+      "answers": [
+        {
+          "text": "Judge",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Jury",
+          "aliases": [
+            "juror"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Prosecutor",
+          "aliases": [
+            "district attorney",
+            "da"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Defense attorney",
+          "aliases": [
+            "defense lawyer",
+            "public defender",
+            "defence counsel"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Defendant",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Plaintiff",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Witness",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Bailiff",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Court reporter",
+          "aliases": [
+            "stenographer"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Clerk",
+          "aliases": [
+            "court clerk"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Court interpreter",
+          "aliases": [
+            "interpreter"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Expert witness",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Jury foreperson",
+          "aliases": [
+            "foreman",
+            "foreperson"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Magistrate",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Sheriff",
+          "aliases": [
+            "court officer"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Law clerk",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Victim advocate",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Guardian ad litem",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name an international court or tribunal",
+      "answers": [
+        {
+          "text": "International Court of Justice",
+          "aliases": [
+            "icj",
+            "world court"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "International Criminal Court",
+          "aliases": [
+            "icc"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "European Court of Human Rights",
+          "aliases": [
+            "echr"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Court of Justice of the European Union",
+          "aliases": [
+            "cjeu",
+            "european court of justice",
+            "ecj"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Permanent Court of Arbitration",
+          "aliases": [
+            "pca"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Nuremberg trials",
+          "aliases": [
+            "nuremberg tribunal",
+            "international military tribunal"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "International Criminal Tribunal for the former Yugoslavia",
+          "aliases": [
+            "icty"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "International Criminal Tribunal for Rwanda",
+          "aliases": [
+            "ictr"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Inter-American Court of Human Rights",
+          "aliases": [
+            "inter american court"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "WTO Appellate Body",
+          "aliases": [
+            "wto"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "International Tribunal for the Law of the Sea",
+          "aliases": [
+            "itlos"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "African Court on Human and Peoples' Rights",
+          "aliases": [
+            "african court"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Tokyo trials",
+          "aliases": [
+            "international military tribunal for the far east"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Special Court for Sierra Leone",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Permanent Court of International Justice",
+          "aliases": [
+            "pcij"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a remedy a court can award in a civil case",
+      "answers": [
+        {
+          "text": "Damages",
+          "aliases": [
+            "compensatory damages"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Punitive damages",
+          "aliases": [
+            "exemplary damages"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Injunction",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Specific performance",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Nominal damages",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Restitution",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Rescission",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Declaratory judgment",
+          "aliases": [
+            "declaration"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Liquidated damages",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Reformation",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Attorney's fees",
+          "aliases": [
+            "costs",
+            "legal fees"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Consequential damages",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Restraining order",
+          "aliases": [
+            "tro"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Accounting of profits",
+          "aliases": [
+            "disgorgement"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Treble damages",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Constructive trust",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a famous trial in history",
+      "answers": [
+        {
+          "text": "Trial of Socrates",
+          "aliases": [
+            "socrates"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Salem witch trials",
+          "aliases": [
+            "salem"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Scopes Monkey Trial",
+          "aliases": [
+            "scopes trial",
+            "scopes"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Nuremberg trials",
+          "aliases": [
+            "nuremberg"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "O. J. Simpson trial",
+          "aliases": [
+            "oj simpson",
+            "oj trial"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Trial of Joan of Arc",
+          "aliases": [
+            "joan of arc"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Trial of Galileo",
+          "aliases": [
+            "galileo"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Dreyfus affair",
+          "aliases": [
+            "dreyfus"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Sacco and Vanzetti",
+          "aliases": [
+            "sacco and vanzetti"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Trial of Charles I",
+          "aliases": [
+            "charles i"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Eichmann trial",
+          "aliases": [
+            "eichmann"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Rivonia Trial",
+          "aliases": [
+            "mandela trial"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Chicago Seven",
+          "aliases": [
+            "chicago 8",
+            "chicago eight"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Lindbergh kidnapping trial",
+          "aliases": [
+            "lindbergh"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Trial of Jesus",
+          "aliases": [
+            "jesus"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Rosenberg trial",
+          "aliases": [
+            "rosenbergs"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Johnny Depp v. Amber Heard",
+          "aliases": [
+            "depp v heard"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Derek Chauvin trial",
+          "aliases": [
+            "chauvin"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Leopold and Loeb",
+          "aliases": [
+            "leopold and loeb"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Trial of Oscar Wilde",
+          "aliases": [
+            "oscar wilde"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Trial of Saddam Hussein",
+          "aliases": [
+            "saddam hussein"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Menendez brothers trial",
+          "aliases": [
+            "menendez"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Casey Anthony trial",
+          "aliases": [
+            "casey anthony"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Trial of Louis XVI",
+          "aliases": [
+            "louis xvi"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Watergate",
+          "aliases": [
+            "watergate trials"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Amistad",
+          "aliases": [
+            "amistad case"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Clinton impeachment trial",
+          "aliases": [
+            "clinton impeachment"
+          ],
+          "commonness": 1
+        }
+      ]
+    }
+  ]
+}

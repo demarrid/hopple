@@ -43,7 +43,7 @@ export default async function HopkillionPage() {
                 <div className="eyebrow">Hopkillion #{dayNumber(day)} · {formatDay(day)}</div>
                 <h1>Hopkillion</h1>
                 <p>
-                    Seven prompts from ten subjects and Hopkins courses, 25 seconds each. Name anything that fits — the rarer your correct answer
+                    Seven prompts from eleven subjects and Hopkins courses, 25 seconds each. Name anything that fits — the rarer your correct answer
                     among today&apos;s divers, the more it&apos;s worth.
                 </p>
             </section>

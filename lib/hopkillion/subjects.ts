@@ -19,6 +19,7 @@ export const SUBJECTS = [
     { id: "world-history", name: "World History" },
     { id: "geography", name: "Geography" },
     { id: "literature", name: "Literature" },
+    { id: "law", name: "Law" },
 ] as const;
 
 export type Subject = (typeof SUBJECTS)[number];

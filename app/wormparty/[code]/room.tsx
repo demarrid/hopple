@@ -255,7 +255,10 @@ export function Room({ code }: { code: string }) {
                             const y = 50 + RING_Y * 100 * Math.sin(angle);
                             const active = view.turn?.playerId === p.id;
                             const out = view.status !== "lobby" && !p.alive;
-                            const said = active ? view.turn?.typing ?? "" : (lastWord.get(p.id) ?? "");
+                            // Your own letters come straight from the input box, not the server's echo of them.
+                            const mine = active && myTurn && p.id === view.you;
+                            const said = mine ? word : active ? (view.turn?.typing ?? "") : (lastWord.get(p.id) ?? "");
+                            const rejected = active && !!view.turn?.rejected && (!mine || view.turn.rejected.word === word);
                             return (
                                 <div key={p.id} className={`seat ${active ? "active" : ""} ${out ? "out" : ""}`} style={{ left: `${x}%`, top: `${y}%` }}>
                                     <div className="avatar" style={{ "--hue": hueFor(p.name) } as React.CSSProperties} aria-hidden>
@@ -270,7 +273,7 @@ export function Room({ code }: { code: string }) {
                                         {view.status === "lobby" ? "" : "♥".repeat(Math.max(0, p.lives))}
                                         {out && "💀"}
                                     </div>
-                                    <div className={`typing ${active ? "" : "last"} ${active && view.turn?.rejected ? "error" : ""}`}>
+                                    <div className={`typing ${active ? "" : "last"} ${rejected ? "error" : ""}`}>
                                         <Highlighted text={said} part={active || view.status === "playing" ? prompt : ""} />
                                     </div>
                                 </div>
