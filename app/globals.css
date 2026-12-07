@@ -152,6 +152,40 @@ details summary { cursor: pointer; font-weight: 600; color: var(--blue); }
 .question-item { display: flex; gap: 12px; align-items: flex-start; padding: 14px 0; border-bottom: 1px solid var(--line); }
 .question-item:last-child { border-bottom: 0; }
 
+/* The dive: the water darkens as you go down */
+@property --depth { syntax: "<number>"; inherits: true; initial-value: 0; }
+.ocean {
+    position: relative; overflow: hidden; border-radius: var(--radius); padding: 28px 22px 28px 74px; min-height: 440px;
+    background: linear-gradient(180deg,
+        color-mix(in srgb, #0b2a5c calc(var(--depth) * 100%), #d4eaff),
+        color-mix(in srgb, #020b1f calc(var(--depth) * 100%), #8cc0f2));
+    transition: --depth 1.4s ease-in-out;
+    box-shadow: var(--shadow);
+}
+.ocean-inner { position: relative; z-index: 2; background: var(--card); border-radius: var(--radius); padding: 22px; box-shadow: 0 8px 30px rgba(0, 20, 60, 0.25); }
+.descend-in { animation: descend 0.7s cubic-bezier(0.2, 0.8, 0.3, 1); }
+@keyframes descend { from { transform: translateY(70px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+.bubbles { position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+.bubbles span { position: absolute; bottom: -20px; border-radius: 50%; border: 1.5px solid rgba(255, 255, 255, 0.7); background: rgba(255, 255, 255, 0.15); animation: bubble linear infinite; }
+@keyframes bubble { from { transform: translate(0, 0); opacity: 0; } 10% { opacity: 1; } 50% { transform: translate(8px, -260px); } to { transform: translate(-4px, -560px); opacity: 0; } }
+.gauge { position: absolute; left: 30px; top: 34px; bottom: 34px; width: 2px; background: rgba(255, 255, 255, 0.55); z-index: 2; }
+.gauge-tick { position: absolute; left: -4px; width: 10px; height: 2px; background: rgba(255, 255, 255, 0.75); }
+.gauge-marker {
+    position: absolute; left: -22px; transform: translateY(-50%); transition: top 1.4s ease-in-out;
+    font-family: var(--mono); font-size: 0.68rem; font-weight: 800; color: var(--blue); background: var(--gold); padding: 2px 5px; border-radius: 4px; white-space: nowrap;
+}
+@media (max-width: 640px) { .ocean { padding: 16px 10px 16px 56px; } .gauge { left: 24px; } .ocean-inner { padding: 16px; } }
+@media (prefers-reduced-motion: reduce) { .bubbles { display: none; } .descend-in { animation: none; } }
+
+.histogram { margin: 6px 0 0; }
+.histogram svg { width: 100%; height: 150px; display: block; }
+.histogram .bar { fill: var(--sky); opacity: 0.55; transform-box: fill-box; transform-origin: bottom; animation: grow 0.6s ease-out backwards; }
+.histogram .bar.mine { fill: var(--blue); opacity: 1; }
+.histogram .axis { stroke: var(--line); stroke-width: 0.4; }
+.histogram-axis { display: flex; justify-content: space-between; font-family: var(--mono); font-size: 0.75rem; color: var(--muted); }
+.histogram figcaption { margin-top: 6px; font-weight: 600; color: var(--navy-ink); }
+@keyframes grow { from { transform: scaleY(0); } }
+
 /* Hopple */
 .guess-row { display: grid; grid-template-columns: 1fr auto; gap: 10px; align-items: center; position: relative; padding: 9px 14px; border-radius: 6px; overflow: hidden; background: var(--sky-soft); font-weight: 600; }
 .guess-row .bar { position: absolute; inset: 0 auto 0 0; z-index: 0; opacity: 0.9; }
@@ -166,7 +200,7 @@ details summary { cursor: pointer; font-weight: 600; color: var(--blue); }
 .suggestions button[aria-selected="true"], .suggestions button:hover { background: var(--sky-soft); }
 
 /* Wormparty */
-.worm-stage { position: relative; min-height: 360px; display: grid; place-items: center; }
+.worm-stage { position: relative; min-height: 420px; display: grid; place-items: center; }
 .seat-ring { position: absolute; inset: 0; }
 .seat { position: absolute; transform: translate(-50%, -50%); text-align: center; width: 130px; transition: transform 0.2s; }
 .seat .name { font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -177,9 +211,10 @@ details summary { cursor: pointer; font-weight: 600; color: var(--blue); }
 .hearts { letter-spacing: 2px; color: var(--red); }
 .center-prompt { text-align: center; z-index: 2; }
 .syllable { font-family: var(--mono); font-weight: 800; font-size: 2.6rem; letter-spacing: 0.06em; background: var(--card); border: 2px solid var(--line); border-radius: 8px; padding: 6px 18px; display: inline-block; }
-.worm { font-size: 3rem; display: inline-block; animation: wriggle 0.9s ease-in-out infinite; }
-.worm.angry { animation-duration: 0.35s; }
-@keyframes wriggle { 0%, 100% { transform: rotate(-8deg) translateY(0); } 50% { transform: rotate(8deg) translateY(-4px); } }
+.worm { font-size: 3.4rem; display: block; margin: 0 auto; transition: opacity 0.4s linear, transform 0.5s ease-in; }
+.worm.gone { transform: translateY(26px) scaleY(0.2); transition: opacity 0.5s ease-in, transform 0.5s ease-in; }
+.turn-arrow { position: absolute; left: 50%; top: 50%; height: 6px; margin-top: -3px; transform-origin: 0 50%; background: var(--sky); border-radius: 3px; z-index: 1; opacity: 0.85; transition: transform 0.45s cubic-bezier(0.3, 1.35, 0.5, 1), width 0.45s ease; }
+.turn-arrow::after { content: ""; position: absolute; right: -14px; top: -7px; border-left: 16px solid var(--sky); border-top: 10px solid transparent; border-bottom: 10px solid transparent; }
 .shake { animation: shake 0.4s ease-in-out; }
 @keyframes shake { 0%, 100% { transform: translateX(0); } 20% { transform: translateX(-10px); } 40% { transform: translateX(9px); } 60% { transform: translateX(-6px); } 80% { transform: translateX(4px); } }
 .answer-input.miss { border-color: var(--red) !important; box-shadow: 0 0 0 3px rgba(214, 69, 69, 0.15) !important; }

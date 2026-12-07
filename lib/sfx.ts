@@ -71,6 +71,17 @@ export const sfx = {
   tick(urgency = 0) {
     tone(900 + urgency * 700, 0.035, { type: "square", gain: 0.05 + urgency * 0.05 });
   },
+  /** bomb clock: a wooden tick/tock, sharper as `urgency` (0..1) rises */
+  fuseTick(tock = false, urgency = 0) {
+    const f = (tock ? 1250 : 1650) + urgency * 500;
+    tone(f, 0.025, { type: "square", gain: 0.06 + urgency * 0.06 });
+    noise(0.03, { gain: 0.12 + urgency * 0.1, lowpass: tock ? 2500 : 3500 });
+  },
+  /** sinking to the next prompt */
+  descend() {
+    tone(520, 0.45, { to: 180, type: "sine", gain: 0.12 });
+    tone(780, 0.12, { at: 0.05, to: 1100, gain: 0.05 });
+  },
   /** bird chirp for a correct answer, brighter for rarer finds */
   correct(rarity = 1) {
     const base = 1000 + rarity * 120;

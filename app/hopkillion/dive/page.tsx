@@ -10,7 +10,7 @@ export default function DivePage() {
     return (
         <div className="narrow">
             <div className="eyebrow center">Hopkillion #{dayNumber(day)} · {formatDay(day)}</div>
-            <div className="card" style={{ marginTop: 12 }}>
+            <div style={{ marginTop: 12 }}>
                 <DiveGame />
             </div>
         </div>

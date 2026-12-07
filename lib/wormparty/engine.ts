@@ -52,6 +52,8 @@ export type Turn = {
     /** When the worm gets whoever holds it. Hidden from clients. */
     fuseEndsAt: number;
     startedAt: number;
+    /** When this worm's fuse was lit; it is handed on with the turn. Missing in rooms saved before it existed. */
+    wormBornAt?: number;
     /** How many players this prompt has already beaten; it changes after two. */
     failures: number;
     typing: string;
@@ -196,6 +198,7 @@ export function tick(input: RoomState, now: number, random: () => number = Math.
             prompt: failures >= 2 ? pickPrompt(state.wordsPlayed, random) : turn.prompt,
             failures: failures >= 2 ? 0 : failures,
             startedAt: startsAt,
+            wormBornAt: startsAt,
             fuseEndsAt: fuse(state, startsAt, random),
             typing: "",
             rejected: null,
@@ -303,6 +306,7 @@ export function apply(
                 prompt: pickPrompt(0, random),
                 failures: 0,
                 startedAt: startsAt,
+                wormBornAt: startsAt,
                 fuseEndsAt: fuse(state, startsAt, random),
                 typing: "",
                 rejected: null,
@@ -353,6 +357,7 @@ export function apply(
                 prompt: pickPrompt(state.wordsPlayed, random),
                 failures: 0,
                 startedAt: now,
+                wormBornAt: turn.wormBornAt ?? turn.startedAt,
                 // The worm keeps burrowing; it is only handed on.
                 fuseEndsAt: Math.max(turn.fuseEndsAt, now + state.settings.minTurnSeconds * 1000),
                 typing: "",
@@ -377,6 +382,7 @@ export function publicView(state: RoomState, version: number, viewerId: string) 
                   playerId: state.turn.playerId,
                   prompt: state.turn.prompt,
                   startedAt: state.turn.startedAt,
+                  wormBornAt: state.turn.wormBornAt ?? state.turn.startedAt,
                   typing: state.turn.typing,
                   rejected: state.turn.rejected,
               }

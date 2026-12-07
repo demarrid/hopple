@@ -4,6 +4,7 @@ import Link from "next/link";
 import { currentUser } from "@/lib/auth";
 import { addDays, dayNumber, formatDay, isDay, today } from "@/lib/day";
 import { diveReveal, diveState, leaderboard } from "@/lib/hopkillion/daily";
+import { ScoreHistogram } from "@/components/score-histogram";
 import { Leaderboard } from "../leaderboard";
 
 export const metadata: Metadata = { title: "Results · Hopkillion" };
@@ -40,6 +41,12 @@ export default async function ResultsPage({ searchParams }: PageProps<"/hopkilli
                         <div className="points">{mine.score.toLocaleString()} pts</div>
                     </div>
                     <div className="pill">Rank {mine.rank} of {board.length}</div>
+                </div>
+            )}
+            {board.length > 0 && (
+                <div className="card">
+                    <h2>How everyone scored</h2>
+                    <ScoreHistogram scores={board.map((r) => r.score)} mine={mine?.score ?? null} />
                 </div>
             )}
             <div className="grid grid-2" style={{ alignItems: "start" }}>

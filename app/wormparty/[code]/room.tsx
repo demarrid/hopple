@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
 
 import { api } from "@/lib/client";
+import { sfx } from "@/lib/sfx";
 import type { RoomView } from "@/lib/wormparty/engine";
 
 type View = RoomView & { suggestedName?: string | null; error?: string | null };
@@ -21,10 +22,16 @@ export function Room({ code }: { code: string }) {
     const versionRef = useRef(-1);
     const inputRef = useRef<HTMLInputElement>(null);
     const typeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+    /** Server clock minus ours, so the worm's age is measured on the server's clock. */
+    const skew = useRef(0);
+    const viewRef = useRef<View | null>(null);
+    const [, setFrame] = useState(0);
 
     const accept = useCallback((next: View) => {
         if (next.version >= versionRef.current) {
             versionRef.current = next.version;
+            skew.current = next.now - Date.now();
+            viewRef.current = next;
             setView(next);
         }
     }, []);
@@ -73,6 +80,51 @@ export function Room({ code }: { code: string }) {
         }
     }, [myTurn, view?.turn?.prompt, view?.turn?.startedAt]);
 
+    // Sounds for what just happened: words, rejections, the worm striking, the end.
+    const heard = useRef<{ logAt: number; rejectedAt: number; status: string } | null>(null);
+    useEffect(() => {
+        if (!view) return;
+        const lastAt = view.log.at(-1)?.at ?? 0;
+        const rejectedAt = view.turn?.rejected?.at ?? 0;
+        const prev = heard.current;
+        heard.current = { logAt: Math.max(prev?.logAt ?? 0, lastAt), rejectedAt: Math.max(prev?.rejectedAt ?? 0, rejectedAt), status: view.status };
+        if (!prev) return; // first load: don't replay history
+        for (const e of view.log) {
+            if (e.at <= prev.logAt) continue;
+            if (e.kind === "word") e.bonusLife ? sfx.bonus() : sfx.pop();
+            else if (e.kind === "boom") e.out ? (sfx.burrow(), setTimeout(() => sfx.eliminated(), 700)) : sfx.burrow();
+            else if (e.kind === "win") sfx.win();
+            else if (e.kind === "start") sfx.reveal();
+        }
+        if (rejectedAt > prev.rejectedAt) sfx.wrong();
+    }, [view]);
+    useEffect(() => {
+        if (myTurn) sfx.yourTurn();
+    }, [myTurn, view?.turn?.startedAt]);
+
+    // The bomb clock: ticks while a worm is out, faster the longer it has been burrowing.
+    useEffect(() => {
+        if (view?.status !== "playing") return;
+        let tock = false;
+        let timer: ReturnType<typeof setTimeout>;
+        const loop = () => {
+            const v = viewRef.current;
+            const age = v ? wormAge(v, Date.now() + skew.current) : null;
+            if (age !== null) {
+                tock = !tock;
+                sfx.fuseTick(tock, age);
+            }
+            timer = setTimeout(loop, age === null ? 200 : 900 - age * 620);
+        };
+        loop();
+        // Redraw a few times a second so the worm fades smoothly.
+        const frames = setInterval(() => setFrame((f) => f + 1), 150);
+        return () => {
+            clearTimeout(timer);
+            clearInterval(frames);
+        };
+    }, [view?.status]);
+
     // Leave the room when the tab closes, so lobbies don't fill with ghosts.
     useEffect(() => {
         const leave = () => {
@@ -86,6 +138,16 @@ export function Room({ code }: { code: string }) {
         window.addEventListener("pagehide", leave);
         return () => window.removeEventListener("pagehide", leave);
     }, [code]);
+
+    const stageRef = useRef<HTMLDivElement>(null);
+    const [stageSize, setStageSize] = useState({ w: 600, h: 360 });
+    useEffect(() => {
+        const el = stageRef.current;
+        if (!el) return;
+        const ro = new ResizeObserver(() => setStageSize({ w: el.clientWidth, h: el.clientHeight }));
+        ro.observe(el);
+        return () => ro.disconnect();
+    }, [view !== null]);
 
     async function send(action: Record<string, unknown>) {
         const r = await api<View>(`/api/wormparty/rooms/${code}`, { body: action });
@@ -134,7 +196,9 @@ export function Room({ code }: { code: string }) {
     const isHost = view.hostId === view.you;
     const holder = view.players.find((p) => p.id === view.turn?.playerId);
     const lastBoom = [...view.log].reverse().find((e) => e.kind === "boom");
-    const recentBoom = Boolean(lastBoom && view.status === "playing" && view.now - lastBoom.at < 2500);
+    const recentBoom = Boolean(lastBoom && view.status === "playing" && Date.now() + skew.current - lastBoom.at < BOOM_SHOW_MS);
+    const age = wormAge(view, Date.now() + skew.current);
+    const seatIndex = view.players.findIndex((p) => p.id === view.turn?.playerId);
 
     return (
         <div className="stack">
@@ -162,7 +226,10 @@ export function Room({ code }: { code: string }) {
 
             <div className="grid room-grid">
                 <div className="card">
-                    <div className="worm-stage">
+                    <div className="worm-stage" ref={stageRef}>
+                        {view.status === "playing" && seatIndex >= 0 && (
+                            <TurnArrow index={seatIndex} count={view.players.length} stage={stageSize} />
+                        )}
                         <div className="seat-ring">
                             {view.players.map((p, i) => {
                                 const angle = (i / Math.max(1, view.players.length)) * Math.PI * 2 - Math.PI / 2;
@@ -203,7 +270,13 @@ export function Room({ code }: { code: string }) {
                             )}
                             {view.status === "playing" && view.turn && (
                                 <div className="stack">
-                                    <div className={`worm ${myTurn ? "angry" : ""}`} aria-hidden>{recentBoom ? "💥" : "🪱"}</div>
+                                    <div
+                                        className={`worm ${recentBoom ? "gone" : ""}`}
+                                        aria-hidden
+                                        style={{ opacity: recentBoom ? 0 : age === null ? 1 : 1 - 0.82 * age }}
+                                    >
+                                        🪱
+                                    </div>
                                     <div className="syllable">{view.turn.prompt.toUpperCase()}</div>
                                     <div className="muted">{myTurn ? "Your turn!" : `${holder?.name ?? "?"}'s turn`}</div>
                                 </div>
@@ -270,6 +343,36 @@ export function Room({ code }: { code: string }) {
                 </div>
             </div>
         </div>
+    );
+}
+
+const BOOM_SHOW_MS = 1_800;
+
+/**
+ * How far along the current worm is, 0..1, measured against the slowest fuse the
+ * room allows (so it never gives away the real one). Null while no worm is out.
+ */
+function wormAge(view: View, serverNow: number): number | null {
+    if (view.status !== "playing" || !view.turn) return null;
+    const born = view.turn.wormBornAt ?? view.turn.startedAt;
+    if (serverNow < born) return null;
+    return Math.min(1, (serverNow - born) / (view.settings.fuseMax * 1000));
+}
+
+/** An arrow from the middle of the ring to whoever holds the worm; it swings round as the turn passes. */
+function TurnArrow({ index, count, stage }: { index: number; count: number; stage: { w: number; h: number } }) {
+    const a = (index / Math.max(1, count)) * Math.PI * 2 - Math.PI / 2;
+    // Seats sit at 40% of the stage's width and height from the middle.
+    const dx = 0.4 * Math.cos(a) * stage.w;
+    const dy = 0.4 * Math.sin(a) * stage.h;
+    const target = (Math.atan2(dy, dx) * 180) / Math.PI;
+    const angle = useRef<number | null>(null);
+    // Always turn the short way round, keeping a running angle so it never spins back through 360.
+    if (angle.current === null) angle.current = target;
+    else angle.current += ((((target - angle.current) % 360) + 540) % 360) - 180;
+    const length = Math.max(40, Math.hypot(dx, dy) - 34);
+    return (
+        <div className="turn-arrow" style={{ width: length, transform: `rotate(${angle.current}deg)` }} aria-hidden />
     );
 }
 
