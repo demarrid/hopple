@@ -54,8 +54,10 @@ export type Turn = {
     startedAt: number;
     /** When this worm's fuse was lit; it is handed on with the turn. Missing in rooms saved before it existed. */
     wormBornAt?: number;
-    /** How many players this prompt has already beaten; it changes after two. */
+    /** How many times this prompt has beaten somebody. */
     failures: number;
+    /** Who this prompt has beaten. Once it has beaten everyone still in, it is swapped for a new one. */
+    failedBy?: string[];
     typing: string;
     /** Last rejected attempt on this turn, so everybody sees it shake. */
     rejected: { word: string; reason: string; at: number } | null;
@@ -191,12 +193,15 @@ export function tick(input: RoomState, now: number, random: () => number = Math.
         if (endIfDecided(state, boomAt)) break;
 
         const next = nextAlive(state, turn.playerId)!;
-        const failures = turn.failures + 1;
+        const failedBy = [...new Set([...(turn.failedBy ?? []), turn.playerId])];
+        // Everyone still in has had a go at these letters and nobody found a word: new letters.
+        const stumped = state.alive.every((id) => failedBy.includes(id));
         const startsAt = boomAt + BOOM_PAUSE_MS;
         state.turn = {
             playerId: next,
-            prompt: failures >= 2 ? pickPrompt(state.wordsPlayed, random) : turn.prompt,
-            failures: failures >= 2 ? 0 : failures,
+            prompt: stumped ? pickPrompt(state.wordsPlayed, random) : turn.prompt,
+            failures: stumped ? 0 : turn.failures + 1,
+            failedBy: stumped ? [] : failedBy,
             startedAt: startsAt,
             wormBornAt: startsAt,
             fuseEndsAt: fuse(state, startsAt, random),

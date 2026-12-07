@@ -99,6 +99,25 @@ test("seed bank: no question has two answers that normalise the same", () => {
 
 // --- wormparty --------------------------------------------------------------
 
+test("wormparty: letters change once everyone still in has failed on them", () => {
+    const random = mulberry32(7);
+    let t = 2_000_000;
+    let s: RoomState = newRoom("STMP", "a", t);
+    for (const [id, name] of [["a", "Ann"], ["b", "Ben"], ["c", "Cal"]]) s = apply(s, id!, { type: "join", name: name! }, t, random).state;
+    s = apply(s, "a", { type: "settings", settings: { startLives: 5 } }, t, random).state;
+    s = apply(s, "a", { type: "start" }, t, random).state;
+    const first = s.turn!.prompt;
+    const prompts: string[] = [];
+    for (let i = 0; i < 3; i++) {
+        t = s.turn!.fuseEndsAt + 1;
+        s = tick(s, t, random).state;
+        prompts.push(s.turn!.prompt);
+    }
+    assert.equal(prompts[0], first, "same letters after one player fails");
+    assert.equal(prompts[1], first, "same letters after two of three fail");
+    assert.deepEqual(s.turn!.failedBy, [], "all three failed: fresh letters, fresh list");
+});
+
 test("dictionary", () => {
     assert.ok(isWord("hopkins") || isWord("worm"));
     assert.ok(isWord("worm"));
