@@ -1,18 +1,19 @@
 import type { Metadata } from "next";
-import { Source_Serif_4, Work_Sans } from "next/font/google";
+import { Pixelify_Sans, VT323 } from "next/font/google";
 import Link from "next/link";
 
 import { currentUser } from "@/lib/auth";
 import { MuteButton } from "@/components/mute-button";
 import { NavLinks } from "@/components/nav-links";
 import { PageTransition } from "@/components/page-transition";
+import { PendingBar } from "@/components/pending-bar";
 import { ButtonLink } from "@/components/ui";
 import { SignOutButton } from "@/components/sign-out-button";
 import "./globals.css";
 
-// Type and palette follow jhusga.org.
-const sans = Work_Sans({ subsets: ["latin"], variable: "--font-sans" });
-const display = Source_Serif_4({ subsets: ["latin"], variable: "--font-display" });
+// Retro pixel type over deep water: VT323 for reading, Pixelify Sans for titles.
+const pixel = VT323({ subsets: ["latin"], weight: "400", variable: "--font-pixel" });
+const display = Pixelify_Sans({ subsets: ["latin"], variable: "--font-display" });
 
 export const metadata: Metadata = {
     title: { default: "hopple", template: "%s · hopple" },
@@ -22,23 +23,28 @@ export const metadata: Metadata = {
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
     const user = await currentUser().catch(() => null);
     return (
-        <html lang="en" className={`${sans.variable} ${display.variable}`}>
+        // data-scroll-behavior: keep smooth in-page scrolling, but let Next jump
+        // straight to the top on navigation instead of gliding there.
+        <html lang="en" className={`${pixel.variable} ${display.variable}`} data-scroll-behavior="smooth">
             <body>
                 <header className="site-header">
                     <div className="wrap">
                         <Link href="/" className="brand">
                             <span className="brand-mark" aria-hidden>
-                                <svg viewBox="0 0 40 40" width="36" height="36">
-                                    <circle cx="20" cy="20" r="18.5" fill="#fff" stroke="currentColor" strokeWidth="2" />
-                                    <circle cx="20" cy="20" r="14.5" fill="none" stroke="currentColor" strokeWidth="0.8" strokeDasharray="1.5 2" />
-                                    <ellipse cx="20" cy="28" rx="8" ry="2.4" fill="currentColor" />
-                                    <path d="M17 28 C17 21, 23 21, 23 15" stroke="#f08aa6" strokeWidth="4.5" strokeLinecap="round" fill="none" />
-                                    <circle cx="23.8" cy="14.2" r="0.9" fill="currentColor" />
+                                {/* A pixel worm poking out of a burrow */}
+                                <svg viewBox="0 0 12 12" width="34" height="34" shapeRendering="crispEdges">
+                                    <rect x="0" y="0" width="12" height="12" fill="#0d1830" />
+                                    <rect x="2" y="9" width="8" height="1" fill="#4de3ff" />
+                                    <rect x="5" y="3" width="2" height="6" fill="#ff8fb1" />
+                                    <rect x="6" y="2" width="2" height="2" fill="#ff8fb1" />
+                                    <rect x="7" y="2" width="1" height="1" fill="#050a14" />
+                                    <rect x="1" y="10" width="10" height="1" fill="#1b3050" />
                                 </svg>
                             </span>
                             <span className="brand-text">
                                 <span className="brand-name">hopple</span>
                             </span>
+                            <PendingBar />
                         </Link>
                         <NavLinks />
                         <div className="account">

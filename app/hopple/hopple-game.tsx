@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 
-import { Button, ConfirmButton, LoadingBar } from "@/components/ui";
+import { Button, Combobox, ConfirmButton, LoadingBar } from "@/components/ui";
 import { api } from "@/lib/client";
 
 type Guess = { name: string; rank: number; kind: string; hint?: boolean };
@@ -46,8 +46,6 @@ export function HoppleGame({
     const [latest, setLatest] = useState<string | null>(null);
     const [message, setMessage] = useState<string | null>(null);
     const [busy, setBusy] = useState(false);
-    const [focus, setFocus] = useState(-1);
-    const [open, setOpen] = useState(false);
     const inputRef = useRef<HTMLInputElement>(null);
     const router = useRouter();
 
@@ -102,7 +100,6 @@ export function HoppleGame({
         if (!text || busy || done) return;
         setBusy(true);
         setMessage(null);
-        setOpen(false);
         const r = await api<{ result: Guess; solved: boolean; stale?: boolean }>("/api/hopple", { body: { action: "guess", guess: text, day } });
         setBusy(false);
         inputRef.current?.focus();
@@ -162,64 +159,29 @@ export function HoppleGame({
                     )}
                 </div>
             ) : (
-                <form
-                    style={{ position: "relative" }}
-                    onSubmit={(e) => {
-                        e.preventDefault();
-                        void submit(focus >= 0 && suggestions[focus] ? suggestions[focus]!.name : input);
-                    }}
-                >
-                    <input
-                        ref={inputRef}
-                        className="input answer-input"
-                        type="text"
-                        placeholder="Type a Hopkins place, group or body"
-                        value={input}
-                        autoFocus
-                        autoComplete="off"
-                        spellCheck={false}
-                        onChange={(e) => {
-                            setInput(e.target.value);
-                            setOpen(true);
-                            setFocus(-1);
-                        }}
-                        onKeyDown={(e) => {
-                            if (e.key === "ArrowDown") {
-                                e.preventDefault();
-                                setFocus((f) => Math.min(suggestions.length - 1, f + 1));
-                            } else if (e.key === "ArrowUp") {
-                                e.preventDefault();
-                                setFocus((f) => Math.max(-1, f - 1));
-                            } else if (e.key === "Escape") setOpen(false);
-                        }}
-                        onBlur={() => setTimeout(() => setOpen(false), 150)}
-                        // Read-only while a guess is in flight: disabling would drop focus.
-                        readOnly={busy}
-                        aria-busy={busy}
-                    />
-                    {open && suggestions.length > 0 && (
-                        <div className="suggestions" role="listbox">
-                            {suggestions.map((s, i) => (
-                                <button
-                                    type="button"
-                                    key={s.name}
-                                    role="option"
-                                    aria-selected={i === focus}
-                                    onMouseDown={(e) => e.preventDefault()}
-                                    onClick={() => void submit(s.name)}
-                                >
-                                    <span>
-                                        {s.name}
-                                        {s.via && <small> · “{s.via}”</small>}
-                                    </span>
-                                    <small>{KIND_LABEL[s.kind] ?? s.kind}</small>
-                                </button>
-                            ))}
-                        </div>
-                    )}
-                </form>
+                <Combobox
+                    inputRef={inputRef}
+                    big
+                    autoFocus
+                    busy={busy}
+                    placeholder="Type a Hopkins place, group or body"
+                    value={input}
+                    onChange={setInput}
+                    onSubmit={(text) => void submit(text)}
+                    error={message}
+                    options={suggestions.map((s) => ({
+                        value: s.name,
+                        label: (
+                            <>
+                                {s.name}
+                                {s.via && <small> · “{s.via}”</small>}
+                            </>
+                        ),
+                        hint: KIND_LABEL[s.kind] ?? s.kind,
+                    }))}
+                />
             )}
-            {message && <p className="error" style={{ margin: 0 }}>{message}</p>}
+            {done && message && <p className="error" style={{ margin: 0 }}>{message}</p>}
 
             {latestGuess && !done && (
                 <GuessRow guess={latestGuess} total={total} latest />
@@ -242,7 +204,7 @@ export function HoppleGame({
                 )}
             </div>
 
-            <div className="stack" style={{ gap: 6 }}>
+            <div className="guess-list">
                 {sorted.map((g) => (
                     <GuessRow key={g.name} guess={g} total={total} latest={g.name === latest && done} />
                 ))}
@@ -253,7 +215,7 @@ export function HoppleGame({
 
 function GuessRow({ guess, total, latest }: { guess: Guess; total: number; latest?: boolean }) {
     return (
-        <div className={`guess-row ${latest ? "latest" : ""}`} style={{ marginTop: 0 }}>
+        <div className={`guess-row ${latest ? "latest" : ""}`}>
             <span className={`bar ${tone(guess.rank, total)}`} style={{ width: `${barWidth(guess.rank, total)}%` }} />
             <span>
                 {guess.name} {guess.hint && <small>(hint)</small>}

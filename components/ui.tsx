@@ -1,7 +1,9 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useId, useRef, useState, type ComponentProps, type ReactNode } from "react";
+import { useEffect, useId, useRef, useState, type ComponentProps, type ReactNode, type Ref } from "react";
+
+import { PendingBar } from "@/components/pending-bar";
 
 /**
  * The site's own controls: buttons, text fields, a dropdown, loading bars and
@@ -38,9 +40,15 @@ export function ButtonLink({
     variant,
     size,
     className,
+    children,
     ...rest
 }: ComponentProps<typeof Link> & { variant?: Variant; size?: Size }) {
-    return <Link {...rest} className={buttonClass(variant, size, className)} />;
+    return (
+        <Link {...rest} className={buttonClass(variant, size, className)}>
+            {children}
+            <PendingBar />
+        </Link>
+    );
 }
 
 export function TextField({
@@ -76,6 +84,125 @@ export function TextArea({ label, hint, className, id, ...rest }: ComponentProps
 }
 
 export type Option<V extends string | number> = { value: V; label: ReactNode; hint?: ReactNode };
+
+/**
+ * A text field with a suggestion menu under it, drawn like the site's
+ * dropdown. Arrows move through suggestions, Enter picks the highlighted one
+ * (or submits what was typed), Escape closes the menu. Submitting is up to
+ * the caller: `onSubmit` gets the typed text or the picked option's value.
+ */
+export function Combobox({
+    value,
+    onChange,
+    options,
+    onSubmit,
+    label,
+    hint,
+    error,
+    big,
+    busy,
+    placeholder,
+    autoFocus,
+    inputRef,
+    className,
+}: {
+    value: string;
+    onChange: (text: string) => void;
+    options: Option<string>[];
+    onSubmit: (text: string) => void;
+    label?: ReactNode;
+    hint?: ReactNode;
+    error?: ReactNode;
+    big?: boolean;
+    /** Read-only while the caller is working: disabling would drop focus. */
+    busy?: boolean;
+    placeholder?: string;
+    autoFocus?: boolean;
+    inputRef?: Ref<HTMLInputElement>;
+    className?: string;
+}) {
+    const [open, setOpen] = useState(false);
+    const [active, setActive] = useState(-1);
+    const fieldId = useId();
+    const listId = useId();
+    const showing = open && options.length > 0;
+
+    function pick(text: string) {
+        setOpen(false);
+        setActive(-1);
+        onSubmit(text);
+    }
+
+    function onKeyDown(e: React.KeyboardEvent<HTMLInputElement>) {
+        if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+            e.preventDefault();
+            if (!open) setOpen(true);
+            const step = e.key === "ArrowDown" ? 1 : -1;
+            setActive((a) => Math.max(-1, Math.min(options.length - 1, a + step)));
+        } else if (e.key === "Enter") {
+            e.preventDefault();
+            const option = showing && active >= 0 ? options[active] : undefined;
+            pick(option ? option.value : value);
+        } else if (e.key === "Escape") {
+            setOpen(false);
+            setActive(-1);
+        }
+    }
+
+    return (
+        <div className={["field", "combobox", error ? "has-error" : "", className].filter(Boolean).join(" ")}>
+            {label && <label htmlFor={fieldId}>{label}</label>}
+            <div className="combobox-box">
+                <input
+                    ref={inputRef}
+                    id={fieldId}
+                    type="text"
+                    role="combobox"
+                    aria-expanded={showing}
+                    aria-controls={listId}
+                    aria-autocomplete="list"
+                    aria-activedescendant={showing && active >= 0 ? `${listId}-${active}` : undefined}
+                    aria-busy={busy || undefined}
+                    className={`input ${big ? "input-big" : ""}`}
+                    value={value}
+                    placeholder={placeholder}
+                    autoFocus={autoFocus}
+                    autoComplete="off"
+                    autoCapitalize="off"
+                    spellCheck={false}
+                    readOnly={busy}
+                    onChange={(e) => {
+                        onChange(e.target.value);
+                        setOpen(true);
+                        setActive(-1);
+                    }}
+                    onFocus={() => setOpen(true)}
+                    onBlur={() => setOpen(false)}
+                    onKeyDown={onKeyDown}
+                />
+                {busy && <span className="btn-spinner combobox-spinner" aria-hidden />}
+                <ul id={listId} role="listbox" className={`select-menu ${showing ? "open" : ""}`} aria-hidden={!showing}>
+                    {options.map((o, i) => (
+                        <li
+                            key={o.value}
+                            id={`${listId}-${i}`}
+                            role="option"
+                            aria-selected={i === active}
+                            className={i === active ? "active" : ""}
+                            onPointerEnter={() => setActive(i)}
+                            onPointerDown={(e) => e.preventDefault()}
+                            onClick={() => pick(o.value)}
+                        >
+                            <span>{o.label}</span>
+                            {o.hint && <small>{o.hint}</small>}
+                        </li>
+                    ))}
+                </ul>
+            </div>
+            {error ? <p className="field-error">{error}</p> : hint ? <p className="field-hint">{hint}</p> : null}
+        </div>
+    );
+}
 
 /**
  * A dropdown that looks like the rest of the site. Keyboard: arrows move,
