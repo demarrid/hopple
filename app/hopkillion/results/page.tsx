@@ -6,6 +6,7 @@ import { addDays, dayNumber, formatDay, isDay, today } from "@/lib/day";
 import { diveReveal, diveState, leaderboard } from "@/lib/hopkillion/daily";
 import { ScoreHistogram } from "@/components/score-histogram";
 import { Leaderboard } from "../leaderboard";
+import { ButtonLink } from "@/components/ui";
 
 export const metadata: Metadata = { title: "Results · Hopkillion" };
 export const dynamic = "force-dynamic";
@@ -30,8 +31,8 @@ export default async function ResultsPage({ searchParams }: PageProps<"/hopkilli
                     <h1>{formatDay(day)}</h1>
                 </div>
                 <div className="row">
-                    <Link className="button secondary" href={`/hopkillion/results?day=${addDays(day, -1)}`}>← Previous day</Link>
-                    {!isToday && <Link className="button secondary" href={`/hopkillion/results?day=${addDays(day, 1)}`}>Next day →</Link>}
+                    <ButtonLink variant="secondary" href={`/hopkillion/results?day=${addDays(day, -1)}`}>← Previous day</ButtonLink>
+                    {!isToday && <ButtonLink variant="secondary" href={`/hopkillion/results?day=${addDays(day, 1)}`}>Next day →</ButtonLink>}
                 </div>
             </div>
             {mine && (
@@ -54,7 +55,7 @@ export default async function ResultsPage({ searchParams }: PageProps<"/hopkilli
                     {!showAnswers && (
                         <div className="card">
                             <p>Answers for today are revealed once you&apos;ve finished the dive.</p>
-                            <Link className="button" href="/hopkillion/dive">Dive in</Link>
+                            <ButtonLink href="/hopkillion/dive">Dive in</ButtonLink>
                         </div>
                     )}
                     {showAnswers && !reveal.length && <div className="card muted">No dive was played this day.</div>}

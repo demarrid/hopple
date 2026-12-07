@@ -5,6 +5,7 @@ import { currentUser } from "@/lib/auth";
 import { listCourses, listQuestions } from "@/lib/hopkillion/community";
 import { COMMUNITY_POOL_THRESHOLD } from "@/lib/hopkillion/rules";
 import { VoteButtons } from "./vote-buttons";
+import { ButtonLink, Select } from "@/components/ui";
 
 export const metadata: Metadata = { title: "Questions · Hopkillion" };
 export const dynamic = "force-dynamic";
@@ -37,22 +38,22 @@ export default async function QuestionsPage({ searchParams }: PageProps<"/hopkil
                         knowing the course well.
                     </p>
                 </div>
-                <Link className="button" href={user ? "/hopkillion/questions/new" : "/signin?next=/hopkillion/questions/new"}>
+                <ButtonLink href={user ? "/hopkillion/questions/new" : "/signin?next=/hopkillion/questions/new"}>
                     Write a question
-                </Link>
+                </ButtonLink>
             </div>
 
             <div className="card">
                 <form className="row" action="/hopkillion/questions">
-                    <select name="course" defaultValue={course} style={{ maxWidth: 320 }}>
-                        <option value="">All courses</option>
-                        {courses.map((c) => (
-                            <option key={c.id} value={c.id}>{c.name}</option>
-                        ))}
-                    </select>
+                    <Select
+                        name="course"
+                        value={course ?? ""}
+                        submitOnChange
+                        width={320}
+                        options={[{ value: "", label: "All courses" }, ...courses.map((c) => ({ value: c.id, label: c.name }))]}
+                    />
                     <input type="hidden" name="sort" value={sort} />
                     <input type="hidden" name="source" value={source} />
-                    <button className="secondary">Filter</button>
                     <span style={{ flex: 1 }} />
                     <Link href={href({ sort: "top" })} className={sort === "top" ? "pill" : ""}>Top</Link>
                     <Link href={href({ sort: "new" })} className={sort === "new" ? "pill" : ""}>New</Link>

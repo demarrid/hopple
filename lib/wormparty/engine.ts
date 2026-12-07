@@ -6,8 +6,8 @@ import { examplesFor, isWord, pickPrompt } from "@/lib/wormparty/dictionary";
  * Players take turns. Each turn shows a prompt -- a few letters -- and the
  * player whose turn it is must type a real word containing them that nobody
  * has used this game. A worm is burrowing toward whoever holds the turn: its
- * fuse is hidden, runs on across turns, and when it runs out the holder loses
- * a life. Last one standing wins. Use every letter of the bonus alphabet and
+ * fuse is hidden, starts afresh after every correct word, and when it runs out
+ * the holder loses a life. Last one standing wins. Use every letter of the bonus alphabet and
  * you grow a life back.
  *
  * Everything here is pure: (state, action, time) -> state. lib/wormparty/store.ts
@@ -22,12 +22,12 @@ export type Settings = {
     maxLives: number;
     /** Shortest time anybody gets when the worm is handed to them, in seconds. */
     minTurnSeconds: number;
-    /** A new worm's hidden fuse is drawn from this range, in seconds. */
+    /** Each turn's hidden fuse is drawn from this range, in seconds. */
     fuseMin: number;
     fuseMax: number;
 };
 
-export const DEFAULT_SETTINGS: Settings = { startLives: 2, maxLives: 3, minTurnSeconds: 5, fuseMin: 12, fuseMax: 28 };
+export const DEFAULT_SETTINGS: Settings = { startLives: 2, maxLives: 3, minTurnSeconds: 5, fuseMin: 10, fuseMax: 20 };
 
 export type Player = {
     id: string;
@@ -357,9 +357,9 @@ export function apply(
                 prompt: pickPrompt(state.wordsPlayed, random),
                 failures: 0,
                 startedAt: now,
-                wormBornAt: turn.wormBornAt ?? turn.startedAt,
-                // The worm keeps burrowing; it is only handed on.
-                fuseEndsAt: Math.max(turn.fuseEndsAt, now + state.settings.minTurnSeconds * 1000),
+                // A correct word resets the clock: the next player gets a fresh worm.
+                wormBornAt: now,
+                fuseEndsAt: Math.max(fuse(state, now, random), now + state.settings.minTurnSeconds * 1000),
                 typing: "",
                 rejected: null,
             };

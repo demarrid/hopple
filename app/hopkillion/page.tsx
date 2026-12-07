@@ -6,6 +6,7 @@ import { dayNumber, formatDay, today } from "@/lib/day";
 import { listCourses } from "@/lib/hopkillion/community";
 import { diveState, leaderboard } from "@/lib/hopkillion/daily";
 import { Leaderboard } from "./leaderboard";
+import { ButtonLink } from "@/components/ui";
 
 export const metadata: Metadata = { title: "Hopkillion" };
 export const dynamic = "force-dynamic";
@@ -35,9 +36,9 @@ export default async function HopkillionPage() {
                     ) : state.finished ? (
                         <>
                             <p>You&apos;ve done today&apos;s dive. New one at midnight Eastern.</p>
-                            <Link className="button" href={`/hopkillion/results?day=${day}`}>
+                            <ButtonLink href={`/hopkillion/results?day=${day}`}>
                                 See answers
-                            </Link>
+                            </ButtonLink>
                         </>
                     ) : (
                         <>
@@ -46,18 +47,18 @@ export default async function HopkillionPage() {
                                     ? `You're ${state.answered.length} of ${state.length} in.`
                                     : `${state.length} prompts drawn from the question pool.`}
                             </p>
-                            <Link className="button big" href="/hopkillion/dive">
+                            <ButtonLink size="lg" href="/hopkillion/dive">
                                 {state.answered.length ? "Continue" : "Dive in"}
-                            </Link>
+                            </ButtonLink>
                         </>
                     )}
                     <hr style={{ border: 0, borderTop: "1px solid var(--line)", width: "100%" }} />
                     <div className="row">
-                        <Link className="button secondary" href="/hopkillion/practice">Practice</Link>
-                        <Link className="button secondary" href="/hopkillion/questions">Community questions</Link>
-                        <Link className="button secondary" href={user ? "/hopkillion/questions/new" : "/signin?next=/hopkillion/questions/new"}>
+                        <ButtonLink variant="secondary" href="/hopkillion/practice">Practice</ButtonLink>
+                        <ButtonLink variant="secondary" href="/hopkillion/questions">Community questions</ButtonLink>
+                        <ButtonLink variant="secondary" href={user ? "/hopkillion/questions/new" : "/signin?next=/hopkillion/questions/new"}>
                             Write a question
-                        </Link>
+                        </ButtonLink>
                     </div>
                 </div>
                 <div className="card">

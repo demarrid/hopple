@@ -1,16 +1,18 @@
 "use client";
 
+import { useRouter } from "next/navigation";
 import { useState } from "react";
 
 import { api } from "@/lib/client";
 
 export function VoteButtons({ id, score, myVote, signedIn }: { id: string; score: number; myVote: number; signedIn: boolean }) {
+    const router = useRouter();
     const [state, setState] = useState({ score, myVote });
     const [busy, setBusy] = useState(false);
 
     async function cast(value: number) {
         if (!signedIn) {
-            window.location.href = `/signin?next=${encodeURIComponent(window.location.pathname + window.location.search)}`;
+            router.push(`/signin?next=${encodeURIComponent(window.location.pathname + window.location.search)}`);
             return;
         }
         const next = state.myVote === value ? 0 : value;

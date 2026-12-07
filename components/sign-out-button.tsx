@@ -1,15 +1,22 @@
 "use client";
 
+import { useRouter } from "next/navigation";
+
+import { Button } from "@/components/ui";
+
 export function SignOutButton() {
+    const router = useRouter();
     return (
-        <button
-            className="ghost"
+        <Button
+            variant="ghost"
+            size="sm"
             onClick={async () => {
                 await fetch("/api/auth/signout", { method: "POST" });
-                window.location.href = "/";
+                router.push("/");
+                router.refresh();
             }}
         >
             Sign out
-        </button>
+        </Button>
     );
 }

@@ -14,7 +14,7 @@ export default function Home() {
                     makes sense if you go here, and a word game to play with your floor.
                 </p>
             </section>
-            <div className="grid grid-3">
+            <div className="grid grid-3 reveal">
                 <Link href="/hopkillion" className="card game-card">
                     <div className="art" aria-hidden>
                         <span className="tile" style={{ background: "#0b3d91" }}>7</span>
@@ -39,7 +39,7 @@ export default function Home() {
                         One secret Hopkins building, group or body a day. Every guess tells you how close you are — by
                         rank. Gilman is near Gilman things. Mostly.
                     </p>
-                    <span className="pill">Daily · play signed out too</span>
+                    <span className="pill">Daily</span>
                 </Link>
                 <Link href="/wormparty" className="card game-card">
                     <div className="art" aria-hidden>
@@ -51,7 +51,7 @@ export default function Home() {
                         The early bird gets the worm. Type a word with the letters on screen and grab the worm before it
                         burrows, then it pops up for the next bird. Last one standing wins. Rooms have a four-letter code.
                     </p>
-                    <span className="pill">Multiplayer · no account needed</span>
+                    <span className="pill">Multiplayer</span>
                 </Link>
             </div>
         </div>

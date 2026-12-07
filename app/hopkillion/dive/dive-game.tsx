@@ -6,6 +6,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { ScoreHistogram } from "@/components/score-histogram";
 import { api } from "@/lib/client";
 import { sfx } from "@/lib/sfx";
+import { Button, ButtonLink, LoadingBar } from "@/components/ui";
 
 type Prompt = { position: number; prompt: string; course: string; courseCode: string; remainingMs: number };
 type Result = { position: number; typed: string; matched: string | null; points: number; percent: number; late: boolean; finished: boolean };
@@ -121,7 +122,7 @@ export function DiveGame() {
     const length = state?.length ?? 7;
 
     if (error && !state) return <p className="error">{error}</p>;
-    if (phase === "loading" || !state) return <p className="muted center">Loading today&apos;s dive…</p>;
+    if (phase === "loading" || !state) return <LoadingBar label="Loading today's dive…" />;
 
     if (!state.available) {
         return <p className="center muted">There are no questions in the pool yet. Write some!</p>;
@@ -131,9 +132,9 @@ export function DiveGame() {
         return (
             <div className="center stack">
                 <p>The daily dive counts toward a leaderboard, so it needs your Hopkins sign-in. One code, then you stay signed in.</p>
-                <Link className="button big" href="/signin?next=/hopkillion/dive">
+                <ButtonLink size="lg" href="/signin?next=/hopkillion/dive">
                     Sign in to dive
-                </Link>
+                </ButtonLink>
                 <p>
                     <Link href="/hopkillion/practice">Or practice without signing in →</Link>
                 </p>
@@ -167,9 +168,9 @@ export function DiveGame() {
                     runs even if you leave.
                 </p>
                 <div>
-                    <button className="big" onClick={next}>
+                    <Button size="lg" onClick={next}>
                         {results.length ? `Continue (${results.length}/${length})` : "Start today's dive"}
-                    </button>
+                    </Button>
                 </div>
                 {error && <p className="error">{error}</p>}
             </div>
@@ -196,7 +197,7 @@ export function DiveGame() {
                 >
                     <input
                         key={shake}
-                        className={`answer-input ${shake ? "shake miss" : ""}`}
+                        className={`input answer-input ${shake ? "shake miss" : ""}`}
                         type="text"
                         autoFocus
                         autoComplete="off"
@@ -211,9 +212,9 @@ export function DiveGame() {
                         <div style={{ width: `${fraction * 100}%` }} />
                     </div>
                     <p className="miss-hint" aria-live="polite">{miss}</p>
-                    <button className="big" disabled={!answer.trim()}>
+                    <Button size="lg" type="submit" disabled={!answer.trim()}>
                         Lock it in
-                    </button>
+                    </Button>
                 </form>
                 {error && <p className="error">{error}</p>}
             </div>
@@ -248,13 +249,13 @@ export function DiveGame() {
                 <p className="depth">Running total: {total.toLocaleString()} pts · press Enter</p>
                 <div>
                     {last.finished ? (
-                        <button className="big" onClick={() => setPhase("done")} autoFocus>
+                        <Button size="lg" onClick={() => setPhase("done")} autoFocus>
                             See how you did
-                        </button>
+                        </Button>
                     ) : (
-                        <button className="big" onClick={next} autoFocus>
+                        <Button size="lg" onClick={next} autoFocus>
                             Next prompt
-                        </button>
+                        </Button>
                     )}
                 </div>
                 {error && <p className="error">{error}</p>}
@@ -267,18 +268,18 @@ export function DiveGame() {
             {pips}
             <p className="prompt">Dive complete.</p>
             <div className="points">{(spread?.mine ?? total).toLocaleString()} pts</div>
-            {spread ? <ScoreHistogram scores={spread.scores} mine={spread.mine} /> : <p className="muted">Loading today&apos;s divers…</p>}
+            {spread ? <ScoreHistogram scores={spread.scores} mine={spread.mine} /> : <LoadingBar label="Counting today's divers…" />}
             <p className="muted">
                 Scores are provisional: they&apos;re recomputed from everyone&apos;s answers, so a rare answer stays rare only if it
                 stays rare. Check back tonight.
             </p>
             <div className="row" style={{ justifyContent: "center" }}>
-                <Link className="button big" href={`/hopkillion/results?day=${state.day}`}>
+                <ButtonLink size="lg" href={`/hopkillion/results?day=${state.day}`}>
                     Answers &amp; leaderboard
-                </Link>
-                <Link className="button big secondary" href="/hopkillion/practice">
+                </ButtonLink>
+                <ButtonLink variant="secondary" size="lg" href="/hopkillion/practice">
                     Practice more
-                </Link>
+                </ButtonLink>
             </div>
         </div>
     );

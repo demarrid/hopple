@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 
+import { Button, ConfirmButton, LoadingBar } from "@/components/ui";
 import { api } from "@/lib/client";
 
 type Guess = { name: string; rank: number; kind: string; hint?: boolean };
@@ -104,6 +105,7 @@ export function HoppleGame({
         setOpen(false);
         const r = await api<{ result: Guess; solved: boolean; stale?: boolean }>("/api/hopple", { body: { action: "guess", guess: text, day } });
         setBusy(false);
+        inputRef.current?.focus();
         if (r.error) {
             setMessage(r.error);
             return;
@@ -133,12 +135,11 @@ export function HoppleGame({
     }
 
     async function giveUp() {
-        if (!confirm("Give up and see the answer?")) return;
         const r = await api<{ answer: Answer }>("/api/hopple", { body: { action: "giveup", day } });
         if (r.answer) setSaved((s) => ({ ...s, gaveUp: !s.solved, answer: r.answer }));
     }
 
-    if (!loaded) return <div className="card muted">Loading…</div>;
+    if (!loaded) return <div className="card"><LoadingBar label="Loading today's puzzle…" /></div>;
 
     const latestGuess = saved.guesses.find((g) => g.name === latest);
 
@@ -170,7 +171,7 @@ export function HoppleGame({
                 >
                     <input
                         ref={inputRef}
-                        className="answer-input"
+                        className="input answer-input"
                         type="text"
                         placeholder="Type a Hopkins place, group or body"
                         value={input}
@@ -192,7 +193,9 @@ export function HoppleGame({
                             } else if (e.key === "Escape") setOpen(false);
                         }}
                         onBlur={() => setTimeout(() => setOpen(false), 150)}
-                        disabled={busy}
+                        // Read-only while a guess is in flight: disabling would drop focus.
+                        readOnly={busy}
+                        aria-busy={busy}
                     />
                     {open && suggestions.length > 0 && (
                         <div className="suggestions" role="listbox">
@@ -229,8 +232,12 @@ export function HoppleGame({
                 </span>
                 {!done && (
                     <div className="row">
-                        <button className="secondary" onClick={hint}>Hint</button>
-                        <button className="ghost" onClick={giveUp}>Give up</button>
+                        <Button variant="secondary" size="sm" onClick={hint}>
+                            Hint
+                        </Button>
+                        <ConfirmButton size="sm" question="See the answer?" confirmLabel="Give up" cancelLabel="Keep going" onConfirm={giveUp}>
+                            Give up
+                        </ConfirmButton>
                     </div>
                 )}
             </div>

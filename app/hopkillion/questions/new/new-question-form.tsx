@@ -1,10 +1,13 @@
 "use client";
 
+import { useRouter } from "next/navigation";
 import { useState } from "react";
 
+import { Button, Select, TextArea, TextField } from "@/components/ui";
 import { api } from "@/lib/client";
 
 export function NewQuestionForm({ courses }: { courses: { id: string; name: string; code: string }[] }) {
+    const router = useRouter();
     const [courseId, setCourseId] = useState(courses[0]?.id ?? "__new");
     const [newCourseName, setNewCourseName] = useState("");
     const [newCourseCode, setNewCourseCode] = useState("");
@@ -27,57 +30,48 @@ export function NewQuestionForm({ courses }: { courses: { id: string; name: stri
                 answers,
             },
         });
-        setBusy(false);
-        if (!r.ok) return setError(r.error ?? "Could not save.");
-        window.location.href = `/hopkillion/questions/${r.id}`;
+        if (!r.ok) {
+            setBusy(false);
+            return setError(r.error ?? "Could not save.");
+        }
+        router.push(`/hopkillion/questions/${r.id}`);
     }
 
     return (
         <form className="card stack" onSubmit={submit}>
-            <div className="field">
-                <label htmlFor="course">Course</label>
-                <select id="course" value={courseId} onChange={(e) => setCourseId(e.target.value)}>
-                    {courses.map((c) => (
-                        <option key={c.id} value={c.id}>
-                            {c.name} {c.code ? `(${c.code})` : ""}
-                        </option>
-                    ))}
-                    <option value="__new">A course that isn&apos;t listed…</option>
-                </select>
-            </div>
+            <Select
+                label="Course"
+                value={courseId}
+                onChange={setCourseId}
+                options={[
+                    ...courses.map((c) => ({ value: c.id, label: c.name, hint: c.code || undefined })),
+                    { value: "__new", label: "A course that isn't listed…" },
+                ]}
+            />
             {courseId === "__new" && (
                 <div className="row" style={{ alignItems: "flex-start" }}>
-                    <div style={{ flex: 2, minWidth: 200 }}>
-                        <label htmlFor="cname">Course name</label>
-                        <input id="cname" type="text" value={newCourseName} onChange={(e) => setNewCourseName(e.target.value)} placeholder="Introduction to Psychology" />
-                    </div>
-                    <div style={{ flex: 1, minWidth: 140 }}>
-                        <label htmlFor="ccode">Code (optional)</label>
-                        <input id="ccode" type="text" value={newCourseCode} onChange={(e) => setNewCourseCode(e.target.value)} placeholder="AS.200.101" />
-                    </div>
+                    <TextField
+                        label="Course name"
+                        value={newCourseName}
+                        onChange={(e) => setNewCourseName(e.target.value)}
+                        placeholder="Introduction to Psychology"
+                        className="grow-2"
+                    />
+                    <TextField label="Code (optional)" value={newCourseCode} onChange={(e) => setNewCourseCode(e.target.value)} placeholder="AS.200.101" className="grow-1" />
                 </div>
             )}
-            <div className="field">
-                <label htmlFor="prompt">Prompt</label>
-                <input id="prompt" type="text" value={prompt} onChange={(e) => setPrompt(e.target.value)} maxLength={160} />
-            </div>
-            <div className="field">
-                <label htmlFor="answers">Accepted answers — one per line ({count})</label>
-                <textarea
-                    id="answers"
-                    value={answers}
-                    onChange={(e) => setAnswers(e.target.value)}
-                    placeholder={"Quicksort; quick sort\nMerge sort; mergesort\nHeapsort; heap sort\n…"}
-                />
-                <small>
-                    Put other accepted spellings after semicolons on the same line. Capitalisation, punctuation and small
-                    typos are forgiven automatically.
-                </small>
-            </div>
+            <TextField label="Prompt" value={prompt} onChange={(e) => setPrompt(e.target.value)} maxLength={160} />
+            <TextArea
+                label={`Accepted answers — one per line (${count})`}
+                value={answers}
+                onChange={(e) => setAnswers(e.target.value)}
+                placeholder={"Quicksort; quick sort\nMerge sort; mergesort\nHeapsort; heap sort\n…"}
+                hint="Put other accepted spellings after semicolons on the same line. Capitalisation, punctuation and small typos are forgiven automatically."
+            />
             {error && <p className="error">{error}</p>}
-            <button className="big" disabled={busy}>
-                {busy ? "Saving…" : "Submit question"}
-            </button>
+            <Button type="submit" size="lg" loading={busy}>
+                Submit question
+            </Button>
         </form>
     );
 }

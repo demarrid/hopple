@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
 
+import { Button, LoadingBar, Select } from "@/components/ui";
 import { api } from "@/lib/client";
 import { sfx } from "@/lib/sfx";
 
@@ -109,14 +110,12 @@ export function Practice({ courses, initialCourse }: { courses: { id: string; na
     return (
         <div className="card stack">
             <div className="spread">
-                <select value={course} onChange={(e) => setCourse(e.target.value)} style={{ maxWidth: 360 }}>
-                    <option value="">All courses</option>
-                    {courses.map((c) => (
-                        <option key={c.id} value={c.id}>
-                            {c.name} {c.code ? `(${c.code})` : ""}
-                        </option>
-                    ))}
-                </select>
+                <Select
+                    value={course}
+                    onChange={setCourse}
+                    width={360}
+                    options={[{ value: "", label: "All courses" }, ...courses.map((c) => ({ value: c.id, label: c.name, hint: c.code || undefined }))]}
+                />
                 <span className="depth">
                     {total.count} answered · {total.points.toLocaleString()} pts
                 </span>
@@ -128,8 +127,10 @@ export function Practice({ courses, initialCourse }: { courses: { id: string; na
                 </p>
             )}
 
+            {!question && !empty && <LoadingBar label="Finding a prompt…" />}
+
             {question && (
-                <div className="dive">
+                <div className="dive descend-in" key={question.id}>
                     <div className="spread">
                         <span className="pill">{question.courseCode || question.courseName}</span>
                         {!reveal && <span className="depth">{Math.ceil(remaining / 1000)}s</span>}
@@ -145,7 +146,7 @@ export function Practice({ courses, initialCourse }: { courses: { id: string; na
                         >
                             <input
                                 key={shake}
-                                className={`answer-input ${shake ? "shake miss" : ""}`}
+                                className={`input answer-input ${shake ? "shake miss" : ""}`}
                                 type="text"
                                 autoFocus
                                 autoComplete="off"
@@ -158,7 +159,9 @@ export function Practice({ courses, initialCourse }: { courses: { id: string; na
                                 <div style={{ width: `${(remaining / (SECONDS * 1000)) * 100}%` }} />
                             </div>
                             <p className="miss-hint" aria-live="polite">{miss}</p>
-                            <button className="big" disabled={!answer.trim()}>Lock it in</button>
+                            <Button type="submit" size="lg" disabled={!answer.trim()}>
+                                Lock it in
+                            </Button>
                         </form>
                     ) : (
                         <div className="stack" style={{ textAlign: "left" }}>
@@ -185,9 +188,9 @@ export function Practice({ courses, initialCourse }: { courses: { id: string; na
                                     ))}
                                 </div>
                             </details>
-                            <button className="big" autoFocus onClick={() => load(course, seen)}>
+                            <Button size="lg" autoFocus onClick={() => load(course, seen)}>
                                 Next prompt
-                            </button>
+                            </Button>
                         </div>
                     )}
                 </div>

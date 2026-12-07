@@ -116,7 +116,7 @@ test("a two-player game: words pass the worm, fuses take lives, last one wins", 
     s = apply(s, "a", { type: "start" }, t, random).state;
     assert.equal(s.status, "playing");
 
-    // A valid word passes the turn and keeps the fuse.
+    // A valid word passes the turn and lights a fresh fuse.
     const holder = s.turn!.playerId;
     const other = holder === "a" ? "b" : "a";
     const prompt = s.turn!.prompt;
@@ -130,7 +130,9 @@ test("a two-player game: words pass the worm, fuses take lives, last one wins", 
     assert.equal(played.error, undefined, `submit ${word} for ${prompt}`);
     s = played.state;
     assert.equal(s.turn!.playerId, other);
-    assert.ok(s.turn!.fuseEndsAt >= fuseBefore);
+    assert.ok(fuseBefore > 0);
+    assert.equal(s.turn!.wormBornAt, t);
+    assert.ok(s.turn!.fuseEndsAt >= t + s.settings.fuseMin * 1000);
     // The same word can't be used again.
     const again = apply(s, other, { type: "submit", word }, t, random);
     assert.ok(again.error);

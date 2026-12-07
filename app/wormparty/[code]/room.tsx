@@ -6,6 +6,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { api } from "@/lib/client";
 import { sfx } from "@/lib/sfx";
 import type { RoomView } from "@/lib/wormparty/engine";
+import { Button, ButtonLink, LoadingBar, Select, TextField } from "@/components/ui";
 
 type View = RoomView & { suggestedName?: string | null; error?: string | null };
 
@@ -136,7 +137,11 @@ export function Room({ code }: { code: string }) {
             });
         };
         window.addEventListener("pagehide", leave);
-        return () => window.removeEventListener("pagehide", leave);
+        return () => {
+            window.removeEventListener("pagehide", leave);
+            // Navigating away inside the site unmounts the room without a pagehide.
+            leave();
+        };
     }, [code]);
 
     const stageRef = useRef<HTMLDivElement>(null);
@@ -187,11 +192,11 @@ export function Room({ code }: { code: string }) {
             <div className="narrow card center stack">
                 <h2>No room called {code}</h2>
                 <p className="muted">It may have ended. Rooms are cleared after a few idle hours.</p>
-                <Link className="button" href="/wormparty">Back to Wormparty</Link>
+                <ButtonLink href="/wormparty">Back to Wormparty</ButtonLink>
             </div>
         );
     }
-    if (!view) return <p className="center muted">Finding room {code}…</p>;
+    if (!view) return <LoadingBar label={`Finding room ${code}…`} />;
 
     const isHost = view.hostId === view.you;
     const holder = view.players.find((p) => p.id === view.turn?.playerId);
@@ -206,21 +211,23 @@ export function Room({ code }: { code: string }) {
                 <div className="row">
                     <Link href="/wormparty">Wormparty</Link>
                     <span className="code-badge">{code}</span>
-                    <button
-                        className="ghost"
+                    <Button
+                        variant="ghost"
+                        size="sm"
                         onClick={() => navigator.clipboard?.writeText(window.location.href).then(() => setFlash("Link copied."))}
                     >
                         Copy invite link
-                    </button>
+                    </Button>
                 </div>
                 <span className="muted">{view.players.length} in room · {view.wordsPlayed} words</span>
             </div>
 
             {!me && (
-                <form className="card row" onSubmit={join}>
-                    <label htmlFor="name" style={{ margin: 0 }}>Your name</label>
-                    <input id="name" type="text" maxLength={20} value={name} onChange={(e) => setName(e.target.value)} style={{ maxWidth: 260 }} autoFocus />
-                    <button disabled={!name.trim()}>{view.status === "playing" ? "Join (next game)" : "Join"}</button>
+                <form className="card row join-form" onSubmit={join}>
+                    <TextField id="name" aria-label="Your name" placeholder="Your name" maxLength={20} value={name} onChange={(e) => setName(e.target.value)} autoFocus />
+                    <Button type="submit" disabled={!name.trim()}>
+                        {view.status === "playing" ? "Join (next game)" : "Join"}
+                    </Button>
                 </form>
             )}
 
@@ -260,9 +267,9 @@ export function Room({ code }: { code: string }) {
                                         {view.players.length < 2 ? "Waiting for players — share the code." : `${view.players.length} players ready.`}
                                     </p>
                                     {isHost ? (
-                                        <button className="big" onClick={() => send({ type: "start" })} disabled={!me}>
+                                        <Button size="lg" onClick={() => send({ type: "start" })} disabled={!me}>
                                             {view.players.length === 1 ? "Start solo" : "Start game"}
-                                        </button>
+                                        </Button>
                                     ) : (
                                         <p className="muted">The host (★) starts the game.</p>
                                     )}
@@ -290,7 +297,7 @@ export function Room({ code }: { code: string }) {
                                             : `${view.players.find((p) => p.id === view.winnerId)?.name ?? "Nobody"} wins!`}
                                     </h2>
                                     {isHost ? (
-                                        <button className="big" onClick={() => send({ type: "again" })}>Play again</button>
+                                        <Button size="lg" onClick={() => send({ type: "again" })}>Play again</Button>
                                     ) : (
                                         <p className="muted">Waiting for the host to start another round.</p>
                                     )}
@@ -304,7 +311,7 @@ export function Room({ code }: { code: string }) {
                             <input
                                 key={shake}
                                 ref={inputRef}
-                                className={`answer-input ${shake ? "shake" : ""}`}
+                                className={`input answer-input ${shake ? "shake" : ""}`}
                                 type="text"
                                 autoComplete="off"
                                 autoCapitalize="off"
@@ -359,7 +366,10 @@ function wormAge(view: View, serverNow: number): number | null {
     return Math.min(1, (serverNow - born) / (view.settings.fuseMax * 1000));
 }
 
-/** An arrow from the middle of the ring to whoever holds the worm; it swings round as the turn passes. */
+/**
+ * A small arrow that orbits the worm and points at whoever holds it, sitting
+ * in the gap between the two. It glides round (eased) as the turn passes.
+ */
 function TurnArrow({ index, count, stage }: { index: number; count: number; stage: { w: number; h: number } }) {
     const a = (index / Math.max(1, count)) * Math.PI * 2 - Math.PI / 2;
     // Seats sit at 40% of the stage's width and height from the middle.
@@ -370,9 +380,12 @@ function TurnArrow({ index, count, stage }: { index: number; count: number; stag
     // Always turn the short way round, keeping a running angle so it never spins back through 360.
     if (angle.current === null) angle.current = target;
     else angle.current += ((((target - angle.current) % 360) + 540) % 360) - 180;
-    const length = Math.max(40, Math.hypot(dx, dy) - 34);
+    // Halfway out: clear of the worm and the letters, short of the player's name.
+    const radius = Math.max(70, Math.min(130, Math.hypot(dx, dy) * 0.55));
     return (
-        <div className="turn-arrow" style={{ width: length, transform: `rotate(${angle.current}deg)` }} aria-hidden />
+        <div className="turn-arrow" style={{ transform: `rotate(${angle.current}deg)` }} aria-hidden>
+            <span style={{ transform: `translateX(${radius}px)` }} />
+        </div>
     );
 }
 
@@ -408,39 +421,40 @@ function describe(e: View["log"][number], view: View) {
     }
 }
 
+const SPEEDS = [
+    { value: "15-30", label: "Lazy", hint: "15–30s" },
+    { value: "10-20", label: "Normal", hint: "10–20s" },
+    { value: "6-12", label: "Hungry", hint: "6–12s" },
+];
+
 function Settings({ view, send }: { view: View; send: (a: Record<string, unknown>) => Promise<unknown> }) {
     const s = view.settings;
     const set = (patch: Record<string, number>) => send({ type: "settings", settings: { ...s, ...patch } });
     return (
         <div className="card stack">
             <h3>Room settings</h3>
-            <div className="row">
-                <label style={{ margin: 0, flex: 1 }}>Starting lives</label>
-                <select value={s.startLives} onChange={(e) => set({ startLives: Number(e.target.value) })} style={{ width: 90 }}>
-                    {[1, 2, 3, 4, 5].map((n) => <option key={n}>{n}</option>)}
-                </select>
+            <div className="row setting">
+                <span>Starting lives</span>
+                <Select value={s.startLives} onChange={(v) => set({ startLives: v })} width={96} options={[1, 2, 3, 4, 5].map((n) => ({ value: n, label: String(n) }))} />
             </div>
-            <div className="row">
-                <label style={{ margin: 0, flex: 1 }}>Max lives</label>
-                <select value={s.maxLives} onChange={(e) => set({ maxLives: Number(e.target.value) })} style={{ width: 90 }}>
-                    {[1, 2, 3, 4, 5, 6].map((n) => <option key={n}>{n}</option>)}
-                </select>
+            <div className="row setting">
+                <span>Max lives</span>
+                <Select value={s.maxLives} onChange={(v) => set({ maxLives: v })} width={96} options={[1, 2, 3, 4, 5, 6].map((n) => ({ value: n, label: String(n) }))} />
             </div>
-            <div className="row">
-                <label style={{ margin: 0, flex: 1 }}>Worm speed</label>
-                <select
+            <div className="row setting">
+                <span>Worm speed</span>
+                <Select
                     value={`${s.fuseMin}-${s.fuseMax}`}
-                    onChange={(e) => {
-                        const [fuseMin, fuseMax] = e.target.value.split("-").map(Number);
+                    onChange={(v) => {
+                        const [fuseMin, fuseMax] = v.split("-").map(Number);
                         void set({ fuseMin: fuseMin!, fuseMax: fuseMax! });
                     }}
-                    style={{ width: 140 }}
-                >
-                    <option value="20-40">Lazy</option>
-                    <option value="12-28">Normal</option>
-                    <option value="7-16">Hungry</option>
-                    {!["20-40", "12-28", "7-16"].includes(`${s.fuseMin}-${s.fuseMax}`) && <option value={`${s.fuseMin}-${s.fuseMax}`}>Custom</option>}
-                </select>
+                    width={150}
+                    options={[
+                        ...SPEEDS,
+                        ...(SPEEDS.some((o) => o.value === `${s.fuseMin}-${s.fuseMax}`) ? [] : [{ value: `${s.fuseMin}-${s.fuseMax}`, label: "Custom" }]),
+                    ]}
+                />
             </div>
         </div>
     );

@@ -1,10 +1,13 @@
 "use client";
 
+import { useRouter } from "next/navigation";
 import { useState } from "react";
 
+import { Button } from "@/components/ui";
 import { api } from "@/lib/client";
 
 export function Lobby() {
+    const router = useRouter();
     const [code, setCode] = useState("");
     const [error, setError] = useState<string | null>(null);
     const [busy, setBusy] = useState(false);
@@ -12,40 +15,45 @@ export function Lobby() {
     async function create() {
         setBusy(true);
         const r = await api<{ code: string }>("/api/wormparty/rooms", { body: {} });
-        setBusy(false);
-        if (r.error) return setError(r.error);
-        window.location.href = `/wormparty/${r.code}`;
+        if (r.error) {
+            setBusy(false);
+            return setError(r.error);
+        }
+        router.push(`/wormparty/${r.code}`);
     }
 
     return (
-        <div className="grid grid-2">
+        <div className="grid grid-2 reveal">
             <div className="card stack center">
                 <h2>Start a room</h2>
                 <p className="muted">You&apos;ll get a code to share. Start alone to practise against the worm.</p>
-                <button className="big" onClick={create} disabled={busy}>
-                    {busy ? "Digging…" : "New room"}
-                </button>
+                <Button size="lg" onClick={create} loading={busy}>
+                    New room
+                </Button>
             </div>
             <form
                 className="card stack center"
                 onSubmit={(e) => {
                     e.preventDefault();
                     const c = code.trim().toUpperCase();
-                    if (/^[A-Z]{4}$/.test(c)) window.location.href = `/wormparty/${c}`;
+                    if (/^[A-Z]{4}$/.test(c)) router.push(`/wormparty/${c}`);
                     else setError("Room codes are four letters.");
                 }}
             >
                 <h2>Join a room</h2>
                 <input
                     type="text"
-                    className="answer-input"
+                    className="input answer-input"
                     placeholder="CODE"
+                    aria-label="Room code"
                     maxLength={4}
                     value={code}
                     onChange={(e) => setCode(e.target.value.toUpperCase())}
-                    style={{ letterSpacing: "0.3em", textTransform: "uppercase" }}
+                    style={{ letterSpacing: "0.3em" }}
                 />
-                <button className="big secondary">Join</button>
+                <Button type="submit" size="lg" variant="secondary">
+                    Join
+                </Button>
             </form>
             {error && <p className="error">{error}</p>}
         </div>

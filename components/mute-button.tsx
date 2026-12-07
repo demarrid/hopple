@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 
+import { Button } from "@/components/ui";
 import { isMuted, onMuteChange, setMuted, unlockAudio } from "@/lib/sfx";
 
 export function MuteButton() {
@@ -20,13 +21,15 @@ export function MuteButton() {
         };
     }, []);
     return (
-        <button
-            className="ghost mute"
+        <Button
+            variant="ghost"
+            size="sm"
+            className="mute"
             onClick={() => setMuted(!muted)}
             aria-label={muted ? "Turn sound on" : "Turn sound off"}
             title={muted ? "Sound off" : "Sound on"}
         >
             {muted ? "🔇" : "🔊"}
-        </button>
+        </Button>
     );
 }

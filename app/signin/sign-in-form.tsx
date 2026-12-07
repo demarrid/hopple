@@ -1,10 +1,13 @@
 "use client";
 
+import { useRouter } from "next/navigation";
 import { useState } from "react";
 
+import { Button, TextField } from "@/components/ui";
 import { api } from "@/lib/client";
 
 export function SignInForm({ next }: { next: string }) {
+    const router = useRouter();
     const [step, setStep] = useState<"email" | "code">("email");
     const [email, setEmail] = useState("");
     const [code, setCode] = useState("");
@@ -28,20 +31,31 @@ export function SignInForm({ next }: { next: string }) {
         setBusy(true);
         setError(null);
         const result = await api<{ ok: boolean; isNew?: boolean }>("/api/auth/verify", { body: { email, code } });
-        setBusy(false);
-        if (!result.ok) return setError(result.error ?? "Something went wrong.");
-        window.location.href = result.isNew ? `/account?welcome=1&next=${encodeURIComponent(next)}` : next;
+        if (!result.ok) {
+            setBusy(false);
+            return setError(result.error ?? "Something went wrong.");
+        }
+        router.push(result.isNew ? `/account?welcome=1&next=${encodeURIComponent(next)}` : next);
+        router.refresh();
     }
 
     if (step === "email") {
         return (
             <form onSubmit={requestCode} className="stack">
-                <div className="field">
-                    <label htmlFor="email">Hopkins email</label>
-                    <input id="email" type="email" autoComplete="email" placeholder="jhed1@jh.edu" value={email} onChange={(e) => setEmail(e.target.value)} required autoFocus />
-                </div>
-                {error && <p className="error">{error}</p>}
-                <button disabled={busy || !email}>{busy ? "Sending…" : "Email me a code"}</button>
+                <TextField
+                    label="Hopkins email"
+                    type="email"
+                    autoComplete="email"
+                    placeholder="jhed1@jh.edu"
+                    value={email}
+                    onChange={(e) => setEmail(e.target.value)}
+                    required
+                    autoFocus
+                    error={error}
+                />
+                <Button type="submit" loading={busy} disabled={!email}>
+                    Email me a code
+                </Button>
             </form>
         );
     }
@@ -50,29 +64,25 @@ export function SignInForm({ next }: { next: string }) {
         <form onSubmit={verify} className="stack">
             <p>
                 Sent a code to <strong>{email}</strong>. It&apos;s good for 15 minutes.{" "}
-                <button type="button" className="link" onClick={() => setStep("email")}>
+                <Button variant="link" onClick={() => setStep("email")}>
                     Use a different address
-                </button>
+                </Button>
             </p>
-            {devCode && (
-                <p className="pill gold">Development: email isn&apos;t configured, so here&apos;s the code: {devCode}</p>
-            )}
-            <div className="field">
-                <label htmlFor="code">Six-digit code</label>
-                <input
-                    id="code"
-                    type="text"
-                    inputMode="numeric"
-                    autoComplete="one-time-code"
-                    maxLength={7}
-                    value={code}
-                    onChange={(e) => setCode(e.target.value)}
-                    className="answer-input"
-                    autoFocus
-                />
-            </div>
-            {error && <p className="error">{error}</p>}
-            <button disabled={busy || code.replace(/\D/g, "").length !== 6}>{busy ? "Checking…" : "Sign in"}</button>
+            {devCode && <p className="pill gold">Development: email isn&apos;t configured, so here&apos;s the code: {devCode}</p>}
+            <TextField
+                label="Six-digit code"
+                inputMode="numeric"
+                autoComplete="one-time-code"
+                maxLength={7}
+                value={code}
+                onChange={(e) => setCode(e.target.value)}
+                big
+                autoFocus
+                error={error}
+            />
+            <Button type="submit" loading={busy} disabled={code.replace(/\D/g, "").length !== 6}>
+                Sign in
+            </Button>
         </form>
     );
 }
