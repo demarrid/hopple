@@ -16,7 +16,7 @@ const display = Source_Serif_4({ subsets: ["latin"], variable: "--font-display" 
 
 export const metadata: Metadata = {
     title: { default: "hopple", template: "%s · hopple" },
-    description: "Daily games for Hopkins: hopkillion, hopple and wormparty.",
+    description: "Daily games for Hopkins: hopple, hopkillion and wormparty.",
 };
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {

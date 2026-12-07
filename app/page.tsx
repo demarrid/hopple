@@ -10,24 +10,11 @@ export default function Home() {
                 <div className="eyebrow">{formatDay(day)}</div>
                 <h1>Games for Hopkins.</h1>
                 <p>
-                    A daily trivia dive through the courses you&apos;ve actually taken, a guess-the-place puzzle that only
-                    makes sense if you go here, and a word game to play with your floor.
+                    A daily guess-the-place puzzle that only makes sense if you go here, a trivia dive through the
+                    courses you&apos;ve actually taken, and a word game to play with your floor.
                 </p>
             </section>
             <div className="grid grid-3 reveal">
-                <Link href="/hopkillion" className="card game-card">
-                    <div className="art" aria-hidden>
-                        <span className="tile" style={{ background: "#0b3d91" }}>7</span>
-                        <span className="tile" style={{ background: "#68ace5" }}>×</span>
-                        <span className="tile" style={{ background: "#f1c400", color: "#3d2f00" }}>25</span>
-                    </div>
-                    <h2>Hopkillion</h2>
-                    <p className="muted">
-                        Seven course prompts, 25 seconds each. Name something right — and the fewer people who said it,
-                        the more it&apos;s worth. Daily leaderboard; questions written and voted on by students.
-                    </p>
-                    <span className="pill">Daily · sign in to rank</span>
-                </Link>
                 <Link href="/hopple" className="card game-card">
                     <div className="art" aria-hidden>
                         <span className="tile hot">1</span>
@@ -40,6 +27,19 @@ export default function Home() {
                         rank. Gilman is near Gilman things. Mostly.
                     </p>
                     <span className="pill">Daily</span>
+                </Link>
+                <Link href="/hopkillion" className="card game-card">
+                    <div className="art" aria-hidden>
+                        <span className="tile" style={{ background: "#0b3d91" }}>7</span>
+                        <span className="tile" style={{ background: "#68ace5" }}>×</span>
+                        <span className="tile" style={{ background: "#f1c400", color: "#3d2f00" }}>25</span>
+                    </div>
+                    <h2>Hopkillion</h2>
+                    <p className="muted">
+                        Seven course prompts, 25 seconds each. Name something right — and the fewer people who said it,
+                        the more it&apos;s worth. Daily leaderboard; questions written and voted on by students.
+                    </p>
+                    <span className="pill">Daily · sign in to rank</span>
                 </Link>
                 <Link href="/wormparty" className="card game-card">
                     <div className="art" aria-hidden>

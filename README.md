@@ -2,8 +2,8 @@
 
 Daily games for Hopkins.
 
-- **Hopkillion**: a Krillion-style daily dive. You get seven course prompts with 25 seconds each, and a correct answer scores more the fewer of today's divers gave it. There is a daily leaderboard. Students write questions and vote on them; a community question joins the daily pool at +3.
 - **Hopple**: Contexto for Hopkins. There is one secret building, place, group or body per day, and each guess is ranked by how close it is.
+- **Hopkillion**: a Krillion-style daily dive. You get seven course prompts with 25 seconds each, and a correct answer scores more the fewer of today's divers gave it. There is a daily leaderboard. Students write questions and vote on them; a community question joins the daily pool at +3.
 - **Wormparty**: a word-bomb party game with a worm. Rooms use four-letter codes, and you can play as a guest.
 
 Sign-in uses a jh.edu address and a six-digit code sent through Resend. There are no passwords. A session lasts until you sign out. Only a keyed HMAC of your email is stored. The design follows jhusga.org's forum login (`lib/login.ts` there).
