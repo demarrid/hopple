@@ -6,7 +6,8 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { ScoreHistogram } from "@/components/score-histogram";
 import { api } from "@/lib/client";
 import { sfx } from "@/lib/sfx";
-import { Button, ButtonLink, LoadingBar } from "@/components/ui";
+import { Button, ButtonLink, LoadingBar, noAutofill } from "@/components/ui";
+import { SkyClimb, bandFor, tierFor, METRES_PER_POINT } from "./sky";
 
 type Prompt = { position: number; prompt: string; course: string; courseCode: string; remainingMs: number };
 type Result = { position: number; typed: string; matched: string | null; points: number; percent: number; late: boolean; finished: boolean };
@@ -47,7 +48,7 @@ export function DiveGame() {
         setAnswer("");
         setMiss(null);
         setShake(0);
-        if (p.position > 0) sfx.descend();
+        if (p.position > 0) sfx.ascend();
         deadline.current = Date.now() + p.remainingMs;
         setRemaining(p.remainingMs);
         submitting.current = false;
@@ -150,26 +151,26 @@ export function DiveGame() {
         </div>
     );
 
-    const depth = phase === "done" ? length : results.length;
-    const ocean = (node: React.ReactNode) => (
-        <Ocean depth={depth} length={length}>
+    const climbed = [...results].sort((a, b) => a.position - b.position).map((r) => ({ position: r.position, points: r.points }));
+    const sky = (node: React.ReactNode) => (
+        <SkyClimb climbed={climbed} length={length} last={phase === "feedback" && last ? { position: last.position, points: last.points } : null}>
             {node}
-        </Ocean>
+        </SkyClimb>
     );
 
     if (phase === "intro") {
-        return ocean(
+        return sky(
             <div className="dive stack">
                 {pips}
-                <p className="prompt">{results.length ? "Pick up where you left off." : "Ready to dive?"}</p>
+                <p className="prompt">{results.length ? "Pick up where you left off." : "Ready to take off?"}</p>
                 <p className="muted">
                     {length} prompts · {SECONDS} seconds each · one correct answer per prompt. Any correct answer scores; rarer answers
-                    score more (up to 1,000). Not on the list? Keep trying until the clock runs out. Once a prompt is on screen its clock
+                    score more (up to 1,000), and every point lifts you a metre: 7,000 m is the edge of space. Not on the list? Keep trying until the clock runs out. Once a prompt is on screen its clock
                     runs even if you leave.
                 </p>
                 <div>
                     <Button size="lg" onClick={next}>
-                        {results.length ? `Continue (${results.length}/${length})` : "Start today's dive"}
+                        {results.length ? `Keep climbing (${results.length}/${length})` : "Take off"}
                     </Button>
                 </div>
                 {error && <p className="error">{error}</p>}
@@ -179,8 +180,8 @@ export function DiveGame() {
 
     if (phase === "prompt" && prompt) {
         const fraction = remaining / (SECONDS * 1000);
-        return ocean(
-            <div className="dive descend-in" key={prompt.position}>
+        return sky(
+            <div className="dive ascend-in" key={prompt.position}>
                 {pips}
                 <div className="spread" style={{ marginTop: 18 }}>
                     <span className="pill">{prompt.courseCode || prompt.course}</span>
@@ -200,7 +201,7 @@ export function DiveGame() {
                         className={`input answer-input ${shake ? "shake miss" : ""}`}
                         type="text"
                         autoFocus
-                        autoComplete="off"
+                        {...noAutofill}
                         autoCapitalize="off"
                         spellCheck={false}
                         value={answer}
@@ -222,13 +223,14 @@ export function DiveGame() {
     }
 
     if (phase === "feedback" && last) {
-        return ocean(
+        return sky(
             <div className="dive stack">
                 {pips}
-                <div className={`result-flash ${last.matched ? "hit" : "miss"}`}>
+                <div className="result-flash tiered">
+                    <div className="tier-name">{tierFor(last.points).name}</div>
                     {last.matched ? (
                         <>
-                            <div className="points">+{last.points}</div>
+                            <div className="points">+{last.points} pts · +{(last.points * METRES_PER_POINT).toLocaleString()} m</div>
                             <div>
                                 <strong>{last.matched}</strong> — {last.percent === 0 ? "nobody else has said that yet" : `${last.percent}% of today's divers said it`}
                             </div>
@@ -246,7 +248,7 @@ export function DiveGame() {
                         </>
                     )}
                 </div>
-                <p className="depth">Running total: {total.toLocaleString()} pts · press Enter</p>
+                <p className="depth">{total.toLocaleString()} pts · {(total * METRES_PER_POINT).toLocaleString()} m up · press Enter</p>
                 <div>
                     {last.finished ? (
                         <Button size="lg" onClick={() => setPhase("done")} autoFocus>
@@ -263,10 +265,11 @@ export function DiveGame() {
         );
     }
 
-    return ocean(
-        <div className="dive stack descend-in">
+    return sky(
+        <div className="dive stack ascend-in">
             {pips}
-            <p className="prompt">Dive complete.</p>
+            <p className="prompt">Flight complete.</p>
+            <p className="muted" style={{ margin: 0 }}>You reached {bandFor(total * METRES_PER_POINT).name.toLowerCase()}.</p>
             <div className="points">{(spread?.mine ?? total).toLocaleString()} pts</div>
             {spread ? <ScoreHistogram scores={spread.scores} mine={spread.mine} /> : <LoadingBar label="Counting today's divers…" />}
             <p className="muted">
@@ -281,40 +284,6 @@ export function DiveGame() {
                     Practice more
                 </ButtonLink>
             </div>
-        </div>
-    );
-}
-
-const BUBBLES = [
-    { left: 8, size: 6, delay: 0, dur: 7 },
-    { left: 18, size: 10, delay: 2.5, dur: 9 },
-    { left: 31, size: 5, delay: 5, dur: 6 },
-    { left: 47, size: 8, delay: 1.2, dur: 8 },
-    { left: 63, size: 4, delay: 3.8, dur: 6.5 },
-    { left: 76, size: 9, delay: 0.6, dur: 10 },
-    { left: 88, size: 6, delay: 4.4, dur: 7.5 },
-];
-
-/** The water: darker the deeper you are, a gauge down the side, bubbles rising past. */
-function Ocean({ depth, length, children }: { depth: number; length: number; children: React.ReactNode }) {
-    const fraction = Math.min(1, depth / Math.max(1, length));
-    const metres = depth * 120;
-    return (
-        <div className="ocean" style={{ "--depth": fraction } as React.CSSProperties}>
-            <div className="bubbles" aria-hidden>
-                {BUBBLES.map((b, i) => (
-                    <span key={i} style={{ left: `${b.left}%`, width: b.size, height: b.size, animationDelay: `${b.delay}s`, animationDuration: `${b.dur}s` }} />
-                ))}
-            </div>
-            <div className="gauge" aria-label={`Depth ${metres} metres`}>
-                {Array.from({ length: length + 1 }, (_, i) => (
-                    <span key={i} className="gauge-tick" style={{ top: `${(i / length) * 100}%` }} />
-                ))}
-                <span className="gauge-marker" style={{ top: `${fraction * 100}%` }}>
-                    {metres} m
-                </span>
-            </div>
-            <div className="ocean-inner">{children}</div>
         </div>
     );
 }

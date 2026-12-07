@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
 
-import { Button, LoadingBar, Select } from "@/components/ui";
+import { Button, LoadingBar, Select, noAutofill } from "@/components/ui";
 import { api } from "@/lib/client";
 import { sfx } from "@/lib/sfx";
 
@@ -149,7 +149,7 @@ export function Practice({ courses, initialCourse }: { courses: { id: string; na
                                 className={`input answer-input ${shake ? "shake miss" : ""}`}
                                 type="text"
                                 autoFocus
-                                autoComplete="off"
+                                {...noAutofill}
                                 spellCheck={false}
                                 value={answer}
                                 onChange={(e) => setAnswer(e.target.value)}

@@ -3,7 +3,7 @@
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 
-import { Button } from "@/components/ui";
+import { Button, noAutofill } from "@/components/ui";
 import { api } from "@/lib/client";
 
 export function Lobby() {
@@ -43,6 +43,7 @@ export function Lobby() {
                 <h2>Join a room</h2>
                 <input
                     type="text"
+                    {...noAutofill}
                     className="input answer-input"
                     placeholder="CODE"
                     aria-label="Room code"

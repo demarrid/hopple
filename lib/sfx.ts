@@ -77,6 +77,11 @@ export const sfx = {
     tone(f, 0.025, { type: "square", gain: 0.06 + urgency * 0.06 });
     noise(0.03, { gain: 0.12 + urgency * 0.1, lowpass: tock ? 2500 : 3500 });
   },
+  /** rising to the next prompt */
+  ascend() {
+    tone(180, 0.45, { to: 520, type: "sine", gain: 0.12 });
+    tone(700, 0.12, { at: 0.3, to: 1100, gain: 0.05 });
+  },
   /** sinking to the next prompt */
   descend() {
     tone(520, 0.45, { to: 180, type: "sine", gain: 0.12 });

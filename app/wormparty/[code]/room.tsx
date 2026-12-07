@@ -6,7 +6,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { api } from "@/lib/client";
 import { sfx } from "@/lib/sfx";
 import type { RoomView } from "@/lib/wormparty/engine";
-import { Button, ButtonLink, LoadingBar, Select, TextField } from "@/components/ui";
+import { Button, ButtonLink, LoadingBar, Select, TextField, noAutofill } from "@/components/ui";
 
 type View = RoomView & { suggestedName?: string | null; error?: string | null };
 
@@ -224,7 +224,7 @@ export function Room({ code }: { code: string }) {
 
             {!me && (
                 <form className="card row join-form" onSubmit={join}>
-                    <TextField id="name" aria-label="Your name" placeholder="Your name" maxLength={20} value={name} onChange={(e) => setName(e.target.value)} autoFocus />
+                    <TextField id="player-name" aria-label="Your name" placeholder="Your name" maxLength={20} value={name} onChange={(e) => setName(e.target.value)} autoFocus />
                     <Button type="submit" disabled={!name.trim()}>
                         {view.status === "playing" ? "Join (next game)" : "Join"}
                     </Button>
@@ -313,7 +313,7 @@ export function Room({ code }: { code: string }) {
                                 ref={inputRef}
                                 className={`input answer-input ${shake ? "shake" : ""}`}
                                 type="text"
-                                autoComplete="off"
+                                {...noAutofill}
                                 autoCapitalize="off"
                                 spellCheck={false}
                                 value={word}
@@ -427,6 +427,9 @@ const SPEEDS = [
     { value: "6-12", label: "Hungry", hint: "6–12s" },
 ];
 
+/** Every setting's dropdown is the same width so the column lines up. */
+const SETTING_WIDTH = 160;
+
 function Settings({ view, send }: { view: View; send: (a: Record<string, unknown>) => Promise<unknown> }) {
     const s = view.settings;
     const set = (patch: Record<string, number>) => send({ type: "settings", settings: { ...s, ...patch } });
@@ -435,11 +438,11 @@ function Settings({ view, send }: { view: View; send: (a: Record<string, unknown
             <h3>Room settings</h3>
             <div className="row setting">
                 <span>Starting lives</span>
-                <Select value={s.startLives} onChange={(v) => set({ startLives: v })} width={96} options={[1, 2, 3, 4, 5].map((n) => ({ value: n, label: String(n) }))} />
+                <Select value={s.startLives} onChange={(v) => set({ startLives: v })} width={SETTING_WIDTH} options={[1, 2, 3, 4, 5].map((n) => ({ value: n, label: String(n) }))} />
             </div>
             <div className="row setting">
                 <span>Max lives</span>
-                <Select value={s.maxLives} onChange={(v) => set({ maxLives: v })} width={96} options={[1, 2, 3, 4, 5, 6].map((n) => ({ value: n, label: String(n) }))} />
+                <Select value={s.maxLives} onChange={(v) => set({ maxLives: v })} width={SETTING_WIDTH} options={[1, 2, 3, 4, 5, 6].map((n) => ({ value: n, label: String(n) }))} />
             </div>
             <div className="row setting">
                 <span>Worm speed</span>
@@ -449,7 +452,7 @@ function Settings({ view, send }: { view: View; send: (a: Record<string, unknown
                         const [fuseMin, fuseMax] = v.split("-").map(Number);
                         void set({ fuseMin: fuseMin!, fuseMax: fuseMax! });
                     }}
-                    width={150}
+                    width={SETTING_WIDTH}
                     options={[
                         ...SPEEDS,
                         ...(SPEEDS.some((o) => o.value === `${s.fuseMin}-${s.fuseMax}`) ? [] : [{ value: `${s.fuseMin}-${s.fuseMax}`, label: "Custom" }]),

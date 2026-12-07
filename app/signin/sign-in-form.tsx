@@ -45,7 +45,6 @@ export function SignInForm({ next }: { next: string }) {
                 <TextField
                     label="Hopkins email"
                     type="email"
-                    autoComplete="email"
                     placeholder="jhed1@jh.edu"
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
@@ -72,7 +71,6 @@ export function SignInForm({ next }: { next: string }) {
             <TextField
                 label="Six-digit code"
                 inputMode="numeric"
-                autoComplete="one-time-code"
                 maxLength={7}
                 value={code}
                 onChange={(e) => setCode(e.target.value)}

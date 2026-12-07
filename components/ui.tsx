@@ -11,6 +11,19 @@ import { PendingBar } from "@/components/pending-bar";
  * site moves and looks the same.
  */
 
+/**
+ * Keeps the browser and password managers from dropping their saved-entry
+ * dropdowns over our fields. Spread it on any text input; a caller can still
+ * pass its own autoComplete after it.
+ */
+export const noAutofill = {
+    autoComplete: "off",
+    "data-1p-ignore": "true",
+    "data-lpignore": "true",
+    "data-bwignore": "true",
+    "data-form-type": "other",
+} as const;
+
 type Variant = "primary" | "secondary" | "ghost" | "danger" | "link";
 type Size = "sm" | "md" | "lg";
 
@@ -65,7 +78,7 @@ export function TextField({
     return (
         <div className={["field", error ? "has-error" : "", className].filter(Boolean).join(" ")}>
             {label && <label htmlFor={fieldId}>{label}</label>}
-            <input type="text" {...rest} id={fieldId} className={`input ${big ? "input-big" : ""}`} />
+            <input type="text" {...noAutofill} {...rest} id={fieldId} className={`input ${big ? "input-big" : ""}`} />
             {error ? <p className="field-error">{error}</p> : hint ? <p className="field-hint">{hint}</p> : null}
         </div>
     );
@@ -77,7 +90,7 @@ export function TextArea({ label, hint, className, id, ...rest }: ComponentProps
     return (
         <div className={["field", className].filter(Boolean).join(" ")}>
             {label && <label htmlFor={fieldId}>{label}</label>}
-            <textarea {...rest} id={fieldId} className="input textarea" />
+            <textarea {...noAutofill} {...rest} id={fieldId} className="input textarea" />
             {hint && <p className="field-hint">{hint}</p>}
         </div>
     );
@@ -167,7 +180,7 @@ export function Combobox({
                     value={value}
                     placeholder={placeholder}
                     autoFocus={autoFocus}
-                    autoComplete="off"
+                    {...noAutofill}
                     autoCapitalize="off"
                     spellCheck={false}
                     readOnly={busy}
