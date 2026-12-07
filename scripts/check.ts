@@ -4,6 +4,7 @@ import assert from "node:assert/strict";
 
 import seed from "@/lib/generated/hopkillion-seed.json";
 import { answerKey, matchAnswer, parseAnswerLines, pointsFor, rarity } from "@/lib/hopkillion/rules";
+import { isSubjectBank, parseScope, SUBJECTS, subjectOf } from "@/lib/hopkillion/subjects";
 import { ENTITY_COUNT, findEntity, guess, hint, secretFor, vocabulary } from "@/lib/hopple/game";
 import { mulberry32 } from "@/lib/rng";
 import type { Answer } from "@/lib/schema";
@@ -78,6 +79,30 @@ test("contribution parsing", () => {
     const parsed = parseAnswerLines("Quicksort; quick sort\n\nquicksort\nMerge sort");
     assert.equal(parsed.length, 2);
     assert.deepEqual(parsed[0]!.aliases, ["quick sort"]);
+});
+
+test("seed bank: \"hashtable\" counts wherever a hash table is a fair answer", () => {
+    const qs = (seed as { questions: { prompt: string; answers: Answer[] }[] }).questions;
+    const fair = qs.filter((q) => /^Name a (hash table concept|data structure)/.test(q.prompt));
+    assert.ok(fair.length >= 3);
+    for (const q of fair) {
+        for (const typed of ["hashtable", "hash table", "Hash-Table", "hashtabel"]) {
+            assert.equal(matchAnswer(typed, q.answers, q.prompt)?.text, "Hash table", `${q.prompt}: ${typed}`);
+        }
+    }
+});
+
+test("subjects: every subject has questions and every course's department is a subject or deliberate", () => {
+    const data = seed as { courses: { id: string; department: string }[]; questions: { courseId: string }[] };
+    for (const s of SUBJECTS) {
+        const ids = new Set(data.courses.filter((c) => c.id === s.id || subjectOf(c.department)?.id === s.id).map((c) => c.id));
+        assert.ok(data.questions.some((q) => ids.has(q.courseId)), `${s.name} has no questions`);
+    }
+    const loose = data.courses.filter((c) => !subjectOf(c.department) && !isSubjectBank(c.id)).map((c) => c.id);
+    assert.deepEqual(loose, ["first-year-chinese"]);
+    assert.deepEqual(parseScope("subject:physics"), { subject: SUBJECTS.find((s) => s.id === "physics") });
+    assert.deepEqual(parseScope("data-structures"), { courseId: "data-structures" });
+    assert.equal(parseScope("subject:nope"), null);
 });
 
 test("seed bank: no question has two answers that normalise the same", () => {

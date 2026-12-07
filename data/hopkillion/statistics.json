@@ -1,0 +1,3570 @@
+{
+  "course": {
+    "id": "statistics",
+    "code": "",
+    "name": "Statistics",
+    "year": "",
+    "department": "Statistics"
+  },
+  "questions": [
+    {
+      "prompt": "Name a probability distribution",
+      "answers": [
+        {
+          "text": "Normal distribution",
+          "aliases": [
+            "Gaussian distribution",
+            "Gaussian",
+            "bell curve"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Binomial distribution",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Poisson distribution",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Uniform distribution",
+          "aliases": [
+            "continuous uniform distribution",
+            "discrete uniform distribution",
+            "rectangular distribution"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Exponential distribution",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Student's t-distribution",
+          "aliases": [
+            "t distribution",
+            "Student's t"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Chi-squared distribution",
+          "aliases": [
+            "chi-square distribution",
+            "χ² distribution"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "F-distribution",
+          "aliases": [
+            "Snedecor's F distribution",
+            "Fisher–Snedecor distribution"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Bernoulli distribution",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Geometric distribution",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Negative binomial distribution",
+          "aliases": [
+            "Pascal distribution"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Hypergeometric distribution",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Gamma distribution",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Beta distribution",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Log-normal distribution",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Cauchy distribution",
+          "aliases": [
+            "Lorentz distribution",
+            "Cauchy–Lorentz distribution"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Weibull distribution",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Multinomial distribution",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Laplace distribution",
+          "aliases": [
+            "double exponential distribution"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Logistic distribution",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Pareto distribution",
+          "aliases": [
+            "power-law distribution"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Dirichlet distribution",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Multivariate normal distribution",
+          "aliases": [
+            "multivariate Gaussian distribution"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Rayleigh distribution",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Gumbel distribution",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Erlang distribution",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Wishart distribution",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Zipf distribution",
+          "aliases": [
+            "Zipf's law"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Triangular distribution",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Categorical distribution",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a measure of central tendency",
+      "answers": [
+        {
+          "text": "Mean",
+          "aliases": [
+            "arithmetic mean",
+            "average"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Median",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Mode",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Geometric mean",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Harmonic mean",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Weighted mean",
+          "aliases": [
+            "weighted average"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Trimmed mean",
+          "aliases": [
+            "truncated mean"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Midrange",
+          "aliases": [
+            "mid-extreme"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Winsorized mean",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Trimean",
+          "aliases": [
+            "Tukey's trimean"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Root mean square",
+          "aliases": [
+            "RMS",
+            "quadratic mean"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Interquartile mean",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Midhinge",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hodges–Lehmann estimator",
+          "aliases": [
+            "pseudomedian"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Power mean",
+          "aliases": [
+            "generalized mean",
+            "Hölder mean"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Expected value",
+          "aliases": [
+            "expectation",
+            "population mean"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Weighted median",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Medoid",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a summary statistic for spread, shape or position (not a measure of center)",
+      "answers": [
+        {
+          "text": "Standard deviation",
+          "aliases": [
+            "SD",
+            "sigma"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Variance",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Range",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Interquartile range",
+          "aliases": [
+            "IQR"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Quartile",
+          "aliases": [
+            "first quartile",
+            "third quartile",
+            "Q1",
+            "Q3",
+            "lower quartile",
+            "upper quartile"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Percentile",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Minimum",
+          "aliases": [
+            "min"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Maximum",
+          "aliases": [
+            "max"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Skewness",
+          "aliases": [
+            "skew"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Kurtosis",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Mean absolute deviation",
+          "aliases": [
+            "average absolute deviation"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Median absolute deviation",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Coefficient of variation",
+          "aliases": [
+            "CV",
+            "relative standard deviation",
+            "RSD"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Z-score",
+          "aliases": [
+            "standard score"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Decile",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Quantile",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Quintile",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Semi-interquartile range",
+          "aliases": [
+            "quartile deviation"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Index of dispersion",
+          "aliases": [
+            "variance-to-mean ratio"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Gini coefficient",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Excess kurtosis",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Percentile rank",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Entropy",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a statistical hypothesis test",
+      "answers": [
+        {
+          "text": "t-test",
+          "aliases": [
+            "Student's t-test",
+            "one-sample t-test",
+            "two-sample t-test"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Paired t-test",
+          "aliases": [
+            "matched pairs t-test",
+            "dependent t-test"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Welch's t-test",
+          "aliases": [
+            "Welch test",
+            "unequal variances t-test"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Z-test",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Chi-squared test",
+          "aliases": [
+            "chi-square test",
+            "chi-squared test of independence",
+            "chi-squared goodness-of-fit test",
+            "goodness-of-fit test",
+            "Pearson's chi-squared test"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "F-test",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "ANOVA",
+          "aliases": [
+            "analysis of variance",
+            "one-way ANOVA",
+            "two-way ANOVA"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Mann–Whitney U test",
+          "aliases": [
+            "Wilcoxon rank-sum test",
+            "Mann–Whitney",
+            "U test"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Wilcoxon signed-rank test",
+          "aliases": [
+            "signed-rank test"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Kruskal–Wallis test",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Fisher's exact test",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Kolmogorov–Smirnov test",
+          "aliases": [
+            "KS test"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Shapiro–Wilk test",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Anderson–Darling test",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Levene's test",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Bartlett's test",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "McNemar's test",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Friedman test",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Sign test",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Likelihood-ratio test",
+          "aliases": [
+            "LRT"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Wald test",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Score test",
+          "aliases": [
+            "Lagrange multiplier test",
+            "Rao's score test"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Durbin–Watson test",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Breusch–Pagan test",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Jarque–Bera test",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Grubbs's test",
+          "aliases": [
+            "Grubbs' test"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Log-rank test",
+          "aliases": [
+            "Mantel–Cox test"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Tukey's HSD",
+          "aliases": [
+            "Tukey's range test",
+            "Tukey test",
+            "Tukey's honestly significant difference"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Permutation test",
+          "aliases": [
+            "randomization test"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Cochran's Q test",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a sampling method",
+      "answers": [
+        {
+          "text": "Simple random sampling",
+          "aliases": [
+            "SRS",
+            "random sampling"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Stratified sampling",
+          "aliases": [
+            "stratified random sampling"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Cluster sampling",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Systematic sampling",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Convenience sampling",
+          "aliases": [
+            "accidental sampling",
+            "grab sampling",
+            "haphazard sampling"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Snowball sampling",
+          "aliases": [
+            "chain-referral sampling"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Quota sampling",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Purposive sampling",
+          "aliases": [
+            "judgment sampling",
+            "judgmental sampling",
+            "selective sampling"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Multistage sampling",
+          "aliases": [
+            "multistage cluster sampling"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Voluntary response sampling",
+          "aliases": [
+            "self-selection sampling",
+            "voluntary sampling"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Probability proportional to size sampling",
+          "aliases": [
+            "PPS sampling",
+            "PPS"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Consecutive sampling",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Two-phase sampling",
+          "aliases": [
+            "double sampling"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Bernoulli sampling",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Poisson sampling",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Respondent-driven sampling",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Sequential sampling",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Sampling with replacement",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Sampling without replacement",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Reservoir sampling",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Area sampling",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Latin hypercube sampling",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a type of bias that can affect a study or survey",
+      "answers": [
+        {
+          "text": "Selection bias",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Sampling bias",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Nonresponse bias",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Response bias",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Voluntary response bias",
+          "aliases": [
+            "self-selection bias",
+            "volunteer bias"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Survivorship bias",
+          "aliases": [
+            "survival bias"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Confirmation bias",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Recall bias",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Observer bias",
+          "aliases": [
+            "experimenter bias",
+            "observer-expectancy effect"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Measurement bias",
+          "aliases": [
+            "measurement error"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Undercoverage",
+          "aliases": [
+            "undercoverage bias",
+            "coverage bias"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Publication bias",
+          "aliases": [
+            "file drawer problem"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Attrition bias",
+          "aliases": [
+            "loss to follow-up"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Healthy user bias",
+          "aliases": [
+            "healthy worker effect"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Lead-time bias",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Length-time bias",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Social desirability bias",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Interviewer bias",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Question wording bias",
+          "aliases": [
+            "wording bias",
+            "leading question bias"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Omitted variable bias",
+          "aliases": [
+            "confounding bias",
+            "confounding"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Berkson's bias",
+          "aliases": [
+            "Berkson's paradox"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Hawthorne effect",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Ascertainment bias",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Information bias",
+          "aliases": [
+            "misclassification bias"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Detection bias",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Funding bias",
+          "aliases": [
+            "sponsorship bias"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Reporting bias",
+          "aliases": [
+            "selective reporting"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Acquiescence bias",
+          "aliases": [
+            "yes-saying"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Immortal time bias",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a type of regression model or method",
+      "answers": [
+        {
+          "text": "Linear regression",
+          "aliases": [
+            "simple linear regression",
+            "ordinary least squares",
+            "OLS"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Multiple linear regression",
+          "aliases": [
+            "multiple regression"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Logistic regression",
+          "aliases": [
+            "logit model"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Polynomial regression",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Ridge regression",
+          "aliases": [
+            "Tikhonov regularization",
+            "L2 regression"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Lasso",
+          "aliases": [
+            "L1 regression"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Elastic net",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Poisson regression",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Probit regression",
+          "aliases": [
+            "probit model"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Multinomial logistic regression",
+          "aliases": [
+            "softmax regression",
+            "multinomial logit"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Ordinal logistic regression",
+          "aliases": [
+            "ordinal regression",
+            "proportional odds model"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Quantile regression",
+          "aliases": [
+            "median regression",
+            "least absolute deviations"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Stepwise regression",
+          "aliases": [
+            "forward selection",
+            "backward elimination"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "LOESS",
+          "aliases": [
+            "LOWESS",
+            "local regression",
+            "locally weighted regression"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Nonlinear regression",
+          "aliases": [
+            "nonlinear least squares"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Weighted least squares",
+          "aliases": [
+            "WLS"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Generalized least squares",
+          "aliases": [
+            "GLS"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Generalized linear model",
+          "aliases": [
+            "GLM"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Mixed-effects model",
+          "aliases": [
+            "mixed model",
+            "linear mixed model",
+            "multilevel model",
+            "hierarchical linear model"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Cox proportional hazards model",
+          "aliases": [
+            "Cox regression"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Negative binomial regression",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Principal component regression",
+          "aliases": [
+            "PCR"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Partial least squares regression",
+          "aliases": [
+            "PLS regression"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Bayesian linear regression",
+          "aliases": [
+            "Bayesian regression"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Isotonic regression",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Spline regression",
+          "aliases": [
+            "regression splines",
+            "smoothing spline"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Kernel regression",
+          "aliases": [
+            "Nadaraya–Watson"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Robust regression",
+          "aliases": [
+            "Huber regression"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Tobit model",
+          "aliases": [
+            "censored regression"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Generalized additive model",
+          "aliases": [
+            "GAM"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a type of statistical graph, chart or plot",
+      "answers": [
+        {
+          "text": "Histogram",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Bar chart",
+          "aliases": [
+            "bar graph"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Pie chart",
+          "aliases": [
+            "pie graph"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Scatter plot",
+          "aliases": [
+            "scatter diagram",
+            "scattergram"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Box plot",
+          "aliases": [
+            "box-and-whisker plot"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Stem-and-leaf plot",
+          "aliases": [
+            "stemplot"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Dot plot",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Line graph",
+          "aliases": [
+            "line chart",
+            "line plot"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Time series plot",
+          "aliases": [
+            "time plot",
+            "run chart"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Q–Q plot",
+          "aliases": [
+            "quantile-quantile plot"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Normal probability plot",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Density plot",
+          "aliases": [
+            "kernel density plot",
+            "KDE plot"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Violin plot",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Heat map",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Mosaic plot",
+          "aliases": [
+            "Marimekko chart"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Residual plot",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Ogive",
+          "aliases": [
+            "cumulative frequency graph",
+            "cumulative frequency plot"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Frequency polygon",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Pareto chart",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Bubble chart",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Scatterplot matrix",
+          "aliases": [
+            "pairs plot",
+            "pair plot"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Forest plot",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Funnel plot",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Control chart",
+          "aliases": [
+            "Shewhart chart"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Kaplan–Meier curve",
+          "aliases": [
+            "Kaplan–Meier plot",
+            "survival curve"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "ROC curve",
+          "aliases": [
+            "receiver operating characteristic curve"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Scree plot",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Stacked bar chart",
+          "aliases": [
+            "segmented bar chart",
+            "segmented bar graph"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Area chart",
+          "aliases": [
+            "area graph"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Empirical CDF plot",
+          "aliases": [
+            "ECDF plot",
+            "empirical cumulative distribution function"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a famous statistician or probabilist",
+      "answers": [
+        {
+          "text": "Ronald Fisher",
+          "aliases": [
+            "R. A. Fisher",
+            "Fisher",
+            "Sir Ronald Fisher"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Karl Pearson",
+          "aliases": [
+            "Pearson"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Thomas Bayes",
+          "aliases": [
+            "Bayes",
+            "Reverend Bayes"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Carl Friedrich Gauss",
+          "aliases": [
+            "Gauss"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Pierre-Simon Laplace",
+          "aliases": [
+            "Laplace"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Jerzy Neyman",
+          "aliases": [
+            "Neyman"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Egon Pearson",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "William Sealy Gosset",
+          "aliases": [
+            "Gosset",
+            "Student"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "John Tukey",
+          "aliases": [
+            "Tukey"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Francis Galton",
+          "aliases": [
+            "Galton"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Florence Nightingale",
+          "aliases": [
+            "Nightingale"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "David Cox",
+          "aliases": [
+            "Sir David Cox",
+            "D. R. Cox"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Bradley Efron",
+          "aliases": [
+            "Efron"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "George Box",
+          "aliases": [
+            "George E. P. Box"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Andrey Kolmogorov",
+          "aliases": [
+            "Kolmogorov"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Jacob Bernoulli",
+          "aliases": [
+            "Bernoulli",
+            "Jakob Bernoulli"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Abraham de Moivre",
+          "aliases": [
+            "de Moivre"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Abraham Wald",
+          "aliases": [
+            "Wald"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "C. R. Rao",
+          "aliases": [
+            "Calyampudi Radhakrishna Rao",
+            "Rao"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Charles Spearman",
+          "aliases": [
+            "Spearman"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Maurice Kendall",
+          "aliases": [
+            "Kendall"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Frank Wilcoxon",
+          "aliases": [
+            "Wilcoxon"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "William Cochran",
+          "aliases": [
+            "Cochran"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Prasanta Chandra Mahalanobis",
+          "aliases": [
+            "Mahalanobis",
+            "P. C. Mahalanobis"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "W. Edwards Deming",
+          "aliases": [
+            "Deming"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Nate Silver",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Andrew Gelman",
+          "aliases": [
+            "Gelman"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Blaise Pascal",
+          "aliases": [
+            "Pascal"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Siméon Denis Poisson",
+          "aliases": [
+            "Poisson"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Pafnuty Chebyshev",
+          "aliases": [
+            "Chebyshev",
+            "Tchebycheff"
+          ],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a theorem, law, or rule of probability",
+      "answers": [
+        {
+          "text": "Bayes' theorem",
+          "aliases": [
+            "Bayes' rule",
+            "Bayes's theorem",
+            "Bayes' law"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Central limit theorem",
+          "aliases": [
+            "CLT"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Law of large numbers",
+          "aliases": [
+            "LLN",
+            "weak law of large numbers",
+            "strong law of large numbers"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Law of total probability",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Addition rule",
+          "aliases": [
+            "sum rule",
+            "general addition rule"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Multiplication rule",
+          "aliases": [
+            "product rule",
+            "general multiplication rule",
+            "chain rule of probability"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Complement rule",
+          "aliases": [
+            "complement law"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Inclusion–exclusion principle",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Chebyshev's inequality",
+          "aliases": [
+            "Chebyshev's theorem"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Markov's inequality",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Jensen's inequality",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Law of total expectation",
+          "aliases": [
+            "tower property",
+            "law of iterated expectations",
+            "Adam's law"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Law of total variance",
+          "aliases": [
+            "Eve's law"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Boole's inequality",
+          "aliases": [
+            "union bound"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "De Moivre–Laplace theorem",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Borel–Cantelli lemma",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Kolmogorov's axioms",
+          "aliases": [
+            "axioms of probability",
+            "probability axioms"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Hoeffding's inequality",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Chernoff bound",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Slutsky's theorem",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Continuous mapping theorem",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Delta method",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Glivenko–Cantelli theorem",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Law of the unconscious statistician",
+          "aliases": [
+            "LOTUS"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Empirical rule",
+          "aliases": [
+            "68-95-99.7 rule",
+            "three-sigma rule"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Bonferroni inequality",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Cauchy–Schwarz inequality",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a term or concept from hypothesis testing",
+      "answers": [
+        {
+          "text": "Null hypothesis",
+          "aliases": [
+            "H0"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Alternative hypothesis",
+          "aliases": [
+            "H1",
+            "Ha",
+            "research hypothesis"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "P-value",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Significance level",
+          "aliases": [
+            "alpha",
+            "α"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Type I error",
+          "aliases": [
+            "false positive",
+            "type 1 error"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Type II error",
+          "aliases": [
+            "false negative",
+            "type 2 error"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Statistical power",
+          "aliases": [
+            "power",
+            "power analysis"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Test statistic",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Critical value",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Rejection region",
+          "aliases": [
+            "critical region"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "One-tailed test",
+          "aliases": [
+            "one-sided test"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Two-tailed test",
+          "aliases": [
+            "two-sided test"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Confidence level",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Confidence interval",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Effect size",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "False discovery rate",
+          "aliases": [
+            "FDR"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Family-wise error rate",
+          "aliases": [
+            "FWER"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Bonferroni correction",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Multiple comparisons problem",
+          "aliases": [
+            "multiple testing"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "P-hacking",
+          "aliases": [
+            "data dredging"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Degrees of freedom",
+          "aliases": [
+            "df"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Statistical significance",
+          "aliases": [
+            "statistically significant"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Benjamini–Hochberg procedure",
+          "aliases": [
+            "BH procedure"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Holm–Bonferroni method",
+          "aliases": [
+            "Holm's method"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Null distribution",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Fail to reject the null",
+          "aliases": [
+            "fail to reject"
+          ],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a type of variable or level of measurement",
+      "answers": [
+        {
+          "text": "Categorical",
+          "aliases": [
+            "qualitative"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Quantitative",
+          "aliases": [
+            "numerical",
+            "numeric"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Nominal",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Ordinal",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Interval",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Ratio",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Discrete",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Continuous",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Binary",
+          "aliases": [
+            "dichotomous",
+            "Boolean"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Independent variable",
+          "aliases": [
+            "explanatory variable",
+            "predictor",
+            "regressor",
+            "feature"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Dependent variable",
+          "aliases": [
+            "response variable",
+            "outcome variable",
+            "target variable",
+            "regressand"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Confounding variable",
+          "aliases": [
+            "confounder"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Lurking variable",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Control variable",
+          "aliases": [
+            "controlled variable",
+            "covariate"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Mediator variable",
+          "aliases": [
+            "mediating variable",
+            "intervening variable"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Moderator variable",
+          "aliases": [
+            "moderating variable",
+            "effect modifier"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Latent variable",
+          "aliases": [
+            "hidden variable",
+            "unobserved variable"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Dummy variable",
+          "aliases": [
+            "indicator variable"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Instrumental variable",
+          "aliases": [
+            "instrument"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Random variable",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Count variable",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Extraneous variable",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a type of study or experimental design",
+      "answers": [
+        {
+          "text": "Randomized controlled trial",
+          "aliases": [
+            "RCT",
+            "randomized experiment",
+            "randomised controlled trial"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Observational study",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Cohort study",
+          "aliases": [
+            "prospective study",
+            "prospective cohort study"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Retrospective study",
+          "aliases": [
+            "retrospective cohort study"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Case-control study",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Cross-sectional study",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Longitudinal study",
+          "aliases": [
+            "panel study"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Matched pairs design",
+          "aliases": [
+            "paired design"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Randomized block design",
+          "aliases": [
+            "block design",
+            "blocking",
+            "randomized complete block design"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Completely randomized design",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Factorial design",
+          "aliases": [
+            "factorial experiment"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Crossover design",
+          "aliases": [
+            "crossover trial",
+            "within-subjects design",
+            "repeated measures design"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Between-subjects design",
+          "aliases": [
+            "independent measures design"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Latin square design",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Double-blind experiment",
+          "aliases": [
+            "double-blind",
+            "double-blind study"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Single-blind experiment",
+          "aliases": [
+            "single-blind"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Placebo-controlled trial",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Split-plot design",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Quasi-experiment",
+          "aliases": [
+            "quasi-experimental design"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Natural experiment",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Case study",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Case series",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Ecological study",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Meta-analysis",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Systematic review",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "A/B test",
+          "aliases": [
+            "A/B testing",
+            "split test"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Survey",
+          "aliases": [
+            "sample survey"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Regression discontinuity design",
+          "aliases": [
+            "RDD"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Pilot study",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a measure of association or correlation between variables",
+      "answers": [
+        {
+          "text": "Pearson correlation coefficient",
+          "aliases": [
+            "Pearson's r",
+            "r",
+            "correlation coefficient",
+            "product-moment correlation"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Spearman's rank correlation",
+          "aliases": [
+            "Spearman's rho",
+            "Spearman correlation"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Kendall's tau",
+          "aliases": [
+            "Kendall rank correlation"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Covariance",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Coefficient of determination",
+          "aliases": [
+            "R-squared",
+            "R²"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Odds ratio",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Relative risk",
+          "aliases": [
+            "risk ratio"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Risk difference",
+          "aliases": [
+            "absolute risk reduction",
+            "attributable risk"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Phi coefficient",
+          "aliases": [
+            "phi",
+            "Matthews correlation coefficient",
+            "MCC"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Cramér's V",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Point-biserial correlation",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Biserial correlation",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Polychoric correlation",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Tetrachoric correlation",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Intraclass correlation",
+          "aliases": [
+            "ICC"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Cohen's kappa",
+          "aliases": [
+            "kappa"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Mutual information",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Distance correlation",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Goodman and Kruskal's gamma",
+          "aliases": [
+            "Goodman–Kruskal gamma",
+            "gamma"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Partial correlation",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Contingency coefficient",
+          "aliases": [
+            "Pearson's contingency coefficient"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Yule's Q",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hazard ratio",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Concordance correlation coefficient",
+          "aliases": [
+            "Lin's concordance correlation coefficient"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Somers' D",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Regression slope",
+          "aliases": [
+            "slope",
+            "regression coefficient"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Cosine similarity",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a concept from Bayesian statistics",
+      "answers": [
+        {
+          "text": "Prior",
+          "aliases": [
+            "prior distribution",
+            "prior probability"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Posterior",
+          "aliases": [
+            "posterior distribution",
+            "posterior probability"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Likelihood",
+          "aliases": [
+            "likelihood function"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Bayes' theorem",
+          "aliases": [
+            "Bayes' rule",
+            "Bayes's theorem"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Conjugate prior",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Bayes factor",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Credible interval",
+          "aliases": [
+            "credible region",
+            "Bayesian confidence interval"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Maximum a posteriori estimate",
+          "aliases": [
+            "MAP",
+            "MAP estimate",
+            "posterior mode"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Posterior predictive distribution",
+          "aliases": [
+            "posterior predictive"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Prior predictive distribution",
+          "aliases": [
+            "prior predictive"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Marginal likelihood",
+          "aliases": [
+            "evidence",
+            "model evidence"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Markov chain Monte Carlo",
+          "aliases": [
+            "MCMC"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Gibbs sampling",
+          "aliases": [
+            "Gibbs sampler"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Metropolis–Hastings algorithm",
+          "aliases": [
+            "Metropolis–Hastings",
+            "Metropolis algorithm"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Hamiltonian Monte Carlo",
+          "aliases": [
+            "HMC",
+            "NUTS",
+            "No-U-Turn sampler"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Hierarchical model",
+          "aliases": [
+            "hierarchical Bayesian model",
+            "multilevel model"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Uninformative prior",
+          "aliases": [
+            "non-informative prior",
+            "flat prior",
+            "vague prior",
+            "diffuse prior"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Informative prior",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Jeffreys prior",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Improper prior",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Empirical Bayes",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Highest posterior density interval",
+          "aliases": [
+            "HPD interval",
+            "highest density interval",
+            "HDI"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Variational inference",
+          "aliases": [
+            "variational Bayes"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Hyperparameter",
+          "aliases": [
+            "hyperprior"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Shrinkage",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Bayesian updating",
+          "aliases": [
+            "belief updating"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Posterior mean",
+          "aliases": [
+            "Bayes estimator"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Beta-binomial model",
+          "aliases": [
+            "beta-binomial"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Subjective probability",
+          "aliases": [
+            "degree of belief"
+          ],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a parameter estimation method or estimator",
+      "answers": [
+        {
+          "text": "Maximum likelihood estimation",
+          "aliases": [
+            "MLE",
+            "maximum likelihood"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Method of moments",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Least squares",
+          "aliases": [
+            "ordinary least squares",
+            "OLS",
+            "least squares estimation"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Weighted least squares",
+          "aliases": [
+            "WLS"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Generalized least squares",
+          "aliases": [
+            "GLS"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Maximum a posteriori estimation",
+          "aliases": [
+            "MAP",
+            "MAP estimation"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Bayesian estimation",
+          "aliases": [
+            "Bayes estimator",
+            "posterior mean"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Generalized method of moments",
+          "aliases": [
+            "GMM"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Expectation–maximization algorithm",
+          "aliases": [
+            "EM algorithm",
+            "EM"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "M-estimation",
+          "aliases": [
+            "M-estimator"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Jackknife",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Bootstrap",
+          "aliases": [
+            "bootstrapping"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Restricted maximum likelihood",
+          "aliases": [
+            "REML"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Quasi-likelihood",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Kernel density estimation",
+          "aliases": [
+            "KDE"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Kaplan–Meier estimator",
+          "aliases": [
+            "product-limit estimator"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Two-stage least squares",
+          "aliases": [
+            "2SLS",
+            "instrumental variables estimation",
+            "IV estimation"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Least absolute deviations",
+          "aliases": [
+            "LAD",
+            "least absolute errors"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Penalized likelihood",
+          "aliases": [
+            "penalized maximum likelihood"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Minimum-variance unbiased estimator",
+          "aliases": [
+            "MVUE",
+            "UMVUE"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "James–Stein estimator",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Horvitz–Thompson estimator",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Minimum chi-square estimation",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Sample mean",
+          "aliases": [
+            "x-bar"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Sample proportion",
+          "aliases": [
+            "p-hat"
+          ],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a multivariate statistical technique",
+      "answers": [
+        {
+          "text": "Principal component analysis",
+          "aliases": [
+            "PCA"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Factor analysis",
+          "aliases": [
+            "exploratory factor analysis",
+            "EFA"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Confirmatory factor analysis",
+          "aliases": [
+            "CFA"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Cluster analysis",
+          "aliases": [
+            "clustering"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "K-means clustering",
+          "aliases": [
+            "k-means"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Hierarchical clustering",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Linear discriminant analysis",
+          "aliases": [
+            "LDA",
+            "discriminant analysis",
+            "Fisher's linear discriminant"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Quadratic discriminant analysis",
+          "aliases": [
+            "QDA"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Canonical correlation analysis",
+          "aliases": [
+            "CCA"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "MANOVA",
+          "aliases": [
+            "multivariate analysis of variance"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "MANCOVA",
+          "aliases": [
+            "multivariate analysis of covariance"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Multidimensional scaling",
+          "aliases": [
+            "MDS"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Correspondence analysis",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Independent component analysis",
+          "aliases": [
+            "ICA"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "t-SNE",
+          "aliases": [
+            "t-distributed stochastic neighbor embedding"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "UMAP",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Structural equation modeling",
+          "aliases": [
+            "SEM"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Path analysis",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Multiple regression",
+          "aliases": [
+            "multivariate regression",
+            "multivariable regression"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Hotelling's T-squared test",
+          "aliases": [
+            "Hotelling's T²"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Partial least squares",
+          "aliases": [
+            "PLS"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Singular value decomposition",
+          "aliases": [
+            "SVD"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Gaussian mixture model",
+          "aliases": [
+            "GMM",
+            "mixture model"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Latent class analysis",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Mahalanobis distance",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Non-negative matrix factorization",
+          "aliases": [
+            "NMF"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "DBSCAN",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a concept or model from time series analysis",
+      "answers": [
+        {
+          "text": "Autocorrelation",
+          "aliases": [
+            "serial correlation",
+            "ACF",
+            "autocorrelation function"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Partial autocorrelation",
+          "aliases": [
+            "PACF"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Stationarity",
+          "aliases": [
+            "stationary"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Seasonality",
+          "aliases": [
+            "seasonal component",
+            "seasonal variation"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Trend",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "ARIMA",
+          "aliases": [
+            "autoregressive integrated moving average",
+            "Box–Jenkins"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Autoregressive model",
+          "aliases": [
+            "AR model",
+            "AR"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Moving average",
+          "aliases": [
+            "moving-average model",
+            "MA model",
+            "MA",
+            "rolling average"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "ARMA",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "SARIMA",
+          "aliases": [
+            "seasonal ARIMA"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "GARCH",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "ARCH",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Exponential smoothing",
+          "aliases": [
+            "simple exponential smoothing"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Holt–Winters",
+          "aliases": [
+            "triple exponential smoothing",
+            "Holt–Winters method"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Vector autoregression",
+          "aliases": [
+            "VAR"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Kalman filter",
+          "aliases": [
+            "state-space model"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Unit root",
+          "aliases": [
+            "Dickey–Fuller test",
+            "augmented Dickey–Fuller test",
+            "ADF test"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Differencing",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "White noise",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Random walk",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Cointegration",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Spectral analysis",
+          "aliases": [
+            "periodogram",
+            "Fourier analysis"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Lag",
+          "aliases": [
+            "lag operator",
+            "backshift operator",
+            "lagged variable"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Forecasting",
+          "aliases": [
+            "forecast"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Cyclical component",
+          "aliases": [
+            "cycle",
+            "business cycle"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Seasonal decomposition",
+          "aliases": [
+            "decomposition",
+            "STL decomposition",
+            "classical decomposition"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Granger causality",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a famous paradox, puzzle, or fallacy in probability and statistics",
+      "answers": [
+        {
+          "text": "Simpson's paradox",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Monty Hall problem",
+          "aliases": [
+            "Monty Hall paradox",
+            "Monty Hall"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Gambler's fallacy",
+          "aliases": [
+            "Monte Carlo fallacy"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Birthday paradox",
+          "aliases": [
+            "birthday problem"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Base rate fallacy",
+          "aliases": [
+            "base rate neglect"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Prosecutor's fallacy",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Berkson's paradox",
+          "aliases": [
+            "Berkson's bias"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Regression to the mean",
+          "aliases": [
+            "regression fallacy",
+            "regression toward the mean"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Ecological fallacy",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Correlation does not imply causation",
+          "aliases": [
+            "correlation vs causation",
+            "correlation is not causation",
+            "cum hoc ergo propter hoc",
+            "false cause"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "St. Petersburg paradox",
+          "aliases": [
+            "Saint Petersburg paradox"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Lindley's paradox",
+          "aliases": [
+            "Jeffreys–Lindley paradox"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Stein's paradox",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Inspection paradox",
+          "aliases": [
+            "waiting time paradox",
+            "bus paradox"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Friendship paradox",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Bertrand's paradox",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Bertrand's box paradox",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Boy or girl paradox",
+          "aliases": [
+            "two-child problem"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Two envelopes problem",
+          "aliases": [
+            "two envelopes paradox",
+            "exchange paradox"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Sleeping Beauty problem",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hot hand fallacy",
+          "aliases": [
+            "hot hand"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Texas sharpshooter fallacy",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Will Rogers phenomenon",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Ellsberg paradox",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Allais paradox",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Lord's paradox",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Survivorship bias",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Borel–Kolmogorov paradox",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Low birth-weight paradox",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Law of small numbers",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a word used to describe the shape of a distribution",
+      "answers": [
+        {
+          "text": "Symmetric",
+          "aliases": [
+            "symmetrical"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Skewed right",
+          "aliases": [
+            "right-skewed",
+            "positively skewed",
+            "positive skew"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Skewed left",
+          "aliases": [
+            "left-skewed",
+            "negatively skewed",
+            "negative skew"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Skewed",
+          "aliases": [
+            "asymmetric",
+            "asymmetrical"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Unimodal",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Bimodal",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Trimodal",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Multimodal",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Uniform",
+          "aliases": [
+            "rectangular",
+            "flat"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Bell-shaped",
+          "aliases": [
+            "bell curve",
+            "normal",
+            "Gaussian",
+            "mound-shaped"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Heavy-tailed",
+          "aliases": [
+            "fat-tailed",
+            "long-tailed"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Light-tailed",
+          "aliases": [
+            "thin-tailed",
+            "short-tailed"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Leptokurtic",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Platykurtic",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Mesokurtic",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "J-shaped",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "U-shaped",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Triangular",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    }
+  ]
+}

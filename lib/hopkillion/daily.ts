@@ -15,6 +15,7 @@ import {
     SECONDS_PER_PROMPT,
     type Rarity,
 } from "@/lib/hopkillion/rules";
+import { scopeFilter } from "@/lib/hopkillion/subjects";
 import { seeded } from "@/lib/rng";
 import { courses, dailyDives, divePlays, questions, responses, type Answer } from "@/lib/schema";
 import { newId } from "@/lib/text";
@@ -445,8 +446,11 @@ export async function leaderboard(day: string): Promise<LeaderboardRow[]> {
 // Practice
 // ---------------------------------------------------------------------------
 
-/** A random question from a course (or any course), never one in today's dive. */
-export async function practiceQuestion(courseId: string | null, exclude: string[] = []) {
+/**
+ * A random question from a subject, a course or anywhere (see parseScope),
+ * never one in today's dive.
+ */
+export async function practiceQuestion(scope: string | null, exclude: string[] = []) {
     const todays = new Set(await diveQuestionIds(today()));
     const database = await db();
     const rows = await database
@@ -457,7 +461,7 @@ export async function practiceQuestion(courseId: string | null, exclude: string[
             and(
                 eq(questions.status, "active"),
                 sql`${questions.score} > ${REMOVAL_THRESHOLD}`,
-                courseId ? eq(questions.courseId, courseId) : undefined,
+                scopeFilter(scope),
             ),
         );
     const skip = new Set(exclude);

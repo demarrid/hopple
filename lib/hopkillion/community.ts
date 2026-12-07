@@ -2,6 +2,7 @@ import { and, asc, desc, eq, sql } from "drizzle-orm";
 
 import { db, query } from "@/lib/db";
 import { answerKey, COMMUNITY_POOL_THRESHOLD, MIN_ANSWERS, parseAnswerLines, REMOVAL_THRESHOLD } from "@/lib/hopkillion/rules";
+import { scopeFilter } from "@/lib/hopkillion/subjects";
 import { courses, questions, questionVotes, users, type Answer } from "@/lib/schema";
 import { newId, normalize, slugify } from "@/lib/text";
 
@@ -35,7 +36,8 @@ export type QuestionListItem = {
 
 export async function listQuestions(options: {
     viewerId: string | null;
-    courseId?: string | null;
+    /** A course id, "subject:<id>", or nothing for every course. */
+    scope?: string | null;
     sort?: "top" | "new";
     source?: "community" | "all";
     limit?: number;
@@ -54,7 +56,7 @@ export async function listQuestions(options: {
         .where(
             and(
                 eq(questions.status, "active"),
-                options.courseId ? eq(questions.courseId, options.courseId) : undefined,
+                scopeFilter(options.scope),
                 options.source === "community" ? eq(questions.source, "community") : undefined,
             ),
         )

@@ -39,7 +39,7 @@ export default function Home() {
                     </div>
                     <h2>Hopkillion</h2>
                     <p className="muted">
-                        Seven course prompts, 25 seconds each. Name something right — and the fewer people who said it,
+                        Seven trivia prompts, 25 seconds each. Name something right — and the fewer people who said it,
                         the more it&apos;s worth. Daily leaderboard; questions written and voted on by students.
                     </p>
                     <span className="pill">Daily · sign in to rank</span>

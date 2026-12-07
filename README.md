@@ -3,7 +3,7 @@
 Daily games for Hopkins.
 
 - **Hopple**: Contexto for Hopkins. There is one secret building, place, group or body per day, and each guess is ranked by how close it is.
-- **Hopkillion**: a Krillion-style daily dive. You get seven course prompts with 25 seconds each, and a correct answer scores more the fewer of today's divers gave it. There is a daily leaderboard. Students write questions and vote on them; a community question joins the daily pool at +3.
+- **Hopkillion**: a Krillion-style daily dive. You get seven prompts with 25 seconds each, and a correct answer scores more the fewer of today's divers gave it. There is a daily leaderboard. Prompts come from ten broad subjects (Biology, Mathematics, Philosophy, Statistics, Psychology, Physics, Computer Science, World History, Geography, Literature) and the Hopkins courses under them. Practice lets you pick a whole subject or a single course. Students write questions and vote on them; a community question joins the daily pool at +3.
 - **Wormparty**: a word-bomb party game with a worm. Rooms use four-letter codes, and you can play as a guest.
 
 Sign-in uses a jh.edu address and a six-digit code sent through Resend. There are no passwords. A session lasts until you sign out. Only a keyed HMAC of your email is stored. The design follows jhusga.org's forum login (`lib/login.ts` there).
@@ -24,6 +24,9 @@ Without `DATABASE_URL`, development uses an embedded PGlite database in `./.pgli
 ## Data
 
 - `data/hopkillion/<course>.json`: the starter question bank, one file per course. `scripts/build-data.mjs` bundles it into `lib/generated/` before dev and build. Edited seed questions keep their votes and play history.
+  - A course belongs to the subject its `department` names (see `lib/hopkillion/subjects.ts`). A file whose course `id` is a subject's id (`biology.json`, `world-history.json`, …) is that subject's general bank, so pickers show it as the subject and not as a course.
+  - To add a subject, add it to `SUBJECTS` and give it a bank or a course with that department.
+  - Answer matching ignores case, accents, punctuation and spacing ("hashtable" is "Hash table") and forgives a typo or two on longer answers, so aliases are only for genuinely different names.
 - `data/hopple/entities.json`: the hopple vocabulary. Entries marked `daily: true` are candidates for the secret. Similarity is calculated in `lib/hopple/game.ts` from kind, tags, campus, `related` links, distance and description overlap.
 
 ## Deploy (Vercel)

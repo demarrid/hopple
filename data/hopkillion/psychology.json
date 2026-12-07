@@ -1,0 +1,3853 @@
+{
+  "course": {
+    "id": "psychology",
+    "code": "",
+    "name": "Psychology",
+    "year": "",
+    "department": "Psychology"
+  },
+  "questions": [
+    {
+      "prompt": "Name a neurotransmitter",
+      "answers": [
+        {
+          "text": "Dopamine",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Serotonin",
+          "aliases": [
+            "5-HT",
+            "5-hydroxytryptamine"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Norepinephrine",
+          "aliases": [
+            "noradrenaline"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Epinephrine",
+          "aliases": [
+            "adrenaline"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Acetylcholine",
+          "aliases": [
+            "ACh"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "GABA",
+          "aliases": [
+            "gamma-aminobutyric acid"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Glutamate",
+          "aliases": [
+            "glutamic acid"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Glycine",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Histamine",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Endorphins",
+          "aliases": [
+            "beta-endorphin"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Enkephalins",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Dynorphin",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Substance P",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Oxytocin",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Vasopressin",
+          "aliases": [
+            "antidiuretic hormone",
+            "ADH"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Endocannabinoids",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Anandamide",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "2-AG",
+          "aliases": [
+            "2-arachidonoylglycerol"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Nitric oxide",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Carbon monoxide",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Adenosine",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "ATP",
+          "aliases": [
+            "adenosine triphosphate"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Aspartate",
+          "aliases": [
+            "aspartic acid"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "D-serine",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Orexin",
+          "aliases": [
+            "hypocretin"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Neuropeptide Y",
+          "aliases": [
+            "NPY"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Cholecystokinin",
+          "aliases": [
+            "CCK"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Somatostatin",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a part of the human brain",
+      "answers": [
+        {
+          "text": "Cerebrum",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Cerebellum",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Brainstem",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Medulla oblongata",
+          "aliases": [
+            "medulla"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Pons",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Midbrain",
+          "aliases": [
+            "mesencephalon"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Thalamus",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Hypothalamus",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Hippocampus",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Amygdala",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Corpus callosum",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Cerebral cortex",
+          "aliases": [
+            "cortex",
+            "neocortex"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Frontal lobe",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Prefrontal cortex",
+          "aliases": [
+            "PFC"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Parietal lobe",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Temporal lobe",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Occipital lobe",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Motor cortex",
+          "aliases": [
+            "primary motor cortex"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Somatosensory cortex",
+          "aliases": [
+            "sensory cortex",
+            "primary somatosensory cortex"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Pituitary gland",
+          "aliases": [
+            "pituitary",
+            "hypophysis"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Pineal gland",
+          "aliases": [
+            "pineal"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Basal ganglia",
+          "aliases": [
+            "basal nuclei",
+            "striatum"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Limbic system",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Insula",
+          "aliases": [
+            "insular cortex"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Substantia nigra",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Nucleus accumbens",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Reticular formation",
+          "aliases": [
+            "reticular activating system",
+            "RAS"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Broca's area",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Wernicke's area",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Cingulate cortex",
+          "aliases": [
+            "cingulate gyrus",
+            "anterior cingulate cortex",
+            "ACC"
+          ],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a psychological defense mechanism",
+      "answers": [
+        {
+          "text": "Repression",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Denial",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Projection",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Displacement",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Sublimation",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Rationalization",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Reaction formation",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Regression",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Intellectualization",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Suppression",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Humor",
+          "aliases": [
+            "humour"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Altruism",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Identification",
+          "aliases": [
+            "identification with the aggressor"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Introjection",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Isolation of affect",
+          "aliases": [
+            "isolation"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Undoing",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Splitting",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Dissociation",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Compensation",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Acting out",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Passive aggression",
+          "aliases": [
+            "passive-aggressive behavior"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Idealization",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Devaluation",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Somatization",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Conversion",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Fantasy",
+          "aliases": [
+            "daydreaming",
+            "autistic fantasy"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Projective identification",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Anticipation",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Avoidance",
+          "aliases": [],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a mental disorder listed in the DSM-5",
+      "answers": [
+        {
+          "text": "Major depressive disorder",
+          "aliases": [
+            "depression",
+            "clinical depression",
+            "MDD"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Bipolar disorder",
+          "aliases": [
+            "bipolar",
+            "manic depression",
+            "bipolar I",
+            "bipolar II"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Schizophrenia",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Generalized anxiety disorder",
+          "aliases": [
+            "GAD",
+            "anxiety"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Panic disorder",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Obsessive-compulsive disorder",
+          "aliases": [
+            "OCD"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Post-traumatic stress disorder",
+          "aliases": [
+            "PTSD"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "ADHD",
+          "aliases": [
+            "attention-deficit/hyperactivity disorder",
+            "ADD",
+            "attention deficit disorder"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Autism spectrum disorder",
+          "aliases": [
+            "autism",
+            "ASD"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Anorexia nervosa",
+          "aliases": [
+            "anorexia"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Bulimia nervosa",
+          "aliases": [
+            "bulimia"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Binge-eating disorder",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Borderline personality disorder",
+          "aliases": [
+            "BPD"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Antisocial personality disorder",
+          "aliases": [
+            "ASPD",
+            "sociopathy",
+            "psychopathy"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Narcissistic personality disorder",
+          "aliases": [
+            "NPD"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Social anxiety disorder",
+          "aliases": [
+            "social phobia"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Specific phobia",
+          "aliases": [
+            "phobia"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Agoraphobia",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Dissociative identity disorder",
+          "aliases": [
+            "DID",
+            "multiple personality disorder"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Insomnia disorder",
+          "aliases": [
+            "insomnia"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Schizoaffective disorder",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Persistent depressive disorder",
+          "aliases": [
+            "dysthymia"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Cyclothymic disorder",
+          "aliases": [
+            "cyclothymia"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Body dysmorphic disorder",
+          "aliases": [
+            "BDD"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Hoarding disorder",
+          "aliases": [
+            "hoarding"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Trichotillomania",
+          "aliases": [
+            "hair-pulling disorder"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Tourette's disorder",
+          "aliases": [
+            "Tourette syndrome",
+            "Tourette's"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Conduct disorder",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Oppositional defiant disorder",
+          "aliases": [
+            "ODD"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Substance use disorder",
+          "aliases": [
+            "addiction",
+            "alcohol use disorder",
+            "alcoholism"
+          ],
+          "commonness": 3
+        }
+      ]
+    },
+    {
+      "prompt": "Name a famous psychologist",
+      "answers": [
+        {
+          "text": "Sigmund Freud",
+          "aliases": [
+            "Freud"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Anna Freud",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Carl Jung",
+          "aliases": [
+            "Jung"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "B. F. Skinner",
+          "aliases": [
+            "Skinner",
+            "Burrhus Frederic Skinner"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Ivan Pavlov",
+          "aliases": [
+            "Pavlov"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Jean Piaget",
+          "aliases": [
+            "Piaget"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Abraham Maslow",
+          "aliases": [
+            "Maslow"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Carl Rogers",
+          "aliases": [
+            "Rogers"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Stanley Milgram",
+          "aliases": [
+            "Milgram"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Philip Zimbardo",
+          "aliases": [
+            "Zimbardo"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Albert Bandura",
+          "aliases": [
+            "Bandura"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "John B. Watson",
+          "aliases": [
+            "John Watson"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Wilhelm Wundt",
+          "aliases": [
+            "Wundt"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "William James",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Erik Erikson",
+          "aliases": [
+            "Erikson"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Solomon Asch",
+          "aliases": [
+            "Asch"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Daniel Kahneman",
+          "aliases": [
+            "Kahneman"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Amos Tversky",
+          "aliases": [
+            "Tversky"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Martin Seligman",
+          "aliases": [
+            "Seligman"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Mary Ainsworth",
+          "aliases": [
+            "Ainsworth"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "John Bowlby",
+          "aliases": [
+            "Bowlby"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Harry Harlow",
+          "aliases": [
+            "Harlow"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Leon Festinger",
+          "aliases": [
+            "Festinger"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Lev Vygotsky",
+          "aliases": [
+            "Vygotsky"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Alfred Adler",
+          "aliases": [
+            "Adler"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Lawrence Kohlberg",
+          "aliases": [
+            "Kohlberg"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Edward Thorndike",
+          "aliases": [
+            "Thorndike"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Aaron Beck",
+          "aliases": [
+            "Beck"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Elizabeth Loftus",
+          "aliases": [
+            "Loftus"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Hermann Ebbinghaus",
+          "aliases": [
+            "Ebbinghaus"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a stage from Piaget's, Freud's, Erikson's or Kohlberg's stage theories",
+      "answers": [
+        {
+          "text": "Sensorimotor",
+          "aliases": [
+            "sensorimotor stage"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Preoperational",
+          "aliases": [
+            "preoperational stage"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Concrete operational",
+          "aliases": [
+            "concrete operational stage",
+            "concrete operations"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Formal operational",
+          "aliases": [
+            "formal operational stage",
+            "formal operations"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Oral stage",
+          "aliases": [
+            "oral"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Anal stage",
+          "aliases": [
+            "anal"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Phallic stage",
+          "aliases": [
+            "phallic"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Latency stage",
+          "aliases": [
+            "latency",
+            "latent stage",
+            "latent period"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Genital stage",
+          "aliases": [
+            "genital"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Trust vs. mistrust",
+          "aliases": [
+            "trust versus mistrust",
+            "basic trust vs mistrust",
+            "trust"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Autonomy vs. shame and doubt",
+          "aliases": [
+            "autonomy versus shame and doubt",
+            "autonomy vs shame",
+            "autonomy"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Initiative vs. guilt",
+          "aliases": [
+            "initiative versus guilt",
+            "initiative"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Industry vs. inferiority",
+          "aliases": [
+            "industry versus inferiority",
+            "industry"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Identity vs. role confusion",
+          "aliases": [
+            "identity versus role confusion",
+            "identity vs confusion",
+            "identity crisis",
+            "identity"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Intimacy vs. isolation",
+          "aliases": [
+            "intimacy versus isolation",
+            "intimacy"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Generativity vs. stagnation",
+          "aliases": [
+            "generativity versus stagnation",
+            "generativity"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Integrity vs. despair",
+          "aliases": [
+            "ego integrity vs despair",
+            "integrity versus despair",
+            "integrity"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Preconventional",
+          "aliases": [
+            "preconventional morality",
+            "preconventional level"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Conventional",
+          "aliases": [
+            "conventional morality",
+            "conventional level"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Postconventional",
+          "aliases": [
+            "postconventional morality",
+            "postconventional level"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Obedience and punishment orientation",
+          "aliases": [
+            "obedience and punishment",
+            "punishment and obedience"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Self-interest orientation",
+          "aliases": [
+            "self-interest",
+            "individualism and exchange",
+            "instrumental relativist orientation"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Interpersonal accord and conformity",
+          "aliases": [
+            "good boy good girl",
+            "good boy/good girl orientation",
+            "interpersonal concordance"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Authority and social-order maintenance",
+          "aliases": [
+            "law and order",
+            "law and order orientation",
+            "social-order maintenance"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Social contract orientation",
+          "aliases": [
+            "social contract"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Universal ethical principles",
+          "aliases": [
+            "universal ethical principle orientation",
+            "universal principles"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a cognitive bias or heuristic",
+      "answers": [
+        {
+          "text": "Confirmation bias",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Availability heuristic",
+          "aliases": [
+            "availability bias"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Representativeness heuristic",
+          "aliases": [
+            "representativeness"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Anchoring",
+          "aliases": [
+            "anchoring bias",
+            "anchoring effect",
+            "anchoring and adjustment"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Hindsight bias",
+          "aliases": [
+            "I-knew-it-all-along effect"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Overconfidence",
+          "aliases": [
+            "overconfidence bias",
+            "overconfidence effect"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Fundamental attribution error",
+          "aliases": [
+            "correspondence bias",
+            "FAE"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Self-serving bias",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Framing effect",
+          "aliases": [
+            "framing"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Sunk cost fallacy",
+          "aliases": [
+            "sunk cost effect",
+            "sunk cost"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Gambler's fallacy",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Bandwagon effect",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Dunning-Kruger effect",
+          "aliases": [
+            "Dunning-Kruger"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Optimism bias",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Negativity bias",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Status quo bias",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Loss aversion",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Halo effect",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Actor-observer bias",
+          "aliases": [
+            "actor-observer effect",
+            "actor-observer asymmetry"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Base rate fallacy",
+          "aliases": [
+            "base rate neglect"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Belief perseverance",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "False consensus effect",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Illusory correlation",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Just-world hypothesis",
+          "aliases": [
+            "just-world fallacy",
+            "belief in a just world",
+            "just-world bias"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Endowment effect",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "In-group bias",
+          "aliases": [
+            "in-group favoritism",
+            "in-group favouritism"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Planning fallacy",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Spotlight effect",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Affect heuristic",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Illusion of control",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a type of memory",
+      "answers": [
+        {
+          "text": "Short-term memory",
+          "aliases": [
+            "STM"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Long-term memory",
+          "aliases": [
+            "LTM"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Working memory",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Sensory memory",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Iconic memory",
+          "aliases": [
+            "visual sensory memory"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Echoic memory",
+          "aliases": [
+            "auditory sensory memory"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Haptic memory",
+          "aliases": [
+            "tactile memory"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Explicit memory",
+          "aliases": [
+            "declarative memory"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Implicit memory",
+          "aliases": [
+            "nondeclarative memory"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Episodic memory",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Semantic memory",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Procedural memory",
+          "aliases": [
+            "muscle memory"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Autobiographical memory",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Flashbulb memory",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Prospective memory",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Retrospective memory",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Eidetic memory",
+          "aliases": [
+            "photographic memory"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Priming",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "False memory",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Source memory",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Spatial memory",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Emotional memory",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a term from classical or operant conditioning",
+      "answers": [
+        {
+          "text": "Unconditioned stimulus",
+          "aliases": [
+            "UCS",
+            "US"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Conditioned stimulus",
+          "aliases": [
+            "CS"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Unconditioned response",
+          "aliases": [
+            "UCR",
+            "UR"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Conditioned response",
+          "aliases": [
+            "CR"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Neutral stimulus",
+          "aliases": [
+            "NS"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Acquisition",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Extinction",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Extinction burst",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Spontaneous recovery",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Stimulus generalization",
+          "aliases": [
+            "generalization"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Stimulus discrimination",
+          "aliases": [
+            "discrimination"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Higher-order conditioning",
+          "aliases": [
+            "second-order conditioning"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Conditioned taste aversion",
+          "aliases": [
+            "taste aversion",
+            "Garcia effect"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Counterconditioning",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Positive reinforcement",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Negative reinforcement",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Positive punishment",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Negative punishment",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Shaping",
+          "aliases": [
+            "successive approximations"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Chaining",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Primary reinforcer",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Secondary reinforcer",
+          "aliases": [
+            "conditioned reinforcer"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Continuous reinforcement",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Partial reinforcement",
+          "aliases": [
+            "intermittent reinforcement"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Fixed-ratio schedule",
+          "aliases": [
+            "fixed ratio",
+            "FR"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Variable-ratio schedule",
+          "aliases": [
+            "variable ratio",
+            "VR"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Fixed-interval schedule",
+          "aliases": [
+            "fixed interval",
+            "FI"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Variable-interval schedule",
+          "aliases": [
+            "variable interval",
+            "VI"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Discriminative stimulus",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Skinner box",
+          "aliases": [
+            "operant chamber"
+          ],
+          "commonness": 3
+        }
+      ]
+    },
+    {
+      "prompt": "Name a psychological test or assessment",
+      "answers": [
+        {
+          "text": "MMPI",
+          "aliases": [
+            "Minnesota Multiphasic Personality Inventory",
+            "MMPI-2"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Rorschach inkblot test",
+          "aliases": [
+            "Rorschach",
+            "inkblot test"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Thematic Apperception Test",
+          "aliases": [
+            "TAT"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Myers-Briggs Type Indicator",
+          "aliases": [
+            "Myers-Briggs",
+            "MBTI"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Big Five Inventory",
+          "aliases": [
+            "BFI",
+            "Big Five test",
+            "OCEAN test"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "NEO Personality Inventory",
+          "aliases": [
+            "NEO-PI-R",
+            "NEO-PI"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "16PF",
+          "aliases": [
+            "Sixteen Personality Factor Questionnaire"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "HEXACO",
+          "aliases": [
+            "HEXACO-PI-R"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Eysenck Personality Questionnaire",
+          "aliases": [
+            "EPQ"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Enneagram",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "IQ test",
+          "aliases": [
+            "intelligence test"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "WAIS",
+          "aliases": [
+            "Wechsler Adult Intelligence Scale",
+            "Wechsler"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "WISC",
+          "aliases": [
+            "Wechsler Intelligence Scale for Children"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Stanford-Binet",
+          "aliases": [
+            "Stanford-Binet Intelligence Scales",
+            "Binet-Simon"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Raven's Progressive Matrices",
+          "aliases": [
+            "Raven's matrices",
+            "Ravens"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Woodcock-Johnson",
+          "aliases": [
+            "Woodcock-Johnson Tests of Cognitive Abilities"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Beck Depression Inventory",
+          "aliases": [
+            "BDI"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Hamilton Rating Scale for Depression",
+          "aliases": [
+            "HAM-D",
+            "Hamilton Depression Rating Scale",
+            "HDRS"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "PHQ-9",
+          "aliases": [
+            "Patient Health Questionnaire"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "GAD-7",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Mini-Mental State Examination",
+          "aliases": [
+            "MMSE",
+            "Mini-Mental"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Millon Clinical Multiaxial Inventory",
+          "aliases": [
+            "MCMI"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Psychopathy Checklist",
+          "aliases": [
+            "PCL-R",
+            "Hare Psychopathy Checklist"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Implicit Association Test",
+          "aliases": [
+            "IAT"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Stroop test",
+          "aliases": [
+            "Stroop task"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Wisconsin Card Sorting Test",
+          "aliases": [
+            "WCST"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Bender-Gestalt test",
+          "aliases": [
+            "Bender-Gestalt",
+            "Bender Visual-Motor Gestalt Test"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Draw-a-Person test",
+          "aliases": [
+            "Draw-a-Person"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "House-Tree-Person test",
+          "aliases": [
+            "HTP"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Sentence completion test",
+          "aliases": [
+            "Rotter Incomplete Sentences Blank"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name an optical illusion",
+      "answers": [
+        {
+          "text": "Müller-Lyer illusion",
+          "aliases": [
+            "Muller-Lyer",
+            "Mueller-Lyer illusion"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Ponzo illusion",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Ebbinghaus illusion",
+          "aliases": [
+            "Titchener circles"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Necker cube",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Kanizsa triangle",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Rubin's vase",
+          "aliases": [
+            "face-vase illusion",
+            "faces or vase",
+            "vase illusion"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Ames room",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Café wall illusion",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hermann grid",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Zöllner illusion",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Poggendorff illusion",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Moon illusion",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Penrose triangle",
+          "aliases": [
+            "impossible triangle",
+            "tribar"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Impossible trident",
+          "aliases": [
+            "blivet",
+            "devil's tuning fork"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Duck-rabbit illusion",
+          "aliases": [
+            "duck-rabbit",
+            "rabbit-duck"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "My Wife and My Mother-in-Law",
+          "aliases": [
+            "old woman young woman",
+            "young girl old woman",
+            "wife and mother-in-law"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "The dress",
+          "aliases": [
+            "blue and black dress",
+            "white and gold dress"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Spinning dancer",
+          "aliases": [
+            "silhouette illusion"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Checker shadow illusion",
+          "aliases": [
+            "Adelson's checkerboard",
+            "checkerboard illusion"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Fraser spiral",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hering illusion",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Ehrenstein illusion",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Waterfall illusion",
+          "aliases": [
+            "motion aftereffect"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Phi phenomenon",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Shepard tables",
+          "aliases": [
+            "turning the tables"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Jastrow illusion",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hollow-face illusion",
+          "aliases": [
+            "hollow mask illusion"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Troxler fading",
+          "aliases": [
+            "Troxler effect"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Benham's top",
+          "aliases": [
+            "Benham's disk"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Rotating snakes",
+          "aliases": [],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a Gestalt principle of perception or a depth cue",
+      "answers": [
+        {
+          "text": "Proximity",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Similarity",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Closure",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Continuity",
+          "aliases": [
+            "good continuation",
+            "continuation"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Common fate",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Figure-ground",
+          "aliases": [
+            "figure and ground",
+            "figure-ground relationship"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Prägnanz",
+          "aliases": [
+            "law of Pragnanz",
+            "good figure",
+            "simplicity",
+            "law of simplicity"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Symmetry",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Common region",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Connectedness",
+          "aliases": [
+            "uniform connectedness",
+            "element connectedness"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Past experience",
+          "aliases": [
+            "familiarity"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Synchrony",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Binocular disparity",
+          "aliases": [
+            "retinal disparity",
+            "stereopsis"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Convergence",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Accommodation",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Linear perspective",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Relative size",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Familiar size",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Interposition",
+          "aliases": [
+            "occlusion",
+            "overlap"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Texture gradient",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Shading",
+          "aliases": [
+            "light and shadow",
+            "shadow"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Motion parallax",
+          "aliases": [
+            "relative motion"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Aerial perspective",
+          "aliases": [
+            "atmospheric perspective",
+            "haze"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Relative height",
+          "aliases": [
+            "height in the visual field",
+            "elevation"
+          ],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a type of intelligence proposed in a psychological theory",
+      "answers": [
+        {
+          "text": "Linguistic",
+          "aliases": [
+            "linguistic intelligence",
+            "verbal-linguistic",
+            "verbal",
+            "word smart"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Logical-mathematical",
+          "aliases": [
+            "logical-mathematical intelligence",
+            "logical",
+            "mathematical"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Spatial",
+          "aliases": [
+            "spatial intelligence",
+            "visual-spatial"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Musical",
+          "aliases": [
+            "musical intelligence",
+            "musical-rhythmic"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Bodily-kinesthetic",
+          "aliases": [
+            "bodily-kinesthetic intelligence",
+            "kinesthetic",
+            "bodily"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Interpersonal",
+          "aliases": [
+            "interpersonal intelligence"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Intrapersonal",
+          "aliases": [
+            "intrapersonal intelligence"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Naturalistic",
+          "aliases": [
+            "naturalistic intelligence",
+            "naturalist"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Existential",
+          "aliases": [
+            "existential intelligence"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Analytical",
+          "aliases": [
+            "analytical intelligence",
+            "componential"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Creative",
+          "aliases": [
+            "creative intelligence",
+            "experiential"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Practical",
+          "aliases": [
+            "practical intelligence",
+            "contextual"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Fluid intelligence",
+          "aliases": [
+            "fluid"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Crystallized intelligence",
+          "aliases": [
+            "crystallized"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Emotional intelligence",
+          "aliases": [
+            "EQ",
+            "EI"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "General intelligence",
+          "aliases": [
+            "g factor",
+            "Spearman's g"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Social intelligence",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Cultural intelligence",
+          "aliases": [
+            "CQ"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a research method or study design used in psychology",
+      "answers": [
+        {
+          "text": "Experiment",
+          "aliases": [
+            "controlled experiment",
+            "laboratory experiment",
+            "true experiment"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Case study",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Survey",
+          "aliases": [
+            "questionnaire"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Naturalistic observation",
+          "aliases": [
+            "observation",
+            "observational study"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Laboratory observation",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Participant observation",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Correlational study",
+          "aliases": [
+            "correlational research",
+            "correlation"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Longitudinal study",
+          "aliases": [
+            "longitudinal"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Cross-sectional study",
+          "aliases": [
+            "cross-sectional"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Cross-sequential design",
+          "aliases": [
+            "cross-sequential",
+            "cohort-sequential",
+            "sequential design"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Meta-analysis",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Twin study",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Adoption study",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Quasi-experiment",
+          "aliases": [
+            "quasi-experimental design"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Field experiment",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Interview",
+          "aliases": [
+            "structured interview",
+            "clinical interview"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Focus group",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Double-blind study",
+          "aliases": [
+            "double-blind"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Single-blind study",
+          "aliases": [
+            "single-blind"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Randomized controlled trial",
+          "aliases": [
+            "RCT"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Within-subjects design",
+          "aliases": [
+            "within-subjects",
+            "repeated measures"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Between-subjects design",
+          "aliases": [
+            "between-subjects",
+            "independent groups"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Single-subject design",
+          "aliases": [
+            "single-case design",
+            "ABAB design",
+            "small-n design",
+            "n-of-1"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Content analysis",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Archival research",
+          "aliases": [
+            "archival study"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Ethnography",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Neuroimaging",
+          "aliases": [
+            "brain imaging",
+            "fMRI"
+          ],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a sleep disorder",
+      "answers": [
+        {
+          "text": "Insomnia",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Narcolepsy",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Sleep apnea",
+          "aliases": [
+            "obstructive sleep apnea",
+            "OSA",
+            "apnea"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Central sleep apnea",
+          "aliases": [
+            "CSA"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Restless legs syndrome",
+          "aliases": [
+            "RLS",
+            "Willis-Ekbom disease"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Sleepwalking",
+          "aliases": [
+            "somnambulism"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Night terrors",
+          "aliases": [
+            "sleep terrors",
+            "pavor nocturnus"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Nightmare disorder",
+          "aliases": [
+            "nightmares"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "REM sleep behavior disorder",
+          "aliases": [
+            "RBD",
+            "REM behavior disorder"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Hypersomnia",
+          "aliases": [
+            "idiopathic hypersomnia",
+            "hypersomnolence disorder"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Circadian rhythm sleep disorder",
+          "aliases": [
+            "circadian rhythm disorder"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Delayed sleep phase syndrome",
+          "aliases": [
+            "delayed sleep phase disorder",
+            "delayed sleep-wake phase disorder",
+            "DSPS"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Advanced sleep phase syndrome",
+          "aliases": [
+            "advanced sleep phase disorder",
+            "ASPS"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Shift work sleep disorder",
+          "aliases": [
+            "shift work disorder"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Jet lag",
+          "aliases": [
+            "jet lag disorder"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Bruxism",
+          "aliases": [
+            "teeth grinding",
+            "sleep bruxism"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Sleep paralysis",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Cataplexy",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Bedwetting",
+          "aliases": [
+            "enuresis",
+            "nocturnal enuresis"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Sleep talking",
+          "aliases": [
+            "somniloquy"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Kleine-Levin syndrome",
+          "aliases": [
+            "sleeping beauty syndrome"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Fatal familial insomnia",
+          "aliases": [
+            "FFI"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Confusional arousals",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Sexsomnia",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Exploding head syndrome",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Sleep-related eating disorder",
+          "aliases": [
+            "SRED"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a famous psychology experiment or study",
+      "answers": [
+        {
+          "text": "Stanford prison experiment",
+          "aliases": [
+            "Stanford prison study",
+            "Zimbardo prison experiment"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Milgram experiment",
+          "aliases": [
+            "Milgram obedience experiment",
+            "obedience study",
+            "Milgram shock experiment"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Little Albert experiment",
+          "aliases": [
+            "Little Albert"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Bobo doll experiment",
+          "aliases": [
+            "Bobo doll",
+            "Bandura's Bobo doll"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Asch conformity experiment",
+          "aliases": [
+            "Asch line experiment",
+            "Asch conformity study"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Pavlov's dogs",
+          "aliases": [
+            "Pavlov's dog experiment"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Harlow's monkeys",
+          "aliases": [
+            "Harlow monkey experiment",
+            "wire mother experiment",
+            "rhesus monkey experiment"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Strange Situation",
+          "aliases": [
+            "Ainsworth's Strange Situation"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Marshmallow test",
+          "aliases": [
+            "Stanford marshmallow experiment"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Robbers Cave experiment",
+          "aliases": [
+            "Robbers Cave"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Rosenhan experiment",
+          "aliases": [
+            "On Being Sane in Insane Places",
+            "Rosenhan study",
+            "pseudopatient study"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Smoke-filled room experiment",
+          "aliases": [
+            "smoky room experiment",
+            "Darley and Latané",
+            "bystander experiment"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Loftus and Palmer car crash study",
+          "aliases": [
+            "Loftus and Palmer",
+            "Loftus car crash",
+            "car crash experiment",
+            "misinformation experiment"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Learned helplessness experiment",
+          "aliases": [
+            "Seligman's dogs",
+            "Seligman learned helplessness"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Cognitive dissonance experiment",
+          "aliases": [
+            "Festinger and Carlsmith",
+            "boring task experiment"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Good Samaritan experiment",
+          "aliases": [
+            "Darley and Batson"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Visual cliff experiment",
+          "aliases": [
+            "visual cliff"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Clark doll test",
+          "aliases": [
+            "doll test",
+            "Clark doll experiment"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Minnesota Twin Study",
+          "aliases": [
+            "Minnesota twin family study"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Tolman's rat maze",
+          "aliases": [
+            "latent learning experiment",
+            "Tolman's cognitive maps"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Split-brain experiments",
+          "aliases": [
+            "split brain",
+            "Sperry split-brain"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Pygmalion experiment",
+          "aliases": [
+            "Rosenthal and Jacobson",
+            "Oak School experiment"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Hawthorne studies",
+          "aliases": [
+            "Hawthorne effect",
+            "Hawthorne experiments"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Phineas Gage",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Patient H.M.",
+          "aliases": [
+            "HM",
+            "Henry Molaison"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Thorndike's puzzle box",
+          "aliases": [
+            "puzzle box",
+            "cat puzzle box"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Sherif autokinetic experiment",
+          "aliases": [
+            "autokinetic effect experiment"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Monster study",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Third Wave experiment",
+          "aliases": [
+            "The Third Wave"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a subfield or school of thought in psychology",
+      "answers": [
+        {
+          "text": "Clinical psychology",
+          "aliases": [
+            "clinical"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Counseling psychology",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Cognitive psychology",
+          "aliases": [
+            "cognitive"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Developmental psychology",
+          "aliases": [
+            "developmental",
+            "child psychology"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Social psychology",
+          "aliases": [
+            "social"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Behaviorism",
+          "aliases": [
+            "behavioral psychology"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Biological psychology",
+          "aliases": [
+            "biopsychology",
+            "physiological psychology",
+            "behavioral neuroscience",
+            "psychobiology"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Neuropsychology",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Cognitive neuroscience",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Forensic psychology",
+          "aliases": [
+            "forensic",
+            "criminal psychology"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Health psychology",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Industrial-organizational psychology",
+          "aliases": [
+            "I/O psychology",
+            "industrial psychology",
+            "organizational psychology"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Educational psychology",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "School psychology",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Sport psychology",
+          "aliases": [
+            "sports psychology"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Evolutionary psychology",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Personality psychology",
+          "aliases": [
+            "personality"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Abnormal psychology",
+          "aliases": [
+            "psychopathology"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Experimental psychology",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Positive psychology",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Cross-cultural psychology",
+          "aliases": [
+            "cultural psychology"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Community psychology",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Environmental psychology",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Comparative psychology",
+          "aliases": [
+            "animal psychology"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Psychometrics",
+          "aliases": [
+            "quantitative psychology"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Humanistic psychology",
+          "aliases": [
+            "humanism",
+            "humanistic"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Psychoanalysis",
+          "aliases": [
+            "psychoanalytic psychology",
+            "psychoanalytic",
+            "psychodynamic psychology",
+            "psychodynamic"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Gestalt psychology",
+          "aliases": [
+            "Gestalt"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Structuralism",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Functionalism",
+          "aliases": [],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a type of psychotherapy or treatment for mental illness",
+      "answers": [
+        {
+          "text": "Cognitive behavioral therapy",
+          "aliases": [
+            "CBT",
+            "cognitive therapy"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Dialectical behavior therapy",
+          "aliases": [
+            "DBT"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Psychoanalysis",
+          "aliases": [
+            "psychoanalytic therapy"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Psychodynamic therapy",
+          "aliases": [
+            "psychodynamic psychotherapy"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Person-centered therapy",
+          "aliases": [
+            "client-centered therapy",
+            "Rogerian therapy",
+            "humanistic therapy"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Behavior therapy",
+          "aliases": [
+            "behavioral therapy",
+            "behavior modification"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Exposure therapy",
+          "aliases": [
+            "exposure and response prevention",
+            "ERP"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Systematic desensitization",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Flooding",
+          "aliases": [
+            "implosion therapy"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Aversion therapy",
+          "aliases": [
+            "aversive conditioning"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Token economy",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "EMDR",
+          "aliases": [
+            "eye movement desensitization and reprocessing"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Acceptance and commitment therapy",
+          "aliases": [
+            "ACT"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Rational emotive behavior therapy",
+          "aliases": [
+            "REBT",
+            "rational emotive therapy"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Mindfulness-based cognitive therapy",
+          "aliases": [
+            "MBCT"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Interpersonal therapy",
+          "aliases": [
+            "IPT"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Family therapy",
+          "aliases": [
+            "family systems therapy"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Couples therapy",
+          "aliases": [
+            "couples counseling",
+            "marriage counseling",
+            "marital therapy"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Group therapy",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Gestalt therapy",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Existential therapy",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Logotherapy",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Narrative therapy",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Solution-focused brief therapy",
+          "aliases": [
+            "solution-focused therapy",
+            "SFBT"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Art therapy",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Music therapy",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Play therapy",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Hypnotherapy",
+          "aliases": [
+            "hypnosis"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Electroconvulsive therapy",
+          "aliases": [
+            "ECT",
+            "electroshock therapy",
+            "shock therapy"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Medication",
+          "aliases": [
+            "drug therapy",
+            "pharmacotherapy",
+            "psychopharmacology",
+            "antidepressants"
+          ],
+          "commonness": 3
+        }
+      ]
+    },
+    {
+      "prompt": "Name a social psychology phenomenon or effect",
+      "answers": [
+        {
+          "text": "Bystander effect",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Conformity",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Obedience",
+          "aliases": [
+            "obedience to authority"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Social loafing",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Social facilitation",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Groupthink",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Group polarization",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Risky shift",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Deindividuation",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Cognitive dissonance",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Foot-in-the-door",
+          "aliases": [
+            "foot-in-the-door technique",
+            "foot-in-the-door effect"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Door-in-the-face",
+          "aliases": [
+            "door-in-the-face technique"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Low-ball technique",
+          "aliases": [
+            "lowballing"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Mere exposure effect",
+          "aliases": [
+            "familiarity principle"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Self-fulfilling prophecy",
+          "aliases": [
+            "Pygmalion effect"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Diffusion of responsibility",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Pluralistic ignorance",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Stereotype threat",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Out-group homogeneity effect",
+          "aliases": [
+            "out-group homogeneity bias",
+            "out-group homogeneity"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "In-group favoritism",
+          "aliases": [
+            "in-group bias",
+            "in-group favouritism"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Scapegoating",
+          "aliases": [
+            "scapegoat theory"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Social identity",
+          "aliases": [
+            "social identity theory"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Reciprocity norm",
+          "aliases": [
+            "norm of reciprocity",
+            "reciprocity"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Social comparison",
+          "aliases": [
+            "social comparison theory"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Fundamental attribution error",
+          "aliases": [
+            "correspondence bias"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Halo effect",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Reactance",
+          "aliases": [
+            "psychological reactance"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Normative social influence",
+          "aliases": [
+            "normative influence"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Informational social influence",
+          "aliases": [
+            "informational influence"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Overjustification effect",
+          "aliases": [],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a phobia by its \"-phobia\" name",
+      "answers": [
+        {
+          "text": "Arachnophobia",
+          "aliases": [
+            "fear of spiders"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Claustrophobia",
+          "aliases": [
+            "fear of enclosed spaces",
+            "fear of small spaces"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Acrophobia",
+          "aliases": [
+            "fear of heights"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Agoraphobia",
+          "aliases": [
+            "fear of open spaces"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Social phobia",
+          "aliases": [
+            "social anxiety disorder"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Trypophobia",
+          "aliases": [
+            "fear of holes"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Coulrophobia",
+          "aliases": [
+            "fear of clowns"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Triskaidekaphobia",
+          "aliases": [
+            "fear of the number 13"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Ophidiophobia",
+          "aliases": [
+            "fear of snakes"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Aerophobia",
+          "aliases": [
+            "aviophobia",
+            "fear of flying"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Aquaphobia",
+          "aliases": [
+            "hydrophobia",
+            "fear of water"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Glossophobia",
+          "aliases": [
+            "fear of public speaking"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Nyctophobia",
+          "aliases": [
+            "achluophobia",
+            "scotophobia",
+            "fear of the dark"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Hemophobia",
+          "aliases": [
+            "hematophobia",
+            "fear of blood"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Trypanophobia",
+          "aliases": [
+            "fear of needles"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Emetophobia",
+          "aliases": [
+            "fear of vomiting"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Mysophobia",
+          "aliases": [
+            "germophobia",
+            "verminophobia",
+            "fear of germs"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Cynophobia",
+          "aliases": [
+            "fear of dogs"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Astraphobia",
+          "aliases": [
+            "astrapophobia",
+            "brontophobia",
+            "tonitrophobia",
+            "fear of thunder",
+            "fear of lightning"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Thanatophobia",
+          "aliases": [
+            "fear of death"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Hippopotomonstrosesquippedaliophobia",
+          "aliases": [
+            "sesquipedalophobia",
+            "fear of long words"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Nomophobia",
+          "aliases": [
+            "fear of being without a phone"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Entomophobia",
+          "aliases": [
+            "insectophobia",
+            "fear of insects"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Ornithophobia",
+          "aliases": [
+            "fear of birds"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Dentophobia",
+          "aliases": [
+            "odontophobia",
+            "fear of the dentist",
+            "fear of dentists"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Necrophobia",
+          "aliases": [
+            "fear of corpses",
+            "fear of dead bodies"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Ailurophobia",
+          "aliases": [
+            "felinophobia",
+            "fear of cats"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Gephyrophobia",
+          "aliases": [
+            "fear of bridges"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Autophobia",
+          "aliases": [
+            "monophobia",
+            "isolophobia",
+            "fear of being alone"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Xenophobia",
+          "aliases": [
+            "fear of strangers",
+            "fear of foreigners"
+          ],
+          "commonness": 3
+        }
+      ]
+    }
+  ]
+}

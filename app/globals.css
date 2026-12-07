@@ -42,7 +42,22 @@ html, body { margin: 0; padding: 0; }
 html {
     background: var(--abyss);
     scroll-behavior: smooth;
+    /* Always show the (dark, pixel) scrollbar track, so a page that grows long
+       enough to scroll (revealing answers, say) doesn't shove everything
+       sideways. scrollbar-gutter alone isn't honoured on the root everywhere. */
+    overflow-y: scroll;
+    scrollbar-gutter: stable;
 }
+/* Pixel scrollbars: a square cyan-edged thumb on a dark track. */
+html, .select-menu, .log, .scroll {
+    scrollbar-width: thin;
+    scrollbar-color: var(--edge-2) var(--abyss);
+}
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: var(--abyss); }
+::-webkit-scrollbar-thumb { background: var(--edge-2); border: 2px solid var(--abyss); }
+::-webkit-scrollbar-thumb:hover { background: var(--cyan-dim); }
+::-webkit-scrollbar-corner { background: var(--abyss); }
 body {
     min-height: 100dvh;
     display: flex;
@@ -195,6 +210,9 @@ label { font-size: 0.95rem; display: block; color: var(--muted); text-transform:
     position: absolute; top: calc(100% + 8px); left: 0; right: 0; z-index: 30; margin: 0; padding: 4px; list-style: none;
     background: var(--deep); box-shadow: var(--frame-lit); text-align: left;
     max-height: 300px; overflow: auto; min-width: 100%; width: max-content;
+    /* Room for the scrollbar is reserved whether or not it shows, so the menu
+       is the same width scrolled or not. */
+    overflow-x: hidden; scrollbar-gutter: stable; overscroll-behavior: contain;
     opacity: 0; transform: translateY(-6px); transform-origin: top; pointer-events: none;
     transition: opacity 0.15s var(--ease), transform 0.2s var(--ease);
 }
@@ -203,7 +221,12 @@ label { font-size: 0.95rem; display: block; color: var(--muted); text-transform:
 .select-menu li > span { flex: 1; }
 .select-menu li small { color: var(--muted); text-transform: uppercase; letter-spacing: 0.1em; }
 .select-menu li.active { background: #16294a; color: #fff; }
-.select-menu li.active::before { content: "▶"; color: var(--pink); font-size: 0.7em; margin-right: -4px; }
+/* Every row keeps the ▶'s space; only the highlighted one shows it, so moving
+   the highlight never changes the menu's width. */
+.select-menu li::before { content: "▶"; color: var(--pink); font-size: 0.7em; margin-right: -4px; visibility: hidden; }
+.select-menu li.active::before { visibility: visible; }
+.select-menu li.divider { margin-top: 5px; position: relative; }
+.select-menu li.divider::after { content: ""; position: absolute; left: 6px; right: 6px; top: -3px; height: 2px; background: var(--edge); pointer-events: none; }
 .select-menu li[aria-selected="true"] { color: var(--cyan); }
 .select-check { color: var(--cyan); }
 

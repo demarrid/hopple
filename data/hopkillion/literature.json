@@ -1,0 +1,3450 @@
+{
+  "course": {
+    "id": "literature",
+    "code": "",
+    "name": "Literature",
+    "year": "",
+    "department": "Literature"
+  },
+  "questions": [
+    {
+      "prompt": "Name a Shakespeare comedy, romance or problem play",
+      "answers": [
+        {
+          "text": "A Midsummer Night's Dream",
+          "aliases": [
+            "Midsummer Night's Dream",
+            "Midsummer"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Twelfth Night",
+          "aliases": [
+            "What You Will"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Much Ado About Nothing",
+          "aliases": [
+            "Much Ado"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "The Tempest",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "The Merchant of Venice",
+          "aliases": [
+            "Merchant"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "As You Like It",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "The Taming of the Shrew",
+          "aliases": [
+            "The Shrew"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "The Comedy of Errors",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "The Winter's Tale",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Measure for Measure",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "All's Well That Ends Well",
+          "aliases": [
+            "All's Well"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "The Merry Wives of Windsor",
+          "aliases": [
+            "Merry Wives"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Love's Labour's Lost",
+          "aliases": [
+            "Love's Labor's Lost"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "The Two Gentlemen of Verona",
+          "aliases": [
+            "Two Gents"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Cymbeline",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Pericles, Prince of Tyre",
+          "aliases": [
+            "Pericles"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Troilus and Cressida",
+          "aliases": [
+            "Troilus"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "The Two Noble Kinsmen",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a Shakespeare tragedy or history play",
+      "answers": [
+        {
+          "text": "Hamlet",
+          "aliases": [
+            "Hamlet, Prince of Denmark"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Macbeth",
+          "aliases": [
+            "The Scottish Play"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Romeo and Juliet",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Othello",
+          "aliases": [
+            "The Moor of Venice"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "King Lear",
+          "aliases": [
+            "Lear"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Julius Caesar",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Antony and Cleopatra",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Titus Andronicus",
+          "aliases": [
+            "Titus"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Coriolanus",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Timon of Athens",
+          "aliases": [
+            "Timon"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Troilus and Cressida",
+          "aliases": [
+            "Troilus"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Richard III",
+          "aliases": [
+            "Richard the Third",
+            "Richard 3"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Richard II",
+          "aliases": [
+            "Richard the Second",
+            "Richard 2"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Henry V",
+          "aliases": [
+            "Henry the Fifth",
+            "Henry 5"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Henry IV",
+          "aliases": [
+            "Henry IV, Part 1",
+            "Henry IV, Part 2",
+            "Henry the Fourth",
+            "Henry 4"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Henry VI",
+          "aliases": [
+            "Henry VI, Part 1",
+            "Henry VI, Part 2",
+            "Henry VI, Part 3",
+            "Henry the Sixth",
+            "Henry 6"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Henry VIII",
+          "aliases": [
+            "Henry the Eighth",
+            "Henry 8",
+            "All Is True"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "King John",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Edward III",
+          "aliases": [
+            "Edward the Third"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a novel or novella by Charles Dickens",
+      "answers": [
+        {
+          "text": "Oliver Twist",
+          "aliases": [
+            "Oliver"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Great Expectations",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "A Tale of Two Cities",
+          "aliases": [
+            "Tale of Two Cities"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "A Christmas Carol",
+          "aliases": [
+            "Christmas Carol"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "David Copperfield",
+          "aliases": [
+            "Copperfield"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Bleak House",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Hard Times",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "The Pickwick Papers",
+          "aliases": [
+            "Pickwick",
+            "The Posthumous Papers of the Pickwick Club"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Nicholas Nickleby",
+          "aliases": [
+            "Nickleby"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Little Dorrit",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "The Old Curiosity Shop",
+          "aliases": [
+            "Curiosity Shop"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Our Mutual Friend",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Dombey and Son",
+          "aliases": [
+            "Dombey"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Martin Chuzzlewit",
+          "aliases": [
+            "Chuzzlewit"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Barnaby Rudge",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "The Mystery of Edwin Drood",
+          "aliases": [
+            "Edwin Drood"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "The Chimes",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "The Cricket on the Hearth",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "The Battle of Life",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "The Haunted Man and the Ghost's Bargain",
+          "aliases": [
+            "The Haunted Man"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a novel by Jane Austen or one of the Brontë sisters",
+      "answers": [
+        {
+          "text": "Pride and Prejudice",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Sense and Sensibility",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Emma",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Persuasion",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Mansfield Park",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Northanger Abbey",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Lady Susan",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Sanditon",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "The Watsons",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Jane Eyre",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Wuthering Heights",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Agnes Grey",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "The Tenant of Wildfell Hall",
+          "aliases": [
+            "Wildfell Hall"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Villette",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Shirley",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "The Professor",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a surviving ancient Greek tragedy",
+      "answers": [
+        {
+          "text": "Oedipus Rex",
+          "aliases": [
+            "Oedipus the King",
+            "Oedipus Tyrannus",
+            "Oedipus"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Antigone",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Medea",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Agamemnon",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "The Bacchae",
+          "aliases": [
+            "Bacchantes"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Oedipus at Colonus",
+          "aliases": [
+            "Oedipus Coloneus"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Electra",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "The Libation Bearers",
+          "aliases": [
+            "Choephori"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "The Eumenides",
+          "aliases": [
+            "The Furies"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Prometheus Bound",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "The Persians",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Hippolytus",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "The Trojan Women",
+          "aliases": [
+            "Troades"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Seven Against Thebes",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "The Suppliants",
+          "aliases": [
+            "Suppliant Women"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Ajax",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Philoctetes",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Alcestis",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Hecuba",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Iphigenia in Tauris",
+          "aliases": [
+            "Iphigenia among the Taurians"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Iphigenia at Aulis",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Orestes",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Women of Trachis",
+          "aliases": [
+            "Trachiniae"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Andromache",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Heracles",
+          "aliases": [
+            "Herakles",
+            "Hercules Furens",
+            "The Madness of Heracles"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Children of Heracles",
+          "aliases": [
+            "Heracleidae"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Ion",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Helen",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "The Phoenician Women",
+          "aliases": [
+            "Phoenissae"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Rhesus",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name an epic poem",
+      "answers": [
+        {
+          "text": "The Iliad",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "The Odyssey",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "The Aeneid",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Beowulf",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Paradise Lost",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "The Epic of Gilgamesh",
+          "aliases": [
+            "Gilgamesh"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "The Divine Comedy",
+          "aliases": [
+            "Divina Commedia",
+            "Commedia",
+            "Inferno",
+            "Dante's Inferno"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Mahabharata",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Ramayana",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "The Song of Roland",
+          "aliases": [
+            "Chanson de Roland"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "The Faerie Queene",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Nibelungenlied",
+          "aliases": [
+            "Song of the Nibelungs"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Metamorphoses",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Orlando Furioso",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Kalevala",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Shahnameh",
+          "aliases": [
+            "Shahnama",
+            "Book of Kings"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Paradise Regained",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "The Song of Hiawatha",
+          "aliases": [
+            "Hiawatha"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Jerusalem Delivered",
+          "aliases": [
+            "Gerusalemme liberata"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "The Lusiads",
+          "aliases": [
+            "Os Lusíadas"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Argonautica",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Pharsalia",
+          "aliases": [
+            "De Bello Civili"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Thebaid",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Cantar de mio Cid",
+          "aliases": [
+            "Poem of the Cid",
+            "Poema de mio Cid",
+            "El Cid"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Orlando Innamorato",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Omeros",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Epic of Manas",
+          "aliases": [
+            "Manas"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Enuma Elish",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a Russian novelist, poet or playwright",
+      "answers": [
+        {
+          "text": "Leo Tolstoy",
+          "aliases": [
+            "Tolstoy",
+            "Lev Tolstoy"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Fyodor Dostoevsky",
+          "aliases": [
+            "Dostoevsky",
+            "Dostoyevsky"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Anton Chekhov",
+          "aliases": [
+            "Chekhov"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Alexander Pushkin",
+          "aliases": [
+            "Pushkin"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Nikolai Gogol",
+          "aliases": [
+            "Gogol"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Ivan Turgenev",
+          "aliases": [
+            "Turgenev"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Mikhail Bulgakov",
+          "aliases": [
+            "Bulgakov"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Boris Pasternak",
+          "aliases": [
+            "Pasternak"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Aleksandr Solzhenitsyn",
+          "aliases": [
+            "Solzhenitsyn",
+            "Alexander Solzhenitsyn"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Vladimir Nabokov",
+          "aliases": [
+            "Nabokov"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Mikhail Lermontov",
+          "aliases": [
+            "Lermontov"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Maxim Gorky",
+          "aliases": [
+            "Gorky"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Anna Akhmatova",
+          "aliases": [
+            "Akhmatova"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Yevgeny Zamyatin",
+          "aliases": [
+            "Zamyatin"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Ivan Goncharov",
+          "aliases": [
+            "Goncharov"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Marina Tsvetaeva",
+          "aliases": [
+            "Tsvetaeva"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Osip Mandelstam",
+          "aliases": [
+            "Mandelstam"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Vladimir Mayakovsky",
+          "aliases": [
+            "Mayakovsky"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Joseph Brodsky",
+          "aliases": [
+            "Brodsky"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Ivan Bunin",
+          "aliases": [
+            "Bunin"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Isaac Babel",
+          "aliases": [
+            "Babel"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Nikolai Leskov",
+          "aliases": [
+            "Leskov"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Alexander Blok",
+          "aliases": [
+            "Blok"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Andrei Bely",
+          "aliases": [
+            "Bely"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Vasily Grossman",
+          "aliases": [
+            "Grossman"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Varlam Shalamov",
+          "aliases": [
+            "Shalamov"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Mikhail Sholokhov",
+          "aliases": [
+            "Sholokhov"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Alexander Griboyedov",
+          "aliases": [
+            "Griboyedov"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Andrei Platonov",
+          "aliases": [
+            "Platonov"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a British or Irish Romantic poet",
+      "answers": [
+        {
+          "text": "William Wordsworth",
+          "aliases": [
+            "Wordsworth"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Samuel Taylor Coleridge",
+          "aliases": [
+            "Coleridge"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "John Keats",
+          "aliases": [
+            "Keats"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Percy Bysshe Shelley",
+          "aliases": [
+            "Percy Shelley",
+            "Shelley"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Lord Byron",
+          "aliases": [
+            "Byron",
+            "George Gordon Byron"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "William Blake",
+          "aliases": [
+            "Blake"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Robert Burns",
+          "aliases": [
+            "Burns"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "John Clare",
+          "aliases": [
+            "Clare"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Robert Southey",
+          "aliases": [
+            "Southey"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Walter Scott",
+          "aliases": [
+            "Sir Walter Scott",
+            "Scott"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Felicia Hemans",
+          "aliases": [
+            "Hemans"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Charlotte Smith",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Thomas Moore",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Leigh Hunt",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Letitia Elizabeth Landon",
+          "aliases": [
+            "Letitia Landon",
+            "L.E.L."
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Anna Laetitia Barbauld",
+          "aliases": [
+            "Barbauld",
+            "Anna Barbauld"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Mary Robinson",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Thomas Campbell",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "James Hogg",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Walter Savage Landor",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Thomas Lovell Beddoes",
+          "aliases": [
+            "Beddoes"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Thomas Hood",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "John Hamilton Reynolds",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name an American author whose major work appeared before 1900",
+      "answers": [
+        {
+          "text": "Edgar Allan Poe",
+          "aliases": [
+            "Poe"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Mark Twain",
+          "aliases": [
+            "Twain",
+            "Samuel Clemens"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Herman Melville",
+          "aliases": [
+            "Melville"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Nathaniel Hawthorne",
+          "aliases": [
+            "Hawthorne"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Walt Whitman",
+          "aliases": [
+            "Whitman"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Emily Dickinson",
+          "aliases": [
+            "Dickinson"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Ralph Waldo Emerson",
+          "aliases": [
+            "Emerson"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Henry David Thoreau",
+          "aliases": [
+            "Thoreau"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Harriet Beecher Stowe",
+          "aliases": [
+            "Stowe"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Louisa May Alcott",
+          "aliases": [
+            "Alcott"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Henry James",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "James Fenimore Cooper",
+          "aliases": [
+            "Fenimore Cooper"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Washington Irving",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Henry Wadsworth Longfellow",
+          "aliases": [
+            "Longfellow"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Frederick Douglass",
+          "aliases": [
+            "Douglass"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Kate Chopin",
+          "aliases": [
+            "Chopin"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Stephen Crane",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Benjamin Franklin",
+          "aliases": [
+            "Franklin"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "William Dean Howells",
+          "aliases": [
+            "Howells"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Harriet Jacobs",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Charlotte Perkins Gilman",
+          "aliases": [
+            "Gilman"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Margaret Fuller",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Ambrose Bierce",
+          "aliases": [
+            "Bierce"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Bret Harte",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Sarah Orne Jewett",
+          "aliases": [
+            "Jewett"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Charles W. Chesnutt",
+          "aliases": [
+            "Charles Chesnutt",
+            "Chesnutt"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Paul Laurence Dunbar",
+          "aliases": [
+            "Paul Dunbar"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "John Greenleaf Whittier",
+          "aliases": [
+            "Whittier"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Phillis Wheatley",
+          "aliases": [
+            "Wheatley"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a writer associated with the Harlem Renaissance",
+      "answers": [
+        {
+          "text": "Langston Hughes",
+          "aliases": [
+            "Hughes"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Zora Neale Hurston",
+          "aliases": [
+            "Hurston"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Countee Cullen",
+          "aliases": [
+            "Cullen"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Claude McKay",
+          "aliases": [
+            "McKay"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Alain Locke",
+          "aliases": [
+            "Locke"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "W. E. B. Du Bois",
+          "aliases": [
+            "Du Bois"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Jean Toomer",
+          "aliases": [
+            "Toomer"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Nella Larsen",
+          "aliases": [
+            "Larsen"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "James Weldon Johnson",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Jessie Redmon Fauset",
+          "aliases": [
+            "Jessie Fauset",
+            "Fauset"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Arna Bontemps",
+          "aliases": [
+            "Bontemps"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Wallace Thurman",
+          "aliases": [
+            "Thurman"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Sterling A. Brown",
+          "aliases": [
+            "Sterling Brown"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Rudolph Fisher",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Georgia Douglas Johnson",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Dorothy West",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Gwendolyn B. Bennett",
+          "aliases": [
+            "Gwendolyn Bennett"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Angelina Weld Grimké",
+          "aliases": [
+            "Angelina Grimké"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Richard Bruce Nugent",
+          "aliases": [
+            "Bruce Nugent"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Anne Spencer",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Eric Walrond",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Alice Dunbar Nelson",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Helene Johnson",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "George S. Schuyler",
+          "aliases": [
+            "George Schuyler"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Walter White",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a modernist writer (roughly 1900 to 1945)",
+      "answers": [
+        {
+          "text": "James Joyce",
+          "aliases": [
+            "Joyce"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Virginia Woolf",
+          "aliases": [
+            "Woolf"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "T. S. Eliot",
+          "aliases": [
+            "Eliot"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Ezra Pound",
+          "aliases": [
+            "Pound"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Franz Kafka",
+          "aliases": [
+            "Kafka"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "William Faulkner",
+          "aliases": [
+            "Faulkner"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Marcel Proust",
+          "aliases": [
+            "Proust"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Ernest Hemingway",
+          "aliases": [
+            "Hemingway"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "F. Scott Fitzgerald",
+          "aliases": [
+            "Fitzgerald",
+            "Scott Fitzgerald"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Gertrude Stein",
+          "aliases": [
+            "Stein"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Joseph Conrad",
+          "aliases": [
+            "Conrad"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "D. H. Lawrence",
+          "aliases": [
+            "Lawrence"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "E. M. Forster",
+          "aliases": [
+            "Forster"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Katherine Mansfield",
+          "aliases": [
+            "Mansfield"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "W. B. Yeats",
+          "aliases": [
+            "Yeats",
+            "William Butler Yeats"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Wallace Stevens",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "William Carlos Williams",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Thomas Mann",
+          "aliases": [
+            "Mann"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "E. E. Cummings",
+          "aliases": [
+            "Cummings"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Samuel Beckett",
+          "aliases": [
+            "Beckett"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "H.D.",
+          "aliases": [
+            "Hilda Doolittle"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Marianne Moore",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Djuna Barnes",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Robert Musil",
+          "aliases": [
+            "Musil"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Rainer Maria Rilke",
+          "aliases": [
+            "Rilke"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Ford Madox Ford",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Dorothy Richardson",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hart Crane",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "John Dos Passos",
+          "aliases": [
+            "Dos Passos"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Jean Rhys",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a literary device or figure of speech",
+      "answers": [
+        {
+          "text": "Metaphor",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Simile",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Alliteration",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Personification",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Hyperbole",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Irony",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Onomatopoeia",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Foreshadowing",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Oxymoron",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Symbolism",
+          "aliases": [
+            "Symbol"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Imagery",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Allusion",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Metonymy",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Synecdoche",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Anaphora",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Assonance",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Consonance",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Euphemism",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Paradox",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Enjambment",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Pun",
+          "aliases": [
+            "Paronomasia"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Rhetorical question",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Flashback",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Apostrophe",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Chiasmus",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Litotes",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Zeugma",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Understatement",
+          "aliases": [
+            "Meiosis"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Antithesis",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Polysyndeton",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a poetic form, stanza form or meter",
+      "answers": [
+        {
+          "text": "Sonnet",
+          "aliases": [
+            "Petrarchan sonnet",
+            "Shakespearean sonnet"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Haiku",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Limerick",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Free verse",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Iambic pentameter",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Villanelle",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Ode",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Ballad",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Elegy",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Blank verse",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Couplet",
+          "aliases": [
+            "Heroic couplet"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Quatrain",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Sestina",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Terza rima",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Ghazal",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Tanka",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Pantoum",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Rondeau",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Triolet",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Ottava rima",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Rhyme royal",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Spenserian stanza",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Dactylic hexameter",
+          "aliases": [
+            "Hexameter"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Ballade",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Tercet",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Cinquain",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Acrostic",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Trochaic tetrameter",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Prose poem",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Common meter",
+          "aliases": [
+            "Ballad meter"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a literary movement or period",
+      "answers": [
+        {
+          "text": "Romanticism",
+          "aliases": [
+            "Romantic period",
+            "Romantic"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Modernism",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Postmodernism",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Realism",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Harlem Renaissance",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Naturalism",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Renaissance",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Victorian",
+          "aliases": [
+            "Victorian era",
+            "Victorian literature"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Transcendentalism",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Beat Generation",
+          "aliases": [
+            "Beats"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Surrealism",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Magical realism",
+          "aliases": [
+            "Magic realism"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Enlightenment",
+          "aliases": [
+            "Age of Enlightenment",
+            "Age of Reason"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Gothic",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Lost Generation",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Symbolism",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Dada",
+          "aliases": [
+            "Dadaism"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Existentialism",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Neoclassicism",
+          "aliases": [
+            "Classicism"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Elizabethan",
+          "aliases": [
+            "Elizabethan era"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Sturm und Drang",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Aestheticism",
+          "aliases": [
+            "Aesthetic movement"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Metaphysical poets",
+          "aliases": [
+            "Metaphysical poetry"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Imagism",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Augustan",
+          "aliases": [
+            "Augustan age"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Pre-Raphaelites",
+          "aliases": [
+            "Pre-Raphaelite Brotherhood"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Bloomsbury Group",
+          "aliases": [
+            "Bloomsbury"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Négritude",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Futurism",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Confessional poetry",
+          "aliases": [
+            "Confessionalism"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a dystopian novel",
+      "answers": [
+        {
+          "text": "Nineteen Eighty-Four",
+          "aliases": [
+            "1984"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Brave New World",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Fahrenheit 451",
+          "aliases": [
+            "Fahrenheit"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "The Handmaid's Tale",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "The Hunger Games",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "The Giver",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "A Clockwork Orange",
+          "aliases": [
+            "Clockwork Orange"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Animal Farm",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "We",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Never Let Me Go",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "The Road",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Divergent",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Do Androids Dream of Electric Sheep?",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Oryx and Crake",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "The Testaments",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Player Piano",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Anthem",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "The Iron Heel",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Kallocain",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "The Children of Men",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Parable of the Sower",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Logan's Run",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "The Maze Runner",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Uglies",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Ready Player One",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Snow Crash",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Battle Royale",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a Latin American author",
+      "answers": [
+        {
+          "text": "Gabriel García Márquez",
+          "aliases": [
+            "García Márquez",
+            "Márquez",
+            "Gabo"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Jorge Luis Borges",
+          "aliases": [
+            "Borges"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Pablo Neruda",
+          "aliases": [
+            "Neruda"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Isabel Allende",
+          "aliases": [
+            "Allende"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Julio Cortázar",
+          "aliases": [
+            "Cortázar"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Mario Vargas Llosa",
+          "aliases": [
+            "Vargas Llosa"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Octavio Paz",
+          "aliases": [
+            "Paz"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Carlos Fuentes",
+          "aliases": [
+            "Fuentes"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Paulo Coelho",
+          "aliases": [
+            "Coelho"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Juan Rulfo",
+          "aliases": [
+            "Rulfo"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Gabriela Mistral",
+          "aliases": [
+            "Mistral"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Roberto Bolaño",
+          "aliases": [
+            "Bolaño"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Clarice Lispector",
+          "aliases": [
+            "Lispector"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Laura Esquivel",
+          "aliases": [
+            "Esquivel"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Sor Juana Inés de la Cruz",
+          "aliases": [
+            "Sor Juana"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Rubén Darío",
+          "aliases": [
+            "Darío"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Machado de Assis",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Jorge Amado",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Alejo Carpentier",
+          "aliases": [
+            "Carpentier"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "César Vallejo",
+          "aliases": [
+            "Vallejo"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Miguel Ángel Asturias",
+          "aliases": [
+            "Asturias"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "José Martí",
+          "aliases": [
+            "Martí"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Manuel Puig",
+          "aliases": [
+            "Puig"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Elena Poniatowska",
+          "aliases": [
+            "Poniatowska"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Mario Benedetti",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Horacio Quiroga",
+          "aliases": [
+            "Quiroga"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "João Guimarães Rosa",
+          "aliases": [
+            "Guimarães Rosa"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Adolfo Bioy Casares",
+          "aliases": [
+            "Bioy Casares"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Juan Carlos Onetti",
+          "aliases": [
+            "Onetti"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Alfonsina Storni",
+          "aliases": [
+            "Storni"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a French novelist",
+      "answers": [
+        {
+          "text": "Victor Hugo",
+          "aliases": [
+            "Hugo"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Gustave Flaubert",
+          "aliases": [
+            "Flaubert"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Honoré de Balzac",
+          "aliases": [
+            "Balzac"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Émile Zola",
+          "aliases": [
+            "Zola"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Alexandre Dumas",
+          "aliases": [
+            "Dumas"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Marcel Proust",
+          "aliases": [
+            "Proust"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Albert Camus",
+          "aliases": [
+            "Camus"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Jules Verne",
+          "aliases": [
+            "Verne"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Stendhal",
+          "aliases": [
+            "Marie-Henri Beyle"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Jean-Paul Sartre",
+          "aliases": [
+            "Sartre"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Simone de Beauvoir",
+          "aliases": [
+            "de Beauvoir",
+            "Beauvoir"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Guy de Maupassant",
+          "aliases": [
+            "Maupassant"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "George Sand",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Colette",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "André Gide",
+          "aliases": [
+            "Gide"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Marguerite Duras",
+          "aliases": [
+            "Duras"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Antoine de Saint-Exupéry",
+          "aliases": [
+            "Saint-Exupéry"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Voltaire",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Louis-Ferdinand Céline",
+          "aliases": [
+            "Céline"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Pierre Choderlos de Laclos",
+          "aliases": [
+            "Choderlos de Laclos",
+            "Laclos"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Madame de La Fayette",
+          "aliases": [
+            "La Fayette"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "François Rabelais",
+          "aliases": [
+            "Rabelais"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Abbé Prévost",
+          "aliases": [
+            "Prévost"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "André Malraux",
+          "aliases": [
+            "Malraux"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "François Mauriac",
+          "aliases": [
+            "Mauriac"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Michel Houellebecq",
+          "aliases": [
+            "Houellebecq"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Patrick Modiano",
+          "aliases": [
+            "Modiano"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Georges Perec",
+          "aliases": [
+            "Perec"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Annie Ernaux",
+          "aliases": [
+            "Ernaux"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Marguerite Yourcenar",
+          "aliases": [
+            "Yourcenar"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a classic of Chinese or Japanese literature written before 1900",
+      "answers": [
+        {
+          "text": "The Tale of Genji",
+          "aliases": [
+            "Genji",
+            "Genji Monogatari"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Journey to the West",
+          "aliases": [
+            "Monkey",
+            "Xiyouji"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Dream of the Red Chamber",
+          "aliases": [
+            "The Story of the Stone",
+            "Hongloumeng",
+            "Red Chamber"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Romance of the Three Kingdoms",
+          "aliases": [
+            "Three Kingdoms",
+            "Sanguo Yanyi"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Water Margin",
+          "aliases": [
+            "Outlaws of the Marsh",
+            "Shuihu Zhuan"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "The Pillow Book",
+          "aliases": [
+            "Makura no Sōshi"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "The Analects",
+          "aliases": [
+            "Analects of Confucius",
+            "Lunyu"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Tao Te Ching",
+          "aliases": [
+            "Daodejing"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "The Art of War",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Classic of Poetry",
+          "aliases": [
+            "Book of Songs",
+            "Shijing",
+            "Book of Odes"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "The Tale of the Heike",
+          "aliases": [
+            "Heike Monogatari"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "The Narrow Road to the Deep North",
+          "aliases": [
+            "Oku no Hosomichi",
+            "Narrow Road to the Interior"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "The Plum in the Golden Vase",
+          "aliases": [
+            "Jin Ping Mei",
+            "The Golden Lotus"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Zhuangzi",
+          "aliases": [
+            "Chuang Tzu"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Man'yōshū",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Essays in Idleness",
+          "aliases": [
+            "Tsurezuregusa"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Hōjōki",
+          "aliases": [
+            "An Account of My Hut",
+            "Account of a Ten-Foot-Square Hut"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "The Peony Pavilion",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Strange Tales from a Chinese Studio",
+          "aliases": [
+            "Liaozhai Zhiyi",
+            "Liaozhai"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "The Scholars",
+          "aliases": [
+            "Rulin Waishi"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Songs of Chu",
+          "aliases": [
+            "Chu Ci"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Kojiki",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "The Tale of the Bamboo Cutter",
+          "aliases": [
+            "Taketori Monogatari"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "The Tales of Ise",
+          "aliases": [
+            "Ise Monogatari"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Kokinshū",
+          "aliases": [
+            "Kokin Wakashū"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Chūshingura",
+          "aliases": [
+            "Kanadehon Chūshingura"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "The Love Suicides at Sonezaki",
+          "aliases": [
+            "Sonezaki Shinjū"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Records of the Grand Historian",
+          "aliases": [
+            "Shiji"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Romance of the Western Chamber",
+          "aliases": [
+            "The West Wing",
+            "Xixiang Ji"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Hyakunin Isshu",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a modern playwright (Ibsen onward)",
+      "answers": [
+        {
+          "text": "Henrik Ibsen",
+          "aliases": [
+            "Ibsen"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Arthur Miller",
+          "aliases": [
+            "Miller"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Tennessee Williams",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Anton Chekhov",
+          "aliases": [
+            "Chekhov"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "George Bernard Shaw",
+          "aliases": [
+            "Bernard Shaw",
+            "Shaw"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Oscar Wilde",
+          "aliases": [
+            "Wilde"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Samuel Beckett",
+          "aliases": [
+            "Beckett"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Eugene O'Neill",
+          "aliases": [
+            "O'Neill"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Harold Pinter",
+          "aliases": [
+            "Pinter"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Tom Stoppard",
+          "aliases": [
+            "Stoppard"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Bertolt Brecht",
+          "aliases": [
+            "Brecht"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "August Strindberg",
+          "aliases": [
+            "Strindberg"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Luigi Pirandello",
+          "aliases": [
+            "Pirandello"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Federico García Lorca",
+          "aliases": [
+            "García Lorca",
+            "Lorca"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Eugène Ionesco",
+          "aliases": [
+            "Ionesco"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Edward Albee",
+          "aliases": [
+            "Albee"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Lorraine Hansberry",
+          "aliases": [
+            "Hansberry"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "August Wilson",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Thornton Wilder",
+          "aliases": [
+            "Wilder"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "David Mamet",
+          "aliases": [
+            "Mamet"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Sam Shepard",
+          "aliases": [
+            "Shepard"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "J. M. Synge",
+          "aliases": [
+            "John Millington Synge",
+            "Synge"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Seán O'Casey",
+          "aliases": [
+            "O'Casey"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Jean Genet",
+          "aliases": [
+            "Genet"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Caryl Churchill",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Wole Soyinka",
+          "aliases": [
+            "Soyinka"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Tony Kushner",
+          "aliases": [
+            "Kushner"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "John Osborne",
+          "aliases": [
+            "Osborne"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Athol Fugard",
+          "aliases": [
+            "Fugard"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Suzan-Lori Parks",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a tale from Chaucer's Canterbury Tales",
+      "answers": [
+        {
+          "text": "The Miller's Tale",
+          "aliases": [
+            "Miller"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "The Wife of Bath's Tale",
+          "aliases": [
+            "Wife of Bath"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "The Knight's Tale",
+          "aliases": [
+            "Knight"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "The Pardoner's Tale",
+          "aliases": [
+            "Pardoner"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "The Nun's Priest's Tale",
+          "aliases": [
+            "Nun's Priest",
+            "Chanticleer"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "The Reeve's Tale",
+          "aliases": [
+            "Reeve"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "The Friar's Tale",
+          "aliases": [
+            "Friar"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "The Summoner's Tale",
+          "aliases": [
+            "Summoner"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "The Clerk's Tale",
+          "aliases": [
+            "Clerk"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "The Merchant's Tale",
+          "aliases": [
+            "Merchant"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "The Franklin's Tale",
+          "aliases": [
+            "Franklin"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "The Prioress's Tale",
+          "aliases": [
+            "Prioress"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "The Cook's Tale",
+          "aliases": [
+            "Cook"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "The Man of Law's Tale",
+          "aliases": [
+            "Man of Law",
+            "Lawyer's Tale"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "The Squire's Tale",
+          "aliases": [
+            "Squire"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "The Physician's Tale",
+          "aliases": [
+            "Physician"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "The Shipman's Tale",
+          "aliases": [
+            "Shipman"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "The Tale of Sir Thopas",
+          "aliases": [
+            "Sir Thopas"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "The Tale of Melibee",
+          "aliases": [
+            "Melibee",
+            "Melibeus"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "The Monk's Tale",
+          "aliases": [
+            "Monk"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "The Second Nun's Tale",
+          "aliases": [
+            "Second Nun"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "The Canon's Yeoman's Tale",
+          "aliases": [
+            "Canon's Yeoman"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "The Manciple's Tale",
+          "aliases": [
+            "Manciple"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "The Parson's Tale",
+          "aliases": [
+            "Parson"
+          ],
+          "commonness": 1
+        }
+      ]
+    }
+  ]
+}

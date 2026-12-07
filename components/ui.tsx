@@ -96,7 +96,13 @@ export function TextArea({ label, hint, className, id, ...rest }: ComponentProps
     );
 }
 
-export type Option<V extends string | number> = { value: V; label: ReactNode; hint?: ReactNode };
+export type Option<V extends string | number> = {
+    value: V;
+    label: ReactNode;
+    hint?: ReactNode;
+    /** Draw a rule above this option, to start a new group. */
+    divider?: boolean;
+};
 
 /**
  * A text field with a suggestion menu under it, drawn like the site's
@@ -330,18 +336,24 @@ export function Select<V extends string | number>({
                         key={String(o.value)}
                         role="option"
                         aria-selected={o.value === current}
-                        className={i === active ? "active" : ""}
+                        className={[i === active && "active", o.divider && "divider"].filter(Boolean).join(" ") || undefined}
                         onPointerEnter={() => setActive(i)}
                         onPointerDown={(e) => e.preventDefault()}
                         onClick={() => pick(i)}
                     >
                         <span>{o.label}</span>
                         {o.hint && <small>{o.hint}</small>}
-                        {o.value === current && (
-                            <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden className="select-check">
-                                <path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                            </svg>
-                        )}
+                        {/* Always there, hidden unless picked, so the menu's width never depends on the pick. */}
+                        <svg
+                            viewBox="0 0 16 16"
+                            width="14"
+                            height="14"
+                            aria-hidden
+                            className="select-check"
+                            style={o.value === current ? undefined : { visibility: "hidden" }}
+                        >
+                            <path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                        </svg>
                     </li>
                 ))}
             </ul>

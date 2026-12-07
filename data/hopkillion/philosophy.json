@@ -1,0 +1,3781 @@
+{
+  "course": {
+    "id": "philosophy",
+    "code": "",
+    "name": "Philosophy",
+    "year": "",
+    "department": "Philosophy"
+  },
+  "questions": [
+    {
+      "prompt": "Name a pre-Socratic philosopher",
+      "answers": [
+        {
+          "text": "Thales",
+          "aliases": [
+            "Thales of Miletus"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Pythagoras",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Heraclitus",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Parmenides",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Democritus",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Zeno of Elea",
+          "aliases": [
+            "Zeno"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Anaximander",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Anaximenes",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Empedocles",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Anaxagoras",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Xenophanes",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Leucippus",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Protagoras",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Gorgias",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Melissus",
+          "aliases": [
+            "Melissus of Samos"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Philolaus",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Archytas",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Alcmaeon",
+          "aliases": [
+            "Alcmaeon of Croton"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Diogenes of Apollonia",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hippasus",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Pherecydes",
+          "aliases": [
+            "Pherecydes of Syros"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Prodicus",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hippias",
+          "aliases": [
+            "Hippias of Elis"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Antiphon",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Archelaus",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a dialogue by Plato",
+      "answers": [
+        {
+          "text": "Republic",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Symposium",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Apology",
+          "aliases": [
+            "Apology of Socrates"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Phaedo",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Euthyphro",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Meno",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Crito",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Phaedrus",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Gorgias",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Theaetetus",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Timaeus",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Protagoras",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Parmenides",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Laws",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Critias",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Sophist",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Statesman",
+          "aliases": [
+            "Politicus"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Philebus",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Laches",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Charmides",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Lysis",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Euthydemus",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Cratylus",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Ion",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hippias Major",
+          "aliases": [
+            "Greater Hippias"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Hippias Minor",
+          "aliases": [
+            "Lesser Hippias"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Menexenus",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Alcibiades",
+          "aliases": [
+            "First Alcibiades",
+            "Alcibiades I"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Clitophon",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a Hellenistic, Roman or late-antique philosopher",
+      "answers": [
+        {
+          "text": "Epicurus",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Marcus Aurelius",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Seneca",
+          "aliases": [
+            "Seneca the Younger"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Epictetus",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Zeno of Citium",
+          "aliases": [
+            "Zeno"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Diogenes of Sinope",
+          "aliases": [
+            "Diogenes",
+            "Diogenes the Cynic"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Lucretius",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Cicero",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Plotinus",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Chrysippus",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Pyrrho",
+          "aliases": [
+            "Pyrrho of Elis"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Sextus Empiricus",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Boethius",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Augustine of Hippo",
+          "aliases": [
+            "Augustine",
+            "Saint Augustine"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Cleanthes",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Porphyry",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Proclus",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Hypatia",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Crates of Thebes",
+          "aliases": [
+            "Crates"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Hipparchia",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Iamblichus",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Carneades",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Arcesilaus",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Philo of Alexandria",
+          "aliases": [
+            "Philo"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Musonius Rufus",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Posidonius",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Panaetius",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Aenesidemus",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Timon of Phlius",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Plutarch",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a medieval philosopher (Christian, Islamic or Jewish)",
+      "answers": [
+        {
+          "text": "Thomas Aquinas",
+          "aliases": [
+            "Aquinas",
+            "Saint Thomas Aquinas"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Augustine of Hippo",
+          "aliases": [
+            "Augustine",
+            "Saint Augustine"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Anselm of Canterbury",
+          "aliases": [
+            "Anselm"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "William of Ockham",
+          "aliases": [
+            "Ockham",
+            "Occam"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Avicenna",
+          "aliases": [
+            "Ibn Sina"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Averroes",
+          "aliases": [
+            "Ibn Rushd"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Maimonides",
+          "aliases": [
+            "Moses Maimonides",
+            "Rambam"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Peter Abelard",
+          "aliases": [
+            "Abelard"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "John Duns Scotus",
+          "aliases": [
+            "Duns Scotus",
+            "Scotus"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Boethius",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Al-Farabi",
+          "aliases": [
+            "Farabi"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Al-Ghazali",
+          "aliases": [
+            "Ghazali",
+            "Algazel"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Al-Kindi",
+          "aliases": [
+            "Kindi"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Bonaventure",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Albertus Magnus",
+          "aliases": [
+            "Albert the Great"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Roger Bacon",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "John Scotus Eriugena",
+          "aliases": [
+            "Eriugena",
+            "Erigena"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Ibn Khaldun",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Gersonides",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Solomon ibn Gabirol",
+          "aliases": [
+            "Ibn Gabirol",
+            "Avicebron"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Meister Eckhart",
+          "aliases": [
+            "Eckhart"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Nicholas of Cusa",
+          "aliases": [
+            "Cusanus"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Peter Lombard",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Jean Buridan",
+          "aliases": [
+            "Buridan",
+            "John Buridan"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Robert Grosseteste",
+          "aliases": [
+            "Grosseteste"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Siger of Brabant",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Pseudo-Dionysius the Areopagite",
+          "aliases": [
+            "Pseudo-Dionysius",
+            "Dionysius the Areopagite"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Ibn Tufayl",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hildegard of Bingen",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Nicole Oresme",
+          "aliases": [
+            "Oresme"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name an early modern philosopher (roughly 1600 to 1800)",
+      "answers": [
+        {
+          "text": "René Descartes",
+          "aliases": [
+            "Descartes"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "John Locke",
+          "aliases": [
+            "Locke"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "David Hume",
+          "aliases": [
+            "Hume"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Immanuel Kant",
+          "aliases": [
+            "Kant"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Baruch Spinoza",
+          "aliases": [
+            "Spinoza",
+            "Benedict de Spinoza"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Gottfried Wilhelm Leibniz",
+          "aliases": [
+            "Leibniz"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "George Berkeley",
+          "aliases": [
+            "Berkeley",
+            "Bishop Berkeley"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Thomas Hobbes",
+          "aliases": [
+            "Hobbes"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Jean-Jacques Rousseau",
+          "aliases": [
+            "Rousseau"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Francis Bacon",
+          "aliases": [
+            "Bacon"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Voltaire",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Blaise Pascal",
+          "aliases": [
+            "Pascal"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Nicolas Malebranche",
+          "aliases": [
+            "Malebranche"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Montesquieu",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Thomas Reid",
+          "aliases": [
+            "Reid"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Adam Smith",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Denis Diderot",
+          "aliases": [
+            "Diderot"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Mary Wollstonecraft",
+          "aliases": [
+            "Wollstonecraft"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Elisabeth of Bohemia",
+          "aliases": [
+            "Princess Elisabeth"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Margaret Cavendish",
+          "aliases": [
+            "Cavendish"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Anne Conway",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Pierre Gassendi",
+          "aliases": [
+            "Gassendi"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Antoine Arnauld",
+          "aliases": [
+            "Arnauld"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Francis Hutcheson",
+          "aliases": [
+            "Hutcheson"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Joseph Butler",
+          "aliases": [
+            "Bishop Butler"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Christian Wolff",
+          "aliases": [
+            "Wolff"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Giambattista Vico",
+          "aliases": [
+            "Vico"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Étienne Bonnot de Condillac",
+          "aliases": [
+            "Condillac"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Moses Mendelssohn",
+          "aliases": [
+            "Mendelssohn"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Shaftesbury",
+          "aliases": [
+            "Third Earl of Shaftesbury",
+            "Anthony Ashley-Cooper"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a 19th-century philosopher",
+      "answers": [
+        {
+          "text": "G. W. F. Hegel",
+          "aliases": [
+            "Hegel",
+            "Georg Wilhelm Friedrich Hegel"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Friedrich Nietzsche",
+          "aliases": [
+            "Nietzsche"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Karl Marx",
+          "aliases": [
+            "Marx"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Søren Kierkegaard",
+          "aliases": [
+            "Kierkegaard"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Arthur Schopenhauer",
+          "aliases": [
+            "Schopenhauer"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "John Stuart Mill",
+          "aliases": [
+            "Mill",
+            "J. S. Mill"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Jeremy Bentham",
+          "aliases": [
+            "Bentham"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Friedrich Engels",
+          "aliases": [
+            "Engels"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Ludwig Feuerbach",
+          "aliases": [
+            "Feuerbach"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Johann Gottlieb Fichte",
+          "aliases": [
+            "Fichte"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Friedrich Schelling",
+          "aliases": [
+            "Schelling"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Auguste Comte",
+          "aliases": [
+            "Comte"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Ralph Waldo Emerson",
+          "aliases": [
+            "Emerson"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Henry David Thoreau",
+          "aliases": [
+            "Thoreau"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Charles Sanders Peirce",
+          "aliases": [
+            "Peirce"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "William James",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Gottlob Frege",
+          "aliases": [
+            "Frege"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Henry Sidgwick",
+          "aliases": [
+            "Sidgwick"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Franz Brentano",
+          "aliases": [
+            "Brentano"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Wilhelm Dilthey",
+          "aliases": [
+            "Dilthey"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Herbert Spencer",
+          "aliases": [
+            "Spencer"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "F. H. Bradley",
+          "aliases": [
+            "Bradley"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "T. H. Green",
+          "aliases": [
+            "Thomas Hill Green"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Max Stirner",
+          "aliases": [
+            "Stirner"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Pierre-Joseph Proudhon",
+          "aliases": [
+            "Proudhon"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Bernard Bolzano",
+          "aliases": [
+            "Bolzano"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Hermann Lotze",
+          "aliases": [
+            "Lotze"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Josiah Royce",
+          "aliases": [
+            "Royce"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Mikhail Bakunin",
+          "aliases": [
+            "Bakunin"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a 20th-century analytic philosopher",
+      "answers": [
+        {
+          "text": "Bertrand Russell",
+          "aliases": [
+            "Russell"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Ludwig Wittgenstein",
+          "aliases": [
+            "Wittgenstein"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "W. V. O. Quine",
+          "aliases": [
+            "Quine",
+            "Willard Van Orman Quine"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "G. E. Moore",
+          "aliases": [
+            "Moore"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Rudolf Carnap",
+          "aliases": [
+            "Carnap"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "A. J. Ayer",
+          "aliases": [
+            "Ayer"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Saul Kripke",
+          "aliases": [
+            "Kripke"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "John Rawls",
+          "aliases": [
+            "Rawls"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Daniel Dennett",
+          "aliases": [
+            "Dennett"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Karl Popper",
+          "aliases": [
+            "Popper"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Gilbert Ryle",
+          "aliases": [
+            "Ryle"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "J. L. Austin",
+          "aliases": [
+            "Austin"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "P. F. Strawson",
+          "aliases": [
+            "Strawson"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Donald Davidson",
+          "aliases": [
+            "Davidson"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Hilary Putnam",
+          "aliases": [
+            "Putnam"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "David Lewis",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Robert Nozick",
+          "aliases": [
+            "Nozick"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Derek Parfit",
+          "aliases": [
+            "Parfit"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "John Searle",
+          "aliases": [
+            "Searle"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Thomas Nagel",
+          "aliases": [
+            "Nagel"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Gottlob Frege",
+          "aliases": [
+            "Frege"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "G. E. M. Anscombe",
+          "aliases": [
+            "Elizabeth Anscombe",
+            "Anscombe"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Philippa Foot",
+          "aliases": [
+            "Foot"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Wilfrid Sellars",
+          "aliases": [
+            "Sellars"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Nelson Goodman",
+          "aliases": [
+            "Goodman"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Paul Grice",
+          "aliases": [
+            "Grice",
+            "H. P. Grice"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Edmund Gettier",
+          "aliases": [
+            "Gettier"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Michael Dummett",
+          "aliases": [
+            "Dummett"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Jerry Fodor",
+          "aliases": [
+            "Fodor"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Richard Rorty",
+          "aliases": [
+            "Rorty"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a 20th-century continental philosopher",
+      "answers": [
+        {
+          "text": "Martin Heidegger",
+          "aliases": [
+            "Heidegger"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Jean-Paul Sartre",
+          "aliases": [
+            "Sartre"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Michel Foucault",
+          "aliases": [
+            "Foucault"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Edmund Husserl",
+          "aliases": [
+            "Husserl"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Simone de Beauvoir",
+          "aliases": [
+            "de Beauvoir",
+            "Beauvoir"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Jacques Derrida",
+          "aliases": [
+            "Derrida"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Albert Camus",
+          "aliases": [
+            "Camus"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Maurice Merleau-Ponty",
+          "aliases": [
+            "Merleau-Ponty"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Gilles Deleuze",
+          "aliases": [
+            "Deleuze"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Jürgen Habermas",
+          "aliases": [
+            "Habermas"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Theodor Adorno",
+          "aliases": [
+            "Adorno"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Hannah Arendt",
+          "aliases": [
+            "Arendt"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Emmanuel Levinas",
+          "aliases": [
+            "Levinas"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Hans-Georg Gadamer",
+          "aliases": [
+            "Gadamer"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Walter Benjamin",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Herbert Marcuse",
+          "aliases": [
+            "Marcuse"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Max Horkheimer",
+          "aliases": [
+            "Horkheimer"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Jean-François Lyotard",
+          "aliases": [
+            "Lyotard"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Jean Baudrillard",
+          "aliases": [
+            "Baudrillard"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Jacques Lacan",
+          "aliases": [
+            "Lacan"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Slavoj Žižek",
+          "aliases": [
+            "Žižek"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Paul Ricoeur",
+          "aliases": [
+            "Ricoeur",
+            "Ricœur"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Julia Kristeva",
+          "aliases": [
+            "Kristeva"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Luce Irigaray",
+          "aliases": [
+            "Irigaray"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Georges Bataille",
+          "aliases": [
+            "Bataille"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Alain Badiou",
+          "aliases": [
+            "Badiou"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Louis Althusser",
+          "aliases": [
+            "Althusser"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Henri Bergson",
+          "aliases": [
+            "Bergson"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Karl Jaspers",
+          "aliases": [
+            "Jaspers"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Giorgio Agamben",
+          "aliases": [
+            "Agamben"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a branch of philosophy",
+      "answers": [
+        {
+          "text": "Metaphysics",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Epistemology",
+          "aliases": [
+            "Theory of knowledge"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Ethics",
+          "aliases": [
+            "Moral philosophy"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Logic",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Aesthetics",
+          "aliases": [
+            "Philosophy of art"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Political philosophy",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Philosophy of mind",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Philosophy of language",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Philosophy of science",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Philosophy of religion",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Ontology",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Metaethics",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Normative ethics",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Applied ethics",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Philosophy of mathematics",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Philosophy of law",
+          "aliases": [
+            "Jurisprudence",
+            "Legal philosophy"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Philosophy of history",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Philosophy of education",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Social philosophy",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Philosophy of action",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Axiology",
+          "aliases": [
+            "Value theory"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Cosmology",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Philosophy of biology",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Philosophy of physics",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Bioethics",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Phenomenology",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Philosophy of technology",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a logical fallacy",
+      "answers": [
+        {
+          "text": "Ad hominem",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Straw man",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Slippery slope",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Begging the question",
+          "aliases": [
+            "Circular reasoning",
+            "Petitio principii"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "False dilemma",
+          "aliases": [
+            "False dichotomy"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Appeal to authority",
+          "aliases": [
+            "Argumentum ad verecundiam"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Red herring",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Post hoc ergo propter hoc",
+          "aliases": [
+            "Post hoc",
+            "False cause"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Hasty generalization",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Appeal to emotion",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Bandwagon fallacy",
+          "aliases": [
+            "Appeal to popularity",
+            "Ad populum"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "No true Scotsman",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Gambler's fallacy",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Tu quoque",
+          "aliases": [
+            "Whataboutism",
+            "Appeal to hypocrisy"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Equivocation",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Fallacy of composition",
+          "aliases": [
+            "Composition"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Affirming the consequent",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Denying the antecedent",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Appeal to ignorance",
+          "aliases": [
+            "Argumentum ad ignorantiam"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Appeal to nature",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Loaded question",
+          "aliases": [
+            "Complex question"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Sunk cost fallacy",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Fallacy of division",
+          "aliases": [
+            "Division"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Genetic fallacy",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Appeal to tradition",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Argument to moderation",
+          "aliases": [
+            "Middle ground",
+            "Golden mean fallacy"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Texas sharpshooter",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Special pleading",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Appeal to pity",
+          "aliases": [
+            "Ad misericordiam"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Cum hoc ergo propter hoc",
+          "aliases": [
+            "Correlation implies causation"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a rule of inference or law of classical logic",
+      "answers": [
+        {
+          "text": "Modus ponens",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Modus tollens",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "De Morgan's laws",
+          "aliases": [
+            "De Morgan"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Law of non-contradiction",
+          "aliases": [
+            "Non-contradiction",
+            "Principle of non-contradiction"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Law of excluded middle",
+          "aliases": [
+            "Excluded middle"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Hypothetical syllogism",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Disjunctive syllogism",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Law of identity",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Double negation",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Contraposition",
+          "aliases": [
+            "Transposition"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Reductio ad absurdum",
+          "aliases": [
+            "Proof by contradiction",
+            "Reductio"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Constructive dilemma",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Conjunction introduction",
+          "aliases": [
+            "Conjunction"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Simplification",
+          "aliases": [
+            "Conjunction elimination"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Addition",
+          "aliases": [
+            "Disjunction introduction"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Material implication",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Universal instantiation",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Principle of explosion",
+          "aliases": [
+            "Ex falso quodlibet",
+            "Explosion"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Destructive dilemma",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Exportation",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Distribution",
+          "aliases": [
+            "Distributivity"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Commutation",
+          "aliases": [
+            "Commutativity"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Association",
+          "aliases": [
+            "Associativity"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Universal generalization",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Existential generalization",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Existential instantiation",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Conditional proof",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Absorption",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Resolution",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Biconditional elimination",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a famous paradox from logic, metaphysics or epistemology",
+      "answers": [
+        {
+          "text": "Liar paradox",
+          "aliases": [
+            "The Liar",
+            "Epimenides paradox"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Zeno's paradoxes",
+          "aliases": [
+            "Zeno's paradox"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Ship of Theseus",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Sorites paradox",
+          "aliases": [
+            "Paradox of the heap",
+            "Heap paradox"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Russell's paradox",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Achilles and the tortoise",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Barber paradox",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Grandfather paradox",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Omnipotence paradox",
+          "aliases": [
+            "Paradox of the stone"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Dichotomy paradox",
+          "aliases": [
+            "Racecourse paradox"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Arrow paradox",
+          "aliases": [
+            "Zeno's arrow"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Newcomb's paradox",
+          "aliases": [
+            "Newcomb's problem"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Meno's paradox",
+          "aliases": [
+            "Paradox of inquiry"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Raven paradox",
+          "aliases": [
+            "Hempel's paradox",
+            "Paradox of confirmation"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Surprise examination paradox",
+          "aliases": [
+            "Unexpected hanging paradox",
+            "Surprise test paradox"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Buridan's ass",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "New riddle of induction",
+          "aliases": [
+            "Grue paradox",
+            "Grue"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Lottery paradox",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Preface paradox",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Moore's paradox",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Curry's paradox",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Berry paradox",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Grelling–Nelson paradox",
+          "aliases": [
+            "Heterological paradox",
+            "Grelling's paradox"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Burali-Forti paradox",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Paradox of analysis",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Fitch's paradox of knowability",
+          "aliases": [
+            "Knowability paradox"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Sleeping Beauty problem",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Two envelopes problem",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "St. Petersburg paradox",
+          "aliases": [
+            "Saint Petersburg paradox"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a thought experiment from metaphysics, epistemology or philosophy of mind",
+      "answers": [
+        {
+          "text": "Brain in a vat",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Allegory of the cave",
+          "aliases": [
+            "Plato's cave",
+            "The cave"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Chinese room",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Evil demon",
+          "aliases": [
+            "Cartesian demon",
+            "Descartes' evil demon",
+            "Evil genius"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Mary's room",
+          "aliases": [
+            "Knowledge argument",
+            "Mary the color scientist"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Philosophical zombie",
+          "aliases": [
+            "P-zombie",
+            "Zombie"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Ship of Theseus",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "What Is It Like to Be a Bat?",
+          "aliases": [
+            "Nagel's bat",
+            "Bat"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Twin Earth",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Gettier cases",
+          "aliases": [
+            "Gettier problem"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Swampman",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Inverted spectrum",
+          "aliases": [
+            "Inverted qualia"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Teletransporter",
+          "aliases": [
+            "Teleporter",
+            "Parfit's teletransporter"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Beetle in a box",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Simulation argument",
+          "aliases": [
+            "Simulation hypothesis"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Laplace's demon",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Dream argument",
+          "aliases": [
+            "Descartes' dream argument"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Fake barn country",
+          "aliases": [
+            "Fake barns",
+            "Barn facades"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "China brain",
+          "aliases": [
+            "Chinese nation"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Blockhead",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Molyneux's problem",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Leibniz's mill",
+          "aliases": [
+            "Mill argument"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Floating man",
+          "aliases": [
+            "Flying man",
+            "Avicenna's floating man"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Wax argument",
+          "aliases": [
+            "Descartes' wax",
+            "Piece of wax"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Frankfurt cases",
+          "aliases": [
+            "Frankfurt-style cases"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "The prince and the cobbler",
+          "aliases": [
+            "Locke's prince and cobbler"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Five-minute hypothesis",
+          "aliases": [
+            "Russell's five-minute hypothesis"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a term, position or problem in epistemology",
+      "answers": [
+        {
+          "text": "Justified true belief",
+          "aliases": [
+            "JTB"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Empiricism",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Rationalism",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Skepticism",
+          "aliases": [
+            "Scepticism"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "A priori",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "A posteriori",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Problem of induction",
+          "aliases": [
+            "Induction"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Gettier problem",
+          "aliases": [
+            "Gettier case"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Foundationalism",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Coherentism",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Reliabilism",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Tabula rasa",
+          "aliases": [
+            "Blank slate"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Internalism",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Externalism",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Fallibilism",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Contextualism",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Innate ideas",
+          "aliases": [
+            "Nativism"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Sense data",
+          "aliases": [
+            "Sense datum"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Analytic–synthetic distinction",
+          "aliases": [
+            "Analytic",
+            "Synthetic"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Certainty",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Belief",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Infallibilism",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Virtue epistemology",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Testimony",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Knowledge by acquaintance",
+          "aliases": [
+            "Acquaintance"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Münchhausen trilemma",
+          "aliases": [
+            "Agrippa's trilemma"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Regress problem",
+          "aliases": [
+            "Epistemic regress",
+            "Infinite regress"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Epistemic closure",
+          "aliases": [
+            "Closure principle"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Social epistemology",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Defeater",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a position on the mind–body problem or a theory of consciousness",
+      "answers": [
+        {
+          "text": "Substance dualism",
+          "aliases": [
+            "Dualism",
+            "Cartesian dualism"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Physicalism",
+          "aliases": [
+            "Materialism"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Behaviorism",
+          "aliases": [
+            "Logical behaviorism"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Identity theory",
+          "aliases": [
+            "Mind–brain identity theory",
+            "Type physicalism",
+            "Type identity theory"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Functionalism",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Property dualism",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Eliminative materialism",
+          "aliases": [
+            "Eliminativism"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Epiphenomenalism",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Panpsychism",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Idealism",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Emergentism",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Occasionalism",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Neutral monism",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Computational theory of mind",
+          "aliases": [
+            "Computationalism"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Interactionism",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Psychophysical parallelism",
+          "aliases": [
+            "Parallelism",
+            "Pre-established harmony"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Anomalous monism",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Representationalism",
+          "aliases": [
+            "Intentionalism"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Higher-order theory",
+          "aliases": [
+            "Higher-order thought theory",
+            "HOT theory"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Global workspace theory",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Integrated information theory",
+          "aliases": [
+            "IIT"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Enactivism",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Extended mind",
+          "aliases": [
+            "Extended mind thesis"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Illusionism",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Biological naturalism",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hylomorphism",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Token physicalism",
+          "aliases": [
+            "Token identity theory"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "New mysterianism",
+          "aliases": [
+            "Mysterianism"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Russellian monism",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a concept, position or problem in metaphysics",
+      "answers": [
+        {
+          "text": "Free will",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Determinism",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Compatibilism",
+          "aliases": [
+            "Soft determinism"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Causation",
+          "aliases": [
+            "Causality",
+            "Cause and effect"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Personal identity",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Universals",
+          "aliases": [
+            "Problem of universals"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Nominalism",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Platonism",
+          "aliases": [
+            "Platonic realism",
+            "Theory of Forms",
+            "Forms"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Substance",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Essence",
+          "aliases": [
+            "Essentialism"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Existence",
+          "aliases": [
+            "Being"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Possible worlds",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Time",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Libertarian free will",
+          "aliases": [
+            "Libertarianism"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Hard determinism",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Modal realism",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Presentism",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Eternalism",
+          "aliases": [
+            "Block universe"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Monism",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Dualism",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Idealism",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Materialism",
+          "aliases": [
+            "Physicalism"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Realism",
+          "aliases": [
+            "Metaphysical realism"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Endurantism",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Perdurantism",
+          "aliases": [
+            "Four-dimensionalism"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Mereology",
+          "aliases": [
+            "Parts and wholes"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Bundle theory",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Trope theory",
+          "aliases": [
+            "Tropes"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Haecceity",
+          "aliases": [
+            "Thisness"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Identity of indiscernibles",
+          "aliases": [
+            "Leibniz's law"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a concept or theory from philosophy of language",
+      "answers": [
+        {
+          "text": "Sense and reference",
+          "aliases": [
+            "Sinn und Bedeutung",
+            "Sense–reference distinction"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Speech act theory",
+          "aliases": [
+            "Speech acts",
+            "Speech act"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Conversational implicature",
+          "aliases": [
+            "Implicature"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Theory of descriptions",
+          "aliases": [
+            "Definite descriptions",
+            "Russell's theory of descriptions"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Causal theory of reference",
+          "aliases": [
+            "Causal theory of names",
+            "Causal-historical theory"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Rigid designator",
+          "aliases": [
+            "Rigid designation"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Verificationism",
+          "aliases": [
+            "Verification principle",
+            "Verifiability criterion"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Private language argument",
+          "aliases": [
+            "Private language"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Language games",
+          "aliases": [
+            "Language-game"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Performative utterance",
+          "aliases": [
+            "Performatives",
+            "Performative"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Illocutionary act",
+          "aliases": [
+            "Illocutionary force",
+            "Illocution"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Cooperative principle",
+          "aliases": [
+            "Gricean maxims",
+            "Grice's maxims"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Descriptivism",
+          "aliases": [
+            "Descriptivist theory of names",
+            "Description theory"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Family resemblance",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Meaning as use",
+          "aliases": [
+            "Use theory of meaning"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Indeterminacy of translation",
+          "aliases": [
+            "Gavagai",
+            "Radical translation"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Compositionality",
+          "aliases": [
+            "Principle of compositionality",
+            "Frege's principle"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Truth-conditional semantics",
+          "aliases": [
+            "Truth conditions"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Semantic externalism",
+          "aliases": [
+            "Externalism",
+            "Meaning ain't in the head"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Linguistic relativity",
+          "aliases": [
+            "Sapir–Whorf hypothesis",
+            "Whorfian hypothesis"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Analytic–synthetic distinction",
+          "aliases": [
+            "Analyticity"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Picture theory of meaning",
+          "aliases": [
+            "Picture theory"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Semantic holism",
+          "aliases": [
+            "Meaning holism"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Presupposition",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Indexicals",
+          "aliases": [
+            "Indexicality",
+            "Deixis"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Intension and extension",
+          "aliases": [
+            "Intension",
+            "Extension"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "De re and de dicto",
+          "aliases": [
+            "De dicto",
+            "De re"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Inferentialism",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Proposition",
+          "aliases": [
+            "Propositions"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Deflationary theory of truth",
+          "aliases": [
+            "Deflationism"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a classic work of political philosophy",
+      "answers": [
+        {
+          "text": "The Republic",
+          "aliases": [
+            "Plato's Republic"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Leviathan",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "The Prince",
+          "aliases": [
+            "Il Principe"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "The Social Contract",
+          "aliases": [
+            "Du contrat social",
+            "On the Social Contract"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Two Treatises of Government",
+          "aliases": [
+            "Second Treatise",
+            "Second Treatise of Government"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "The Communist Manifesto",
+          "aliases": [
+            "Manifesto of the Communist Party"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Das Kapital",
+          "aliases": [
+            "Capital"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "On Liberty",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "A Theory of Justice",
+          "aliases": [
+            "Theory of Justice"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Politics",
+          "aliases": [
+            "Aristotle's Politics"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Anarchy, State, and Utopia",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Democracy in America",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "The Federalist Papers",
+          "aliases": [
+            "Federalist"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "The Spirit of the Laws",
+          "aliases": [
+            "De l'esprit des lois"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Reflections on the Revolution in France",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Rights of Man",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Common Sense",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "A Vindication of the Rights of Woman",
+          "aliases": [
+            "Vindication of the Rights of Woman"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Utopia",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "The Origins of Totalitarianism",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "The Road to Serfdom",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Discourse on Inequality",
+          "aliases": [
+            "Second Discourse",
+            "Discourse on the Origin of Inequality"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Discourses on Livy",
+          "aliases": [
+            "Discourses"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "The Human Condition",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Elements of the Philosophy of Right",
+          "aliases": [
+            "Philosophy of Right"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "The City of God",
+          "aliases": [
+            "De Civitate Dei"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Arthashastra",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "The Open Society and Its Enemies",
+          "aliases": [
+            "Open Society"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Political Liberalism",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "The Subjection of Women",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a school or tradition of Chinese, Indian or Japanese philosophy",
+      "answers": [
+        {
+          "text": "Confucianism",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Daoism",
+          "aliases": [
+            "Taoism"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Buddhism",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Zen",
+          "aliases": [
+            "Zen Buddhism",
+            "Chan",
+            "Chan Buddhism"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Legalism",
+          "aliases": [
+            "Fajia"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Vedanta",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Advaita Vedanta",
+          "aliases": [
+            "Advaita"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Jainism",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Mohism",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Neo-Confucianism",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Nyaya",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Samkhya",
+          "aliases": [
+            "Sankhya"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Yoga",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Charvaka",
+          "aliases": [
+            "Lokayata",
+            "Carvaka"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Madhyamaka",
+          "aliases": [
+            "Middle Way school"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Theravada",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Mahayana",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "School of Names",
+          "aliases": [
+            "Logicians",
+            "Mingjia"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Yin–Yang school",
+          "aliases": [
+            "School of Yin-Yang",
+            "Naturalists"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Dvaita",
+          "aliases": [
+            "Dvaita Vedanta"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Vishishtadvaita",
+          "aliases": [
+            "Viśiṣṭādvaita"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Vaisheshika",
+          "aliases": [
+            "Vaiśeṣika"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Mimamsa",
+          "aliases": [
+            "Purva Mimamsa"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Ajivika",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Yogacara",
+          "aliases": [
+            "Mind-only school",
+            "Cittamatra"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Huayan",
+          "aliases": [
+            "Kegon"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Tiantai",
+          "aliases": [
+            "Tendai"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Pure Land Buddhism",
+          "aliases": [
+            "Pure Land"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Kyoto School",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Navya-Nyaya",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a classical (pre-1900) Chinese, Indian or Japanese philosopher",
+      "answers": [
+        {
+          "text": "Confucius",
+          "aliases": [
+            "Kongzi",
+            "Kong Fuzi"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Laozi",
+          "aliases": [
+            "Lao Tzu",
+            "Lao-tse"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Siddhartha Gautama",
+          "aliases": [
+            "Buddha",
+            "Gautama Buddha"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Zhuangzi",
+          "aliases": [
+            "Chuang Tzu",
+            "Zhuang Zhou"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Mencius",
+          "aliases": [
+            "Mengzi"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Nagarjuna",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Adi Shankara",
+          "aliases": [
+            "Shankara",
+            "Shankaracharya",
+            "Sankara"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Xunzi",
+          "aliases": [
+            "Hsun Tzu"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Mozi",
+          "aliases": [
+            "Mo Tzu"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Han Feizi",
+          "aliases": [
+            "Han Fei"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Zhu Xi",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Mahavira",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Kautilya",
+          "aliases": [
+            "Chanakya"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Patanjali",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Dogen",
+          "aliases": [
+            "Eihei Dogen"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Wang Yangming",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Gongsun Long",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hui Shi",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Dong Zhongshu",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Ramanuja",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Madhva",
+          "aliases": [
+            "Madhvacharya"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Vasubandhu",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Dignaga",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Dharmakirti",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Akshapada Gautama",
+          "aliases": [
+            "Aksapada Gautama"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Kanada",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Kukai",
+          "aliases": [
+            "Kobo Daishi"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Huineng",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Nichiren",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Motoori Norinaga",
+          "aliases": [
+            "Norinaga"
+          ],
+          "commonness": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3557 @@
+{
+  "course": {
+    "id": "physics",
+    "code": "",
+    "name": "Physics",
+    "year": "",
+    "department": "Physics"
+  },
+  "questions": [
+    {
+      "prompt": "Name an SI base unit or named SI derived unit",
+      "answers": [
+        {
+          "text": "Metre",
+          "aliases": [
+            "meter",
+            "m"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Kilogram",
+          "aliases": [
+            "kilogramme",
+            "kg"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Second",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Ampere",
+          "aliases": [
+            "amp",
+            "A"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Kelvin",
+          "aliases": [
+            "K"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Mole",
+          "aliases": [
+            "mol"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Candela",
+          "aliases": [
+            "cd"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Newton",
+          "aliases": [
+            "N"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Joule",
+          "aliases": [
+            "J"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Watt",
+          "aliases": [
+            "W"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Pascal",
+          "aliases": [
+            "Pa"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Hertz",
+          "aliases": [
+            "Hz"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Coulomb",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Volt",
+          "aliases": [
+            "V"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Ohm",
+          "aliases": [
+            "Ω"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Farad",
+          "aliases": [
+            "F"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Henry",
+          "aliases": [
+            "H"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Tesla",
+          "aliases": [
+            "T"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Weber",
+          "aliases": [
+            "Wb"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Siemens",
+          "aliases": [
+            "mho"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Lux",
+          "aliases": [
+            "lx"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Lumen",
+          "aliases": [
+            "lm"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Becquerel",
+          "aliases": [
+            "Bq"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Gray",
+          "aliases": [
+            "Gy"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Sievert",
+          "aliases": [
+            "Sv"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Katal",
+          "aliases": [
+            "kat"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Radian",
+          "aliases": [
+            "rad"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Steradian",
+          "aliases": [
+            "sr"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Degree Celsius",
+          "aliases": [
+            "Celsius",
+            "degrees Celsius"
+          ],
+          "commonness": 3
+        }
+      ]
+    },
+    {
+      "prompt": "Name an elementary particle of the Standard Model",
+      "answers": [
+        {
+          "text": "Electron",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Photon",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Up quark",
+          "aliases": [
+            "up"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Down quark",
+          "aliases": [
+            "down"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Charm quark",
+          "aliases": [
+            "charm"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Strange quark",
+          "aliases": [
+            "strange"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Top quark",
+          "aliases": [
+            "top",
+            "truth quark"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Bottom quark",
+          "aliases": [
+            "bottom",
+            "beauty quark"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Muon",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Tau",
+          "aliases": [
+            "tauon",
+            "tau lepton"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Electron neutrino",
+          "aliases": [
+            "neutrino"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Muon neutrino",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Tau neutrino",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Gluon",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "W boson",
+          "aliases": [
+            "W",
+            "W+"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Z boson",
+          "aliases": [
+            "Z",
+            "Z0"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Higgs boson",
+          "aliases": [
+            "Higgs",
+            "God particle"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Positron",
+          "aliases": [
+            "antielectron"
+          ],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a law or rule of electricity and magnetism",
+      "answers": [
+        {
+          "text": "Coulomb's law",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Ohm's law",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Gauss's law",
+          "aliases": [
+            "Gauss's law for electricity"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Gauss's law for magnetism",
+          "aliases": [
+            "no magnetic monopoles"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Faraday's law",
+          "aliases": [
+            "Faraday's law of induction",
+            "Faraday-Lenz law",
+            "Maxwell-Faraday equation",
+            "law of electromagnetic induction"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Lenz's law",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Ampère's law",
+          "aliases": [
+            "Ampère-Maxwell law",
+            "Ampère's circuital law",
+            "Maxwell-Ampère law"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Biot–Savart law",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Lorentz force law",
+          "aliases": [
+            "Lorentz force"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Kirchhoff's current law",
+          "aliases": [
+            "KCL",
+            "Kirchhoff's junction rule",
+            "junction rule"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Kirchhoff's voltage law",
+          "aliases": [
+            "KVL",
+            "Kirchhoff's loop rule",
+            "loop rule"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Joule's law",
+          "aliases": [
+            "Joule's first law",
+            "Joule heating"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Watt's law",
+          "aliases": [
+            "P = IV"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Right-hand rule",
+          "aliases": [
+            "right-hand grip rule",
+            "corkscrew rule"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Fleming's left-hand rule",
+          "aliases": [
+            "left-hand rule"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Fleming's right-hand rule",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Poynting's theorem",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Curie's law",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Conservation of charge",
+          "aliases": [
+            "continuity equation",
+            "conservation of electric charge",
+            "charge conservation"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Maxwell's equations",
+          "aliases": [],
+          "commonness": 3
+        }
+      ]
+    },
+    {
+      "prompt": "Name a region or band of the electromagnetic spectrum",
+      "answers": [
+        {
+          "text": "Radio waves",
+          "aliases": [
+            "radio"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Microwaves",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Infrared",
+          "aliases": [
+            "IR"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Visible light",
+          "aliases": [
+            "visible",
+            "light",
+            "optical"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Ultraviolet",
+          "aliases": [
+            "UV"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "X-rays",
+          "aliases": [
+            "Röntgen rays"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Gamma rays",
+          "aliases": [
+            "gamma",
+            "gamma radiation"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Terahertz",
+          "aliases": [
+            "THz",
+            "terahertz radiation",
+            "submillimeter waves"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Near-infrared",
+          "aliases": [
+            "NIR"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Mid-infrared",
+          "aliases": [
+            "MIR"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Far-infrared",
+          "aliases": [
+            "FIR"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "UVA",
+          "aliases": [
+            "ultraviolet A"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "UVB",
+          "aliases": [
+            "ultraviolet B"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "UVC",
+          "aliases": [
+            "ultraviolet C"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Extreme ultraviolet",
+          "aliases": [
+            "EUV"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Vacuum ultraviolet",
+          "aliases": [
+            "VUV"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Soft X-rays",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hard X-rays",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Millimetre waves",
+          "aliases": [
+            "millimeter waves",
+            "mmWave"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Extremely low frequency",
+          "aliases": [
+            "ELF"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Very low frequency",
+          "aliases": [
+            "VLF"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Low frequency",
+          "aliases": [
+            "LF",
+            "longwave"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Medium frequency",
+          "aliases": [
+            "MF",
+            "medium wave"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "High frequency",
+          "aliases": [
+            "HF",
+            "shortwave"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Very high frequency",
+          "aliases": [
+            "VHF"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Ultra high frequency",
+          "aliases": [
+            "UHF"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Super high frequency",
+          "aliases": [
+            "SHF"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Extremely high frequency",
+          "aliases": [
+            "EHF"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a scientist after whom a unit of measurement is named",
+      "answers": [
+        {
+          "text": "Isaac Newton",
+          "aliases": [
+            "Newton"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "James Prescott Joule",
+          "aliases": [
+            "Joule",
+            "James Joule"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "James Watt",
+          "aliases": [
+            "Watt"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Blaise Pascal",
+          "aliases": [
+            "Pascal"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Heinrich Hertz",
+          "aliases": [
+            "Hertz"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Charles-Augustin de Coulomb",
+          "aliases": [
+            "Coulomb"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Alessandro Volta",
+          "aliases": [
+            "Volta"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Georg Ohm",
+          "aliases": [
+            "Ohm",
+            "Georg Simon Ohm"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Michael Faraday",
+          "aliases": [
+            "Faraday"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Joseph Henry",
+          "aliases": [
+            "Henry"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Nikola Tesla",
+          "aliases": [
+            "Tesla"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Wilhelm Weber",
+          "aliases": [
+            "Weber",
+            "Wilhelm Eduard Weber"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Werner von Siemens",
+          "aliases": [
+            "Siemens",
+            "Ernst Werner von Siemens"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Henri Becquerel",
+          "aliases": [
+            "Becquerel"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Louis Harold Gray",
+          "aliases": [
+            "Gray",
+            "L. H. Gray",
+            "Hal Gray"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Rolf Sievert",
+          "aliases": [
+            "Sievert"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Lord Kelvin",
+          "aliases": [
+            "Kelvin",
+            "William Thomson"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "André-Marie Ampère",
+          "aliases": [
+            "Ampère"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Anders Celsius",
+          "aliases": [
+            "Celsius"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Daniel Gabriel Fahrenheit",
+          "aliases": [
+            "Fahrenheit"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Carl Friedrich Gauss",
+          "aliases": [
+            "Gauss"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Anders Jonas Ångström",
+          "aliases": [
+            "Ångström",
+            "Anders Ångström"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Marie Curie",
+          "aliases": [
+            "Curie",
+            "Pierre Curie"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Wilhelm Röntgen",
+          "aliases": [
+            "Röntgen",
+            "Roentgen",
+            "Wilhelm Conrad Röntgen"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "John Dalton",
+          "aliases": [
+            "Dalton"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Evangelista Torricelli",
+          "aliases": [
+            "Torricelli"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Peter Debye",
+          "aliases": [
+            "Debye"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Hans Christian Ørsted",
+          "aliases": [
+            "Ørsted",
+            "Oersted",
+            "Orsted",
+            "Hans Christian Oersted"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "James Clerk Maxwell",
+          "aliases": [
+            "Maxwell"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "William Rankine",
+          "aliases": [
+            "Rankine"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a quantity that is conserved (in an isolated system or in some interactions)",
+      "answers": [
+        {
+          "text": "Energy",
+          "aliases": [
+            "total energy",
+            "conservation of energy"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Linear momentum",
+          "aliases": [
+            "momentum",
+            "conservation of momentum"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Angular momentum",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Electric charge",
+          "aliases": [
+            "charge"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Mass",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Mass-energy",
+          "aliases": [
+            "mass and energy"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Mechanical energy",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Kinetic energy",
+          "aliases": [
+            "kinetic energy in elastic collisions"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Baryon number",
+          "aliases": [
+            "nucleon number",
+            "mass number"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Lepton number",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Color charge",
+          "aliases": [
+            "colour charge"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Four-momentum",
+          "aliases": [
+            "4-momentum",
+            "energy-momentum"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Strangeness",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Isospin",
+          "aliases": [
+            "isotopic spin"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Parity",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Quark flavor",
+          "aliases": [
+            "flavor",
+            "flavour"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Probability",
+          "aliases": [
+            "unitarity"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Circulation",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a type of force",
+      "answers": [
+        {
+          "text": "Gravity",
+          "aliases": [
+            "gravitational force",
+            "gravitation"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Normal force",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Friction",
+          "aliases": [
+            "frictional force"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Static friction",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Kinetic friction",
+          "aliases": [
+            "sliding friction",
+            "dynamic friction"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Rolling resistance",
+          "aliases": [
+            "rolling friction"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Tension",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Air resistance",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Drag",
+          "aliases": [
+            "drag force",
+            "fluid resistance"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Buoyant force",
+          "aliases": [
+            "buoyancy",
+            "upthrust"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Spring force",
+          "aliases": [
+            "elastic force",
+            "restoring force"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Applied force",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Weight",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Centripetal force",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Centrifugal force",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Coriolis force",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Electric force",
+          "aliases": [
+            "electrostatic force",
+            "Coulomb force"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Magnetic force",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Electromagnetic force",
+          "aliases": [
+            "electromagnetism"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Lorentz force",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Strong nuclear force",
+          "aliases": [
+            "strong force",
+            "strong interaction"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Weak nuclear force",
+          "aliases": [
+            "weak force",
+            "weak interaction"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Lift",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Thrust",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Van der Waals force",
+          "aliases": [
+            "London dispersion force",
+            "dispersion force"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Casimir force",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Viscous force",
+          "aliases": [
+            "viscosity"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Surface tension",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Shear force",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Contact force",
+          "aliases": [],
+          "commonness": 3
+        }
+      ]
+    },
+    {
+      "prompt": "Name a famous experiment in the history of physics",
+      "answers": [
+        {
+          "text": "Double-slit experiment",
+          "aliases": [
+            "Young's double-slit experiment",
+            "Young's experiment",
+            "two-slit experiment"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Gold foil experiment",
+          "aliases": [
+            "Rutherford gold foil experiment",
+            "Geiger–Marsden experiment",
+            "Rutherford scattering experiment",
+            "Rutherford experiment"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Millikan oil drop experiment",
+          "aliases": [
+            "oil drop experiment"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Michelson–Morley experiment",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Cavendish experiment",
+          "aliases": [
+            "torsion balance experiment"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Stern–Gerlach experiment",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Photoelectric effect experiment",
+          "aliases": [
+            "photoelectric effect"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Thomson's cathode ray experiment",
+          "aliases": [
+            "cathode ray experiment",
+            "cathode ray tube experiment",
+            "Thomson's experiment"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Davisson–Germer experiment",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Franck–Hertz experiment",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Compton scattering experiment",
+          "aliases": [
+            "Compton effect",
+            "Compton experiment"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Foucault pendulum",
+          "aliases": [
+            "Foucault's pendulum"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Eddington eclipse expedition",
+          "aliases": [
+            "1919 eclipse experiment",
+            "Eddington experiment"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Pound–Rebka experiment",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hafele–Keating experiment",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Leaning Tower of Pisa experiment",
+          "aliases": [
+            "Galileo's Leaning Tower of Pisa experiment",
+            "Galileo's falling bodies experiment",
+            "Galileo's tower experiment"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Galileo's inclined plane experiment",
+          "aliases": [
+            "inclined plane experiment",
+            "Galileo's ramp experiment"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Joule's paddle wheel experiment",
+          "aliases": [
+            "Joule's experiment",
+            "mechanical equivalent of heat"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Ørsted's compass experiment",
+          "aliases": [
+            "Oersted's experiment",
+            "Ørsted's experiment"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Wu experiment",
+          "aliases": [
+            "parity violation experiment"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Cowan–Reines neutrino experiment",
+          "aliases": [
+            "Cowan–Reines experiment"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Bell test experiments",
+          "aliases": [
+            "Bell test",
+            "Aspect experiment"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "LIGO gravitational-wave detection",
+          "aliases": [
+            "LIGO",
+            "detection of gravitational waves"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Chicago Pile-1",
+          "aliases": [
+            "first nuclear chain reaction",
+            "CP-1"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Fizeau experiment",
+          "aliases": [
+            "Fizeau's experiment"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Torricelli's barometer experiment",
+          "aliases": [
+            "Torricelli's experiment"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Hertz's radio wave experiment",
+          "aliases": [
+            "Hertz's experiment"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Higgs boson discovery at the LHC",
+          "aliases": [
+            "Higgs boson discovery",
+            "discovery of the Higgs boson"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Eötvös experiment",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a thermodynamic process or cycle",
+      "answers": [
+        {
+          "text": "Isothermal process",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Adiabatic process",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Isobaric process",
+          "aliases": [
+            "constant-pressure process",
+            "isopiestic process"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Isochoric process",
+          "aliases": [
+            "isovolumetric process",
+            "isometric process",
+            "constant-volume process"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Isentropic process",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Isenthalpic process",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Polytropic process",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Reversible process",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Irreversible process",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Quasistatic process",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Cyclic process",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Free expansion",
+          "aliases": [
+            "Joule expansion"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Throttling process",
+          "aliases": [
+            "Joule–Thomson expansion",
+            "Joule-Thomson effect",
+            "throttling"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Carnot cycle",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Otto cycle",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Diesel cycle",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Rankine cycle",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Brayton cycle",
+          "aliases": [
+            "Joule cycle"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Stirling cycle",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Ericsson cycle",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Atkinson cycle",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Miller cycle",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Lenoir cycle",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Vapor-compression refrigeration cycle",
+          "aliases": [
+            "refrigeration cycle",
+            "vapour-compression cycle",
+            "vapor compression cycle"
+          ],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a term used to describe a wave or one of its features",
+      "answers": [
+        {
+          "text": "Wavelength",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Frequency",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Amplitude",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Period",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Crest",
+          "aliases": [
+            "peak"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Trough",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Wave speed",
+          "aliases": [
+            "wave velocity",
+            "speed",
+            "phase velocity",
+            "phase speed"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Group velocity",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Phase",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Wavenumber",
+          "aliases": [
+            "angular wavenumber",
+            "wave vector"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Angular frequency",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Intensity",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Node",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Antinode",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Wavefront",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Polarization",
+          "aliases": [
+            "polarisation"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Harmonic",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Fundamental frequency",
+          "aliases": [
+            "fundamental",
+            "first harmonic"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Overtone",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Pitch",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Compression",
+          "aliases": [
+            "condensation"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Rarefaction",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Equilibrium position",
+          "aliases": [
+            "rest position"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Phase difference",
+          "aliases": [
+            "phase shift"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Coherence",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Damping",
+          "aliases": [
+            "attenuation"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Transverse",
+          "aliases": [
+            "transverse wave"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Longitudinal",
+          "aliases": [
+            "longitudinal wave"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Standing wave",
+          "aliases": [
+            "stationary wave"
+          ],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name an optical phenomenon",
+      "answers": [
+        {
+          "text": "Reflection",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Refraction",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Diffraction",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Interference",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Dispersion",
+          "aliases": [
+            "chromatic dispersion"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Polarization",
+          "aliases": [
+            "polarisation"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Total internal reflection",
+          "aliases": [
+            "TIR"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Scattering",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Rayleigh scattering",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Mie scattering",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Raman scattering",
+          "aliases": [
+            "Raman effect"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Absorption",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Birefringence",
+          "aliases": [
+            "double refraction"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Chromatic aberration",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Spherical aberration",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Fluorescence",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Phosphorescence",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Rainbow",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Mirage",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Thin-film interference",
+          "aliases": [
+            "iridescence"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Cherenkov radiation",
+          "aliases": [
+            "Čerenkov radiation"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Gravitational lensing",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Doppler shift",
+          "aliases": [
+            "Doppler effect",
+            "redshift",
+            "blueshift"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Halo",
+          "aliases": [
+            "22° halo",
+            "sun halo"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Evanescent wave",
+          "aliases": [
+            "frustrated total internal reflection"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Green flash",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Caustics",
+          "aliases": [
+            "caustic"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a law or principle of classical mechanics",
+      "answers": [
+        {
+          "text": "Newton's first law",
+          "aliases": [
+            "law of inertia"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Newton's second law",
+          "aliases": [
+            "F = ma"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Newton's third law",
+          "aliases": [
+            "law of action and reaction",
+            "action-reaction"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Newton's law of universal gravitation",
+          "aliases": [
+            "law of gravitation",
+            "universal gravitation",
+            "inverse-square law of gravity"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Hooke's law",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Kepler's first law",
+          "aliases": [
+            "law of ellipses"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Kepler's second law",
+          "aliases": [
+            "law of equal areas"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Kepler's third law",
+          "aliases": [
+            "law of periods",
+            "law of harmonies"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Conservation of energy",
+          "aliases": [
+            "law of conservation of energy"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Conservation of momentum",
+          "aliases": [
+            "law of conservation of momentum",
+            "conservation of linear momentum"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Conservation of angular momentum",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Principle of least action",
+          "aliases": [
+            "Hamilton's principle",
+            "principle of stationary action"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "D'Alembert's principle",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Archimedes' principle",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Pascal's principle",
+          "aliases": [
+            "Pascal's law"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Bernoulli's principle",
+          "aliases": [
+            "Bernoulli's equation"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Work–energy theorem",
+          "aliases": [
+            "work-energy principle"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Impulse–momentum theorem",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Parallel axis theorem",
+          "aliases": [
+            "Steiner's theorem"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Perpendicular axis theorem",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Galilean relativity",
+          "aliases": [
+            "Galilean invariance",
+            "principle of relativity"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Torricelli's law",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Stokes' law",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Euler–Lagrange equations",
+          "aliases": [
+            "Lagrange's equations",
+            "Lagrangian mechanics"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Hamilton's equations",
+          "aliases": [
+            "Hamiltonian mechanics"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Noether's theorem",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Virial theorem",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a type of star or stellar remnant",
+      "answers": [
+        {
+          "text": "Red giant",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "White dwarf",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Neutron star",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Black hole",
+          "aliases": [
+            "stellar black hole"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Pulsar",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Red dwarf",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Brown dwarf",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Supergiant",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Red supergiant",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Blue supergiant",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Blue giant",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Main-sequence star",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Yellow dwarf",
+          "aliases": [
+            "G-type main-sequence star",
+            "G dwarf"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Orange dwarf",
+          "aliases": [
+            "K dwarf",
+            "K-type main-sequence star"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Protostar",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Magnetar",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Hypergiant",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Subgiant",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Black dwarf",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "T Tauri star",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Wolf–Rayet star",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Cepheid variable",
+          "aliases": [
+            "Cepheid"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "RR Lyrae variable",
+          "aliases": [
+            "RR Lyrae"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Variable star",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Binary star",
+          "aliases": [
+            "double star"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Carbon star",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Blue straggler",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a concept or principle from quantum mechanics",
+      "answers": [
+        {
+          "text": "Uncertainty principle",
+          "aliases": [
+            "Heisenberg uncertainty principle",
+            "Heisenberg's uncertainty principle"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Superposition",
+          "aliases": [
+            "quantum superposition"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Entanglement",
+          "aliases": [
+            "quantum entanglement"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Wave–particle duality",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Quantum tunneling",
+          "aliases": [
+            "tunneling",
+            "tunnelling"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Pauli exclusion principle",
+          "aliases": [
+            "exclusion principle"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Spin",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Wave function",
+          "aliases": [
+            "psi"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Wave function collapse",
+          "aliases": [
+            "collapse of the wave function"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Schrödinger equation",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Quantization",
+          "aliases": [
+            "energy quantization",
+            "quantized energy levels",
+            "energy levels"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Zero-point energy",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Decoherence",
+          "aliases": [
+            "quantum decoherence"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Complementarity",
+          "aliases": [
+            "complementarity principle"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Copenhagen interpretation",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Many-worlds interpretation",
+          "aliases": [
+            "many worlds"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Bell's theorem",
+          "aliases": [
+            "Bell's inequality",
+            "Bell inequality"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Born rule",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Observable",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Eigenstate",
+          "aliases": [
+            "eigenvalue",
+            "eigenfunction"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Hilbert space",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Commutator",
+          "aliases": [
+            "canonical commutation relation"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Particle in a box",
+          "aliases": [
+            "infinite square well",
+            "infinite potential well"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Quantum harmonic oscillator",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "De Broglie wavelength",
+          "aliases": [
+            "matter wave",
+            "de Broglie hypothesis"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Quantum number",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Measurement problem",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Schrödinger's cat",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Photoelectric effect",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Correspondence principle",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a type of radioactive decay or nuclear reaction",
+      "answers": [
+        {
+          "text": "Alpha decay",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Beta decay",
+          "aliases": [
+            "beta-minus decay",
+            "electron emission"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Positron emission",
+          "aliases": [
+            "beta-plus decay"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Gamma decay",
+          "aliases": [
+            "gamma emission"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Electron capture",
+          "aliases": [
+            "K-capture"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Nuclear fission",
+          "aliases": [
+            "fission"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Nuclear fusion",
+          "aliases": [
+            "fusion"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Spontaneous fission",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Internal conversion",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Isomeric transition",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Proton emission",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Neutron emission",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Double beta decay",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Cluster decay",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Neutron capture",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Proton–proton chain",
+          "aliases": [
+            "pp chain",
+            "proton-proton chain reaction"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "CNO cycle",
+          "aliases": [
+            "carbon-nitrogen-oxygen cycle",
+            "Bethe–Weizsäcker cycle",
+            "carbon cycle"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Triple-alpha process",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "r-process",
+          "aliases": [
+            "rapid neutron capture"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "s-process",
+          "aliases": [
+            "slow neutron capture"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Spallation",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Photodisintegration",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Chain reaction",
+          "aliases": [
+            "nuclear chain reaction"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Transmutation",
+          "aliases": [
+            "nuclear transmutation"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Inverse beta decay",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a physical constant",
+      "answers": [
+        {
+          "text": "Speed of light",
+          "aliases": [
+            "c",
+            "speed of light in vacuum"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Planck's constant",
+          "aliases": [
+            "Planck constant",
+            "h"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Reduced Planck constant",
+          "aliases": [
+            "h-bar",
+            "Dirac constant"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Gravitational constant",
+          "aliases": [
+            "G",
+            "Newton's gravitational constant",
+            "universal gravitational constant",
+            "big G"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Boltzmann constant",
+          "aliases": [
+            "kB",
+            "Boltzmann's constant"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Avogadro's number",
+          "aliases": [
+            "Avogadro constant",
+            "Avogadro's constant",
+            "NA"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Elementary charge",
+          "aliases": [
+            "e",
+            "electron charge",
+            "charge of an electron"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Electron mass",
+          "aliases": [
+            "mass of an electron"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Proton mass",
+          "aliases": [
+            "mass of a proton"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Neutron mass",
+          "aliases": [
+            "mass of a neutron"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Fine-structure constant",
+          "aliases": [
+            "alpha",
+            "Sommerfeld constant"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Vacuum permittivity",
+          "aliases": [
+            "permittivity of free space",
+            "epsilon naught",
+            "epsilon zero",
+            "electric constant",
+            "ε0"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Vacuum permeability",
+          "aliases": [
+            "permeability of free space",
+            "mu naught",
+            "mu zero",
+            "magnetic constant",
+            "μ0"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Coulomb's constant",
+          "aliases": [
+            "Coulomb constant",
+            "k_e",
+            "electrostatic constant"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Rydberg constant",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Bohr radius",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Stefan–Boltzmann constant",
+          "aliases": [
+            "sigma"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Wien's displacement constant",
+          "aliases": [
+            "Wien constant"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Ideal gas constant",
+          "aliases": [
+            "gas constant",
+            "universal gas constant",
+            "molar gas constant",
+            "R"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Faraday constant",
+          "aliases": [
+            "Faraday's constant"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Hubble constant",
+          "aliases": [
+            "H0",
+            "Hubble parameter"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Cosmological constant",
+          "aliases": [
+            "Lambda"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Bohr magneton",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Planck length",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Atomic mass unit",
+          "aliases": [
+            "unified atomic mass unit",
+            "amu",
+            "dalton",
+            "u"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Von Klitzing constant",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Josephson constant",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Impedance of free space",
+          "aliases": [
+            "characteristic impedance of vacuum"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Standard gravity",
+          "aliases": [
+            "standard acceleration of gravity",
+            "acceleration due to gravity",
+            "little g",
+            "g0"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Compton wavelength",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a vector quantity in physics",
+      "answers": [
+        {
+          "text": "Displacement",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Velocity",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Acceleration",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Force",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Momentum",
+          "aliases": [
+            "linear momentum"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Weight",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Angular momentum",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Torque",
+          "aliases": [
+            "moment of force"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Angular velocity",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Angular acceleration",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Electric field",
+          "aliases": [
+            "E field"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Magnetic field",
+          "aliases": [
+            "B field",
+            "magnetic flux density",
+            "H field"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Gravitational field",
+          "aliases": [
+            "gravitational field strength"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Impulse",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Position",
+          "aliases": [
+            "position vector"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Current density",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Poynting vector",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Magnetic dipole moment",
+          "aliases": [
+            "magnetic moment"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Electric dipole moment",
+          "aliases": [
+            "dipole moment"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Jerk",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Wave vector",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Magnetic vector potential",
+          "aliases": [
+            "vector potential"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Electric polarization",
+          "aliases": [
+            "polarization density"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Magnetization",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Electric displacement field",
+          "aliases": [
+            "D field"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Area vector",
+          "aliases": [
+            "vector area"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Heat flux",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name an instrument or device used to measure a physical quantity",
+      "answers": [
+        {
+          "text": "Thermometer",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Barometer",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Ammeter",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Voltmeter",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Ohmmeter",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Multimeter",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Galvanometer",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Oscilloscope",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Spectrometer",
+          "aliases": [
+            "spectroscope",
+            "spectrophotometer"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Interferometer",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Manometer",
+          "aliases": [
+            "pressure gauge"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Hygrometer",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Anemometer",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Seismometer",
+          "aliases": [
+            "seismograph"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Geiger counter",
+          "aliases": [
+            "Geiger–Müller counter",
+            "Geiger–Müller tube"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Vernier caliper",
+          "aliases": [
+            "caliper"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Micrometer",
+          "aliases": [
+            "micrometer screw gauge",
+            "screw gauge"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Stopwatch",
+          "aliases": [
+            "timer",
+            "clock"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Ruler",
+          "aliases": [
+            "meter stick",
+            "tape measure",
+            "measuring tape"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Balance",
+          "aliases": [
+            "scale",
+            "weighing scale",
+            "triple beam balance"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Spring scale",
+          "aliases": [
+            "newton meter",
+            "force meter",
+            "spring balance"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Accelerometer",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Gyroscope",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Photometer",
+          "aliases": [
+            "light meter",
+            "lux meter"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Calorimeter",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Hydrometer",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Electroscope",
+          "aliases": [
+            "gold-leaf electroscope"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Bolometer",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Magnetometer",
+          "aliases": [
+            "gaussmeter"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Speedometer",
+          "aliases": [],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a branch or subfield of physics",
+      "answers": [
+        {
+          "text": "Classical mechanics",
+          "aliases": [
+            "mechanics",
+            "Newtonian mechanics"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Quantum mechanics",
+          "aliases": [
+            "quantum physics"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Thermodynamics",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Statistical mechanics",
+          "aliases": [
+            "statistical physics"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Electromagnetism",
+          "aliases": [
+            "electricity and magnetism",
+            "E&M",
+            "electrodynamics"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Optics",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Acoustics",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Special relativity",
+          "aliases": [
+            "relativity"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "General relativity",
+          "aliases": [
+            "gravitation"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Nuclear physics",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Particle physics",
+          "aliases": [
+            "high-energy physics",
+            "elementary particle physics"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Condensed matter physics",
+          "aliases": [
+            "solid-state physics"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Atomic physics",
+          "aliases": [
+            "atomic, molecular, and optical physics",
+            "AMO physics"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Molecular physics",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Astrophysics",
+          "aliases": [
+            "astronomy"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Cosmology",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Plasma physics",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Fluid dynamics",
+          "aliases": [
+            "fluid mechanics",
+            "hydrodynamics"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Biophysics",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Geophysics",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Quantum field theory",
+          "aliases": [
+            "QFT",
+            "quantum electrodynamics",
+            "QED"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Quantum optics",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "String theory",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Medical physics",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Computational physics",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Mathematical physics",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Chemical physics",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Quantum information",
+          "aliases": [
+            "quantum computing"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Continuum mechanics",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Soft matter physics",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a prediction or effect of special or general relativity",
+      "answers": [
+        {
+          "text": "Time dilation",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Length contraction",
+          "aliases": [
+            "Lorentz contraction",
+            "Lorentz–FitzGerald contraction"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Mass–energy equivalence",
+          "aliases": [
+            "E = mc^2"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Relativity of simultaneity",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Relativistic mass increase",
+          "aliases": [
+            "relativistic mass"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Gravitational time dilation",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Gravitational redshift",
+          "aliases": [
+            "Einstein shift"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Gravitational lensing",
+          "aliases": [
+            "bending of light",
+            "light bending",
+            "deflection of light"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Gravitational waves",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Black holes",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Perihelion precession of Mercury",
+          "aliases": [
+            "precession of Mercury",
+            "Mercury's perihelion"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Frame dragging",
+          "aliases": [
+            "Lense–Thirring effect"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Shapiro delay",
+          "aliases": [
+            "Shapiro time delay"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Twin paradox",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Relativistic Doppler effect",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Constant speed of light",
+          "aliases": [
+            "invariance of the speed of light",
+            "cosmic speed limit",
+            "nothing can travel faster than light"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Geodetic effect",
+          "aliases": [
+            "de Sitter precession"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Thomas precession",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Event horizon",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Spacetime curvature",
+          "aliases": [
+            "curved spacetime"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Ladder paradox",
+          "aliases": [
+            "barn-pole paradox"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Relativistic beaming",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Relativistic aberration",
+          "aliases": [
+            "aberration of light"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Expanding universe",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    }
+  ]
+}

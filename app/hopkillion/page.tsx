@@ -5,6 +5,7 @@ import { currentUser } from "@/lib/auth";
 import { dayNumber, formatDay, today } from "@/lib/day";
 import { listCourses } from "@/lib/hopkillion/community";
 import { diveState, leaderboard } from "@/lib/hopkillion/daily";
+import { SUBJECTS, isSubjectBank, subjectOf } from "@/lib/hopkillion/subjects";
 import { Leaderboard } from "./leaderboard";
 import { ButtonLink } from "@/components/ui";
 
@@ -15,7 +16,26 @@ export default async function HopkillionPage() {
     const user = await currentUser();
     const day = today();
     const [state, board, courses] = await Promise.all([diveState(user?.id ?? null), leaderboard(day), listCourses()]);
-    const years = [...new Set(courses.map((c) => c.year || "Other"))];
+    // Subjects first; each lists its own courses (its general bank is the subject itself).
+    const groups = [
+        ...SUBJECTS.map((s) => {
+            const all = courses.filter((c) => c.id === s.id || subjectOf(c.department)?.id === s.id);
+            return {
+                key: s.id,
+                name: s.name,
+                href: `/hopkillion/practice?course=subject:${s.id}`,
+                count: all.reduce((n, c) => n + c.questionCount, 0),
+                courses: all.filter((c) => !isSubjectBank(c.id)),
+            };
+        }),
+        {
+            key: "other",
+            name: "Other courses",
+            href: null,
+            count: 0,
+            courses: courses.filter((c) => !isSubjectBank(c.id) && !subjectOf(c.department)),
+        },
+    ].filter((g) => g.count || g.courses.length);
 
     return (
         <div className="wrap stack">
@@ -23,7 +43,7 @@ export default async function HopkillionPage() {
                 <div className="eyebrow">Hopkillion #{dayNumber(day)} · {formatDay(day)}</div>
                 <h1>Hopkillion</h1>
                 <p>
-                    Seven prompts from Hopkins courses, 25 seconds each. Name anything that fits — the rarer your correct answer
+                    Seven prompts from ten subjects and Hopkins courses, 25 seconds each. Name anything that fits — the rarer your correct answer
                     among today&apos;s divers, the more it&apos;s worth.
                 </p>
             </section>
@@ -71,27 +91,31 @@ export default async function HopkillionPage() {
             </div>
 
             <div className="card">
-                <h2>Courses</h2>
+                <h2>Subjects</h2>
                 <p className="muted">
-                    Questions come from these courses. Students add questions and vote on them; community questions with{" "}
-                    <strong>+3</strong> or more join the daily pool.
+                    Questions come from these subjects and the Hopkins courses under them. Students add questions and vote on
+                    them; community questions with <strong>+3</strong> or more join the daily pool.
                 </p>
                 <div className="grid grid-3">
-                    {years.map((year) => (
-                        <div key={year}>
-                            <div className="eyebrow">{year}</div>
-                            <ul style={{ paddingLeft: 18, margin: "6px 0 0" }}>
-                                {courses
-                                    .filter((c) => (c.year || "Other") === year)
-                                    .map((c) => (
+                    {groups.map((g) => (
+                        <div key={g.key}>
+                            <div className="eyebrow">
+                                {g.href ? <Link href={g.href}>{g.name}</Link> : g.name}
+                                {g.count ? <small> · {g.count}</small> : null}
+                            </div>
+                            {g.courses.length > 0 && (
+                                <ul style={{ paddingLeft: 18, margin: "6px 0 0" }}>
+                                    {g.courses.map((c) => (
                                         <li key={c.id}>
                                             <Link href={`/hopkillion/practice?course=${c.id}`}>{c.name}</Link>{" "}
                                             <small>
-                                                {c.code} · {c.questionCount}
+                                                {c.code ? `${c.code} · ` : ""}
+                                                {c.questionCount}
                                             </small>
                                         </li>
                                     ))}
-                            </ul>
+                                </ul>
+                            )}
                         </div>
                     ))}
                 </div>

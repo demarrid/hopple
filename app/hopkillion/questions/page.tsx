@@ -4,6 +4,7 @@ import Link from "next/link";
 import { currentUser } from "@/lib/auth";
 import { listCourses, listQuestions } from "@/lib/hopkillion/community";
 import { COMMUNITY_POOL_THRESHOLD } from "@/lib/hopkillion/rules";
+import { scopeOptions } from "@/lib/hopkillion/subjects";
 import { VoteButtons } from "./vote-buttons";
 import { ButtonLink, Select } from "@/components/ui";
 
@@ -18,7 +19,7 @@ export default async function QuestionsPage({ searchParams }: PageProps<"/hopkil
     const user = await currentUser();
     const [courses, items] = await Promise.all([
         listCourses(),
-        listQuestions({ viewerId: user?.id ?? null, courseId: course || null, sort, source }),
+        listQuestions({ viewerId: user?.id ?? null, scope: course || null, sort, source }),
     ]);
     const href = (patch: Record<string, string>) => {
         const q = new URLSearchParams({ ...(course ? { course } : {}), sort, source, ...patch });
@@ -50,7 +51,7 @@ export default async function QuestionsPage({ searchParams }: PageProps<"/hopkil
                         value={course ?? ""}
                         submitOnChange
                         width={320}
-                        options={[{ value: "", label: "All courses" }, ...courses.map((c) => ({ value: c.id, label: c.name }))]}
+                        options={scopeOptions(courses)}
                     />
                     <input type="hidden" name="sort" value={sort} />
                     <input type="hidden" name="source" value={source} />

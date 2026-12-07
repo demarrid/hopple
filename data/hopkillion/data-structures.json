@@ -475,6 +475,15 @@
       "prompt": "Name a hash table concept or collision-resolution technique",
       "answers": [
         {
+          "text": "Hash table",
+          "aliases": [
+            "hash map",
+            "dictionary",
+            "associative array"
+          ],
+          "commonness": 4
+        },
+        {
           "text": "Separate chaining",
           "aliases": [
             "chaining"

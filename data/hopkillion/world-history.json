@@ -1,0 +1,3213 @@
+{
+  "course": {
+    "id": "world-history",
+    "code": "",
+    "name": "World History",
+    "year": "",
+    "department": "World History"
+  },
+  "questions": [
+    {
+      "prompt": "Name a Roman emperor",
+      "answers": [
+        {
+          "text": "Augustus",
+          "aliases": [
+            "Octavian",
+            "Octavius",
+            "Caesar Augustus"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Tiberius",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Caligula",
+          "aliases": [
+            "Gaius"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Claudius",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Nero",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Galba",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Otho",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Vitellius",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Vespasian",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Titus",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Domitian",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Nerva",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Trajan",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Hadrian",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Antoninus Pius",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Marcus Aurelius",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Lucius Verus",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Commodus",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Septimius Severus",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Caracalla",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Elagabalus",
+          "aliases": [
+            "Heliogabalus"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Severus Alexander",
+          "aliases": [
+            "Alexander Severus"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Valerian",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Aurelian",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Diocletian",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Constantine the Great",
+          "aliases": [
+            "Constantine",
+            "Constantine I"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Julian the Apostate",
+          "aliases": [
+            "Julian"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Theodosius I",
+          "aliases": [
+            "Theodosius",
+            "Theodosius the Great"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Romulus Augustulus",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Justinian I",
+          "aliases": [
+            "Justinian",
+            "Justinian the Great"
+          ],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a dynasty that ruled all or part of China",
+      "answers": [
+        {
+          "text": "Xia",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Shang",
+          "aliases": [
+            "Yin"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Zhou",
+          "aliases": [
+            "Chou",
+            "Western Zhou",
+            "Eastern Zhou"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Qin",
+          "aliases": [
+            "Ch'in"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Han",
+          "aliases": [
+            "Western Han",
+            "Eastern Han"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Xin",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Cao Wei",
+          "aliases": [
+            "Wei"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Shu Han",
+          "aliases": [
+            "Shu"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Eastern Wu",
+          "aliases": [
+            "Wu"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Jin",
+          "aliases": [
+            "Western Jin",
+            "Eastern Jin"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Northern Wei",
+          "aliases": [
+            "Tuoba Wei"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Chen",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Sui",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Tang",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Liao",
+          "aliases": [
+            "Khitan"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Song",
+          "aliases": [
+            "Sung",
+            "Northern Song",
+            "Southern Song"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Western Xia",
+          "aliases": [
+            "Xi Xia",
+            "Tangut"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Yuan",
+          "aliases": [
+            "Mongol dynasty"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Ming",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Qing",
+          "aliases": [
+            "Ch'ing",
+            "Manchu dynasty",
+            "Manchu"
+          ],
+          "commonness": 5
+        }
+      ]
+    },
+    {
+      "prompt": "Name a pre-Columbian civilization or culture of the Americas",
+      "answers": [
+        {
+          "text": "Aztec",
+          "aliases": [
+            "Aztecs",
+            "Mexica",
+            "Aztec Empire"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Maya",
+          "aliases": [
+            "Mayans",
+            "Mayan"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Inca",
+          "aliases": [
+            "Incas",
+            "Inca Empire",
+            "Tawantinsuyu"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Olmec",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Toltec",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Zapotec",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Mixtec",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Teotihuacan",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Totonac",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Huastec",
+          "aliases": [
+            "Huastecs",
+            "Teenek"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Purépecha",
+          "aliases": [
+            "Tarascan",
+            "Tarascans"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Moche",
+          "aliases": [
+            "Mochica"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Nazca",
+          "aliases": [
+            "Nasca"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Paracas",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Chavín",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Wari",
+          "aliases": [
+            "Huari"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Tiwanaku",
+          "aliases": [
+            "Tiahuanaco"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Chimú",
+          "aliases": [
+            "Chimor"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Norte Chico",
+          "aliases": [
+            "Caral",
+            "Caral-Supe"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Muisca",
+          "aliases": [
+            "Chibcha"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Taíno",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Mapuche",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Mississippian",
+          "aliases": [
+            "Mississippian culture",
+            "Cahokia"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Ancestral Puebloans",
+          "aliases": [
+            "Anasazi",
+            "Ancestral Pueblo"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Hohokam",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Mogollon",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hopewell",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Adena",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name an empire or dynasty that ruled a large part of the Indian subcontinent",
+      "answers": [
+        {
+          "text": "Maurya",
+          "aliases": [
+            "Mauryan Empire",
+            "Mauryan"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Gupta",
+          "aliases": [
+            "Gupta Empire"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Mughal",
+          "aliases": [
+            "Mughal Empire",
+            "Mogul",
+            "Moghul"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "British Raj",
+          "aliases": [
+            "Raj",
+            "British India",
+            "British Empire",
+            "East India Company",
+            "Company rule"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Delhi Sultanate",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Maratha",
+          "aliases": [
+            "Maratha Empire",
+            "Maratha Confederacy",
+            "Marathas"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Magadha",
+          "aliases": [
+            "Kingdom of Magadha"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Nanda",
+          "aliases": [
+            "Nanda Empire"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Shunga",
+          "aliases": [
+            "Sunga"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Satavahana",
+          "aliases": [
+            "Andhra"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Kushan",
+          "aliases": [
+            "Kushan Empire"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Vardhana",
+          "aliases": [
+            "Pushyabhuti",
+            "Harsha's empire"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Chalukya",
+          "aliases": [
+            "Chalukyas"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Pallava",
+          "aliases": [
+            "Pallavas"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Rashtrakuta",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Pala",
+          "aliases": [
+            "Pala Empire"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Gurjara-Pratihara",
+          "aliases": [
+            "Pratihara"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Chola",
+          "aliases": [
+            "Chola dynasty",
+            "Cholas"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Khalji",
+          "aliases": [
+            "Khilji"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Tughlaq",
+          "aliases": [
+            "Tughluq"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Lodi",
+          "aliases": [
+            "Lodhi"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Vijayanagara",
+          "aliases": [
+            "Vijayanagar"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Suri",
+          "aliases": [
+            "Sur Empire"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Sikh Empire",
+          "aliases": [
+            "Sikh Khalsa Raj"
+          ],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a paramount leader of the Soviet Union",
+      "answers": [
+        {
+          "text": "Vladimir Lenin",
+          "aliases": [
+            "Lenin"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Joseph Stalin",
+          "aliases": [
+            "Stalin"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Georgy Malenkov",
+          "aliases": [
+            "Malenkov"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Nikita Khrushchev",
+          "aliases": [
+            "Khrushchev"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Leonid Brezhnev",
+          "aliases": [
+            "Brezhnev"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Yuri Andropov",
+          "aliases": [
+            "Andropov"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Konstantin Chernenko",
+          "aliases": [
+            "Chernenko"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Mikhail Gorbachev",
+          "aliases": [
+            "Gorbachev"
+          ],
+          "commonness": 5
+        }
+      ]
+    },
+    {
+      "prompt": "Name an ancient Egyptian pharaoh",
+      "answers": [
+        {
+          "text": "Narmer",
+          "aliases": [
+            "Menes"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Djoser",
+          "aliases": [
+            "Zoser"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Sneferu",
+          "aliases": [
+            "Snefru"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Khufu",
+          "aliases": [
+            "Cheops"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Khafre",
+          "aliases": [
+            "Chephren",
+            "Khafra"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Menkaure",
+          "aliases": [
+            "Mycerinus"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Pepi II",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Mentuhotep II",
+          "aliases": [
+            "Mentuhotep"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Sobekneferu",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Ahmose I",
+          "aliases": [
+            "Ahmose"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Hatshepsut",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Thutmose III",
+          "aliases": [
+            "Thutmose",
+            "Tuthmosis III",
+            "Tuthmosis"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Amenhotep III",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Akhenaten",
+          "aliases": [
+            "Amenhotep IV",
+            "Ikhnaton"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Tutankhamun",
+          "aliases": [
+            "King Tut",
+            "Tutankhamen",
+            "Tut"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Horemheb",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Seti I",
+          "aliases": [
+            "Seti",
+            "Sety I"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Ramesses II",
+          "aliases": [
+            "Ramses II",
+            "Ramses",
+            "Ramesses",
+            "Ramesses the Great",
+            "Ozymandias"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Merneptah",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Ramesses III",
+          "aliases": [
+            "Ramses III"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Taharqa",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Psamtik I",
+          "aliases": [
+            "Psamtik",
+            "Psammetichus"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Nectanebo II",
+          "aliases": [
+            "Nectanebo"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Ptolemy I Soter",
+          "aliases": [
+            "Ptolemy I",
+            "Ptolemy Soter",
+            "Ptolemy"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Cleopatra VII",
+          "aliases": [
+            "Cleopatra"
+          ],
+          "commonness": 5
+        }
+      ]
+    },
+    {
+      "prompt": "Name a European country that held colonies in Africa",
+      "answers": [
+        {
+          "text": "United Kingdom",
+          "aliases": [
+            "Britain",
+            "Great Britain",
+            "England",
+            "UK",
+            "British Empire"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "France",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Portugal",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Belgium",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Germany",
+          "aliases": [
+            "German Empire"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Italy",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Spain",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Netherlands",
+          "aliases": [
+            "Holland",
+            "Dutch Republic"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Denmark",
+          "aliases": [
+            "Denmark-Norway"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Sweden",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Brandenburg-Prussia",
+          "aliases": [
+            "Prussia",
+            "Brandenburg"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Courland",
+          "aliases": [
+            "Duchy of Courland"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a country that has been a one-party communist state",
+      "answers": [
+        {
+          "text": "Soviet Union",
+          "aliases": [
+            "USSR",
+            "Union of Soviet Socialist Republics",
+            "Soviet Russia",
+            "Russia"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "China",
+          "aliases": [
+            "People's Republic of China",
+            "PRC"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Cuba",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "North Korea",
+          "aliases": [
+            "DPRK",
+            "Democratic People's Republic of Korea"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Vietnam",
+          "aliases": [
+            "North Vietnam",
+            "Democratic Republic of Vietnam",
+            "Socialist Republic of Vietnam"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Laos",
+          "aliases": [
+            "Lao People's Democratic Republic",
+            "Lao PDR"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Cambodia",
+          "aliases": [
+            "Kampuchea",
+            "Democratic Kampuchea",
+            "People's Republic of Kampuchea"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Mongolia",
+          "aliases": [
+            "Mongolian People's Republic"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "East Germany",
+          "aliases": [
+            "GDR",
+            "DDR",
+            "German Democratic Republic"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Poland",
+          "aliases": [
+            "Polish People's Republic"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Czechoslovakia",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Hungary",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Romania",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Bulgaria",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Albania",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Yugoslavia",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Afghanistan",
+          "aliases": [
+            "Democratic Republic of Afghanistan"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "South Yemen",
+          "aliases": [
+            "People's Democratic Republic of Yemen",
+            "PDRY"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Ethiopia",
+          "aliases": [
+            "People's Democratic Republic of Ethiopia"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Somalia",
+          "aliases": [
+            "Somali Democratic Republic"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Angola",
+          "aliases": [
+            "People's Republic of Angola"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Mozambique",
+          "aliases": [
+            "People's Republic of Mozambique"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Benin",
+          "aliases": [
+            "People's Republic of Benin"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Republic of the Congo",
+          "aliases": [
+            "Congo-Brazzaville",
+            "People's Republic of the Congo",
+            "Congo"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name an empire or kingdom of precolonial Africa",
+      "answers": [
+        {
+          "text": "Ancient Egypt",
+          "aliases": [
+            "Egypt",
+            "Egyptian Empire"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Carthage",
+          "aliases": [
+            "Carthaginian Empire"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Kush",
+          "aliases": [
+            "Kingdom of Kush",
+            "Nubia",
+            "Kushite Kingdom",
+            "Meroë"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Aksum",
+          "aliases": [
+            "Axum",
+            "Aksumite Empire",
+            "Kingdom of Aksum"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Ethiopian Empire",
+          "aliases": [
+            "Ethiopia",
+            "Abyssinia"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Ghana Empire",
+          "aliases": [
+            "Ghana",
+            "Wagadu"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Mali Empire",
+          "aliases": [
+            "Mali"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Songhai Empire",
+          "aliases": [
+            "Songhai",
+            "Songhay"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Kanem-Bornu",
+          "aliases": [
+            "Kanem",
+            "Bornu",
+            "Kanem Empire",
+            "Bornu Empire"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Great Zimbabwe",
+          "aliases": [
+            "Kingdom of Zimbabwe"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Mapungubwe",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Mutapa",
+          "aliases": [
+            "Monomotapa",
+            "Kingdom of Mutapa"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Kingdom of Kongo",
+          "aliases": [
+            "Kongo"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Kingdom of Benin",
+          "aliases": [
+            "Benin",
+            "Benin Empire",
+            "Edo"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Oyo Empire",
+          "aliases": [
+            "Oyo"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Dahomey",
+          "aliases": [
+            "Kingdom of Dahomey"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Ashanti Empire",
+          "aliases": [
+            "Ashanti",
+            "Asante",
+            "Asante Empire"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Zulu Kingdom",
+          "aliases": [
+            "Zulu",
+            "Zulu Empire"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Sokoto Caliphate",
+          "aliases": [
+            "Sokoto"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Buganda",
+          "aliases": [
+            "Kingdom of Buganda"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Kingdom of Rwanda",
+          "aliases": [
+            "Rwanda"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Luba Empire",
+          "aliases": [
+            "Luba"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Lunda Empire",
+          "aliases": [
+            "Lunda"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Jolof Empire",
+          "aliases": [
+            "Wolof Empire",
+            "Jolof"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Mossi Kingdoms",
+          "aliases": [
+            "Mossi"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Kilwa Sultanate",
+          "aliases": [
+            "Kilwa"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Ajuran Sultanate",
+          "aliases": [
+            "Ajuran"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Almoravid Empire",
+          "aliases": [
+            "Almoravids",
+            "Almoravid"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Toucouleur Empire",
+          "aliases": [
+            "Tukulor Empire"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Wassoulou Empire",
+          "aliases": [
+            "Wassoulou",
+            "Samori's empire"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a royal or imperial dynasty (house) of Europe",
+      "answers": [
+        {
+          "text": "Habsburg",
+          "aliases": [
+            "Hapsburg",
+            "Habsburg-Lorraine"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Bourbon",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Tudor",
+          "aliases": [
+            "Tudors"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Stuart",
+          "aliases": [
+            "Stewart",
+            "Stuarts"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Windsor",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Romanov",
+          "aliases": [
+            "Romanovs"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Hohenzollern",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Plantagenet",
+          "aliases": [
+            "Angevin",
+            "Plantagenets"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Valois",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Capetian",
+          "aliases": [
+            "Capet",
+            "Capetians"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Carolingian",
+          "aliases": [
+            "Carolingians"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Merovingian",
+          "aliases": [
+            "Merovingians"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Hanover",
+          "aliases": [
+            "Hanoverian"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "York",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Lancaster",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Bonaparte",
+          "aliases": [
+            "Napoleonic"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Savoy",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Wittelsbach",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Hohenstaufen",
+          "aliases": [
+            "Staufer"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Oldenburg",
+          "aliases": [
+            "Glücksburg"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Vasa",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Jagiellonian",
+          "aliases": [
+            "Jagiellon"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Rurikid",
+          "aliases": [
+            "Rurik",
+            "Rurikids"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Bernadotte",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Braganza",
+          "aliases": [
+            "Bragança"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Orange-Nassau",
+          "aliases": [
+            "Orange",
+            "Nassau"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Saxe-Coburg and Gotha",
+          "aliases": [
+            "Saxe-Coburg",
+            "Saxe-Coburg-Gotha"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Trastámara",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Piast",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Árpád",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a founding member of NATO (1949)",
+      "answers": [
+        {
+          "text": "United States",
+          "aliases": [
+            "USA",
+            "US",
+            "America",
+            "United States of America"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "United Kingdom",
+          "aliases": [
+            "UK",
+            "Britain",
+            "Great Britain",
+            "England"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "France",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Canada",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Belgium",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Netherlands",
+          "aliases": [
+            "Holland"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Luxembourg",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Denmark",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Norway",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Iceland",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Italy",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Portugal",
+          "aliases": [],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a European explorer of the Age of Discovery (15th-17th centuries)",
+      "answers": [
+        {
+          "text": "Christopher Columbus",
+          "aliases": [
+            "Columbus",
+            "Cristoforo Colombo",
+            "Cristóbal Colón"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Ferdinand Magellan",
+          "aliases": [
+            "Magellan",
+            "Fernão de Magalhães"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Vasco da Gama",
+          "aliases": [
+            "da Gama"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Bartolomeu Dias",
+          "aliases": [
+            "Bartholomew Diaz",
+            "Bartolomeu Diaz",
+            "Dias",
+            "Diaz"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Amerigo Vespucci",
+          "aliases": [
+            "Vespucci"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "John Cabot",
+          "aliases": [
+            "Giovanni Caboto",
+            "Cabot"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Jacques Cartier",
+          "aliases": [
+            "Cartier"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Henry Hudson",
+          "aliases": [
+            "Hudson"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Francis Drake",
+          "aliases": [
+            "Sir Francis Drake",
+            "Drake"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Walter Raleigh",
+          "aliases": [
+            "Sir Walter Raleigh",
+            "Raleigh",
+            "Walter Ralegh"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Hernán Cortés",
+          "aliases": [
+            "Cortés",
+            "Hernando Cortez",
+            "Cortez"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Francisco Pizarro",
+          "aliases": [
+            "Pizarro"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Juan Ponce de León",
+          "aliases": [
+            "Ponce de León"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Hernando de Soto",
+          "aliases": [
+            "de Soto"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Vasco Núñez de Balboa",
+          "aliases": [
+            "Balboa"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Samuel de Champlain",
+          "aliases": [
+            "Champlain"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Francisco Vázquez de Coronado",
+          "aliases": [
+            "Coronado"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Abel Tasman",
+          "aliases": [
+            "Tasman"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Pedro Álvares Cabral",
+          "aliases": [
+            "Cabral"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Giovanni da Verrazzano",
+          "aliases": [
+            "Verrazzano",
+            "Verrazano"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Juan Sebastián Elcano",
+          "aliases": [
+            "Elcano",
+            "Juan Sebastián del Cano"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Martin Frobisher",
+          "aliases": [
+            "Frobisher"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Willem Barentsz",
+          "aliases": [
+            "Barentsz",
+            "Willem Barents"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Francisco de Orellana",
+          "aliases": [
+            "Orellana"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "René-Robert Cavelier de La Salle",
+          "aliases": [
+            "La Salle"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Jacques Marquette",
+          "aliases": [
+            "Marquette",
+            "Father Marquette"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Diogo Cão",
+          "aliases": [
+            "Diogo Cam"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Willem Janszoon",
+          "aliases": [
+            "Janszoon"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Álvar Núñez Cabeza de Vaca",
+          "aliases": [
+            "Cabeza de Vaca"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a period of Japanese history",
+      "answers": [
+        {
+          "text": "Japanese Paleolithic",
+          "aliases": [
+            "Paleolithic",
+            "Palaeolithic"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Jōmon",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Yayoi",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Kofun",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Asuka",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Nara",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Heian",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Kamakura",
+          "aliases": [
+            "Kamakura shogunate"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Kenmu Restoration",
+          "aliases": [
+            "Kenmu"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Nanboku-chō",
+          "aliases": [
+            "Northern and Southern Courts"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Muromachi",
+          "aliases": [
+            "Ashikaga",
+            "Ashikaga shogunate"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Sengoku",
+          "aliases": [
+            "Warring States",
+            "Sengoku jidai"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Azuchi-Momoyama",
+          "aliases": [
+            "Momoyama",
+            "Azuchi"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Edo",
+          "aliases": [
+            "Tokugawa",
+            "Tokugawa shogunate"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Bakumatsu",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Meiji",
+          "aliases": [
+            "Meiji Restoration"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Taishō",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Shōwa",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Heisei",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Reiwa",
+          "aliases": [],
+          "commonness": 3
+        }
+      ]
+    },
+    {
+      "prompt": "Name an ancient civilization, kingdom or empire of the Near East (Mesopotamia, Anatolia, the Levant or Iran) before Alexander the Great",
+      "answers": [
+        {
+          "text": "Sumer",
+          "aliases": [
+            "Sumerians",
+            "Sumerian"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Akkad",
+          "aliases": [
+            "Akkadian Empire",
+            "Akkadians"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Ur III",
+          "aliases": [
+            "Third Dynasty of Ur",
+            "Neo-Sumerian Empire",
+            "Ur"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Babylonia",
+          "aliases": [
+            "Babylon",
+            "Babylonians",
+            "Neo-Babylonian Empire",
+            "Chaldea",
+            "Chaldeans"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Assyria",
+          "aliases": [
+            "Assyrians",
+            "Assyrian Empire",
+            "Neo-Assyrian Empire"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Hittites",
+          "aliases": [
+            "Hittite Empire",
+            "Hatti"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Achaemenid Empire",
+          "aliases": [
+            "Persia",
+            "Persian Empire",
+            "Achaemenids",
+            "Achaemenid Persia"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Medes",
+          "aliases": [
+            "Media",
+            "Median Empire"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Elam",
+          "aliases": [
+            "Elamites"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Mitanni",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Hurrians",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Kassites",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Amorites",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Gutians",
+          "aliases": [
+            "Guti"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Ebla",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Mari",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Ugarit",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Phoenicia",
+          "aliases": [
+            "Phoenicians"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Canaan",
+          "aliases": [
+            "Canaanites"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Kingdom of Israel",
+          "aliases": [
+            "Israel",
+            "Israelites"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Kingdom of Judah",
+          "aliases": [
+            "Judah"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Philistines",
+          "aliases": [
+            "Philistia"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Aramaeans",
+          "aliases": [
+            "Arameans",
+            "Aram"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Urartu",
+          "aliases": [
+            "Kingdom of Van"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Lydia",
+          "aliases": [
+            "Lydians"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Phrygia",
+          "aliases": [
+            "Phrygians"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name an ancient Greek city-state (polis)",
+      "answers": [
+        {
+          "text": "Athens",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Sparta",
+          "aliases": [
+            "Lacedaemon"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Corinth",
+          "aliases": [
+            "Korinthos"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Thebes",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Argos",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Syracuse",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Miletus",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Megara",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Delphi",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Ephesus",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Rhodes",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Samos",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Aegina",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Byzantium",
+          "aliases": [
+            "Byzantion"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Mycenae",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Chalcis",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Eretria",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Mytilene",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Plataea",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Elis",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Sicyon",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Massalia",
+          "aliases": [
+            "Massilia"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Halicarnassus",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Chios",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Olynthus",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Tegea",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Mantinea",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Corcyra",
+          "aliases": [
+            "Kerkyra"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Phocaea",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Abdera",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a caliphate or Muslim-ruled dynasty or empire",
+      "answers": [
+        {
+          "text": "Rashidun",
+          "aliases": [
+            "Rashidun Caliphate"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Umayyad",
+          "aliases": [
+            "Umayyads",
+            "Umayyad Caliphate",
+            "Caliphate of Córdoba"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Abbasid",
+          "aliases": [
+            "Abbasids",
+            "Abbasid Caliphate"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Fatimid",
+          "aliases": [
+            "Fatimids"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Ayyubid",
+          "aliases": [
+            "Ayyubids"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Mamluk",
+          "aliases": [
+            "Mamluks",
+            "Mamluk Sultanate"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Seljuk",
+          "aliases": [
+            "Seljuks",
+            "Seljuq"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Sultanate of Rum",
+          "aliases": [
+            "Rum Sultanate",
+            "Seljuks of Rum"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Ottoman",
+          "aliases": [
+            "Ottomans",
+            "Ottoman Empire"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Safavid",
+          "aliases": [
+            "Safavids"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Mughal",
+          "aliases": [
+            "Mughals",
+            "Mughal Empire",
+            "Mogul"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Almoravid",
+          "aliases": [
+            "Almoravids"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Almohad",
+          "aliases": [
+            "Almohads"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Ghaznavid",
+          "aliases": [
+            "Ghaznavids"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Samanid",
+          "aliases": [
+            "Samanids"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Buyid",
+          "aliases": [
+            "Buyids",
+            "Buwayhid"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Timurid",
+          "aliases": [
+            "Timurids"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Aghlabid",
+          "aliases": [
+            "Aghlabids"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Idrisid",
+          "aliases": [
+            "Idrisids"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Tulunid",
+          "aliases": [
+            "Tulunids"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Delhi Sultanate",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Qajar",
+          "aliases": [
+            "Qajars"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Ilkhanate",
+          "aliases": [
+            "Ilkhanid"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Khwarazmian Empire",
+          "aliases": [
+            "Khwarazmian",
+            "Khwarezmid"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Marinid",
+          "aliases": [
+            "Marinids"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Nasrid",
+          "aliases": [
+            "Emirate of Granada"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Sokoto Caliphate",
+          "aliases": [
+            "Sokoto"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a present-day country or territory in the Americas that was once a Spanish colony",
+      "answers": [
+        {
+          "text": "Mexico",
+          "aliases": [
+            "New Spain"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Cuba",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Argentina",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Peru",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Chile",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Colombia",
+          "aliases": [
+            "New Granada"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Venezuela",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Bolivia",
+          "aliases": [
+            "Upper Peru"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Ecuador",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Paraguay",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Uruguay",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Guatemala",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Honduras",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "El Salvador",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Nicaragua",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Costa Rica",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Panama",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Dominican Republic",
+          "aliases": [
+            "Santo Domingo"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Puerto Rico",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Jamaica",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Trinidad and Tobago",
+          "aliases": [
+            "Trinidad"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Haiti",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a country or state that fought on the Axis side in World War II (including co-belligerents and puppet states)",
+      "answers": [
+        {
+          "text": "Germany",
+          "aliases": [
+            "Nazi Germany",
+            "Third Reich"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Italy",
+          "aliases": [
+            "Fascist Italy",
+            "Kingdom of Italy",
+            "Italian Social Republic",
+            "Salò Republic"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Japan",
+          "aliases": [
+            "Empire of Japan"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Hungary",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Romania",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Bulgaria",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Slovakia",
+          "aliases": [
+            "Slovak Republic",
+            "Slovak State"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Croatia",
+          "aliases": [
+            "Independent State of Croatia",
+            "NDH"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Finland",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Thailand",
+          "aliases": [
+            "Siam"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Vichy France",
+          "aliases": [
+            "Vichy"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Albania",
+          "aliases": [
+            "Italian Albania"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Manchukuo",
+          "aliases": [
+            "Manchuria"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Mengjiang",
+          "aliases": [
+            "Mengkukuo"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Wang Jingwei regime",
+          "aliases": [
+            "Reorganized National Government of China",
+            "Nanjing regime"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "State of Burma",
+          "aliases": [
+            "Burma",
+            "Myanmar"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Second Philippine Republic",
+          "aliases": [
+            "Philippines"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a khan or ruler of the Mongol Empire or one of its successor khanates",
+      "answers": [
+        {
+          "text": "Genghis Khan",
+          "aliases": [
+            "Chinggis Khan",
+            "Genghis",
+            "Temujin"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Kublai Khan",
+          "aliases": [
+            "Kublai",
+            "Khubilai Khan",
+            "Qubilai"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Ögedei Khan",
+          "aliases": [
+            "Ögedei",
+            "Ögödei",
+            "Ugedei"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Güyük Khan",
+          "aliases": [
+            "Güyük"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Möngke Khan",
+          "aliases": [
+            "Möngke",
+            "Mangu"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Tolui",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Jochi",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Chagatai Khan",
+          "aliases": [
+            "Chagatai",
+            "Chaghatai"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Batu Khan",
+          "aliases": [
+            "Batu"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Berke Khan",
+          "aliases": [
+            "Berke"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Hulagu Khan",
+          "aliases": [
+            "Hulagu",
+            "Hülegü"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Abaqa Khan",
+          "aliases": [
+            "Abaqa"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Arghun",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Ghazan Khan",
+          "aliases": [
+            "Ghazan"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Kaidu",
+          "aliases": [
+            "Qaidu"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Özbeg Khan",
+          "aliases": [
+            "Özbeg",
+            "Uzbeg Khan",
+            "Uzbek Khan"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Tokhtamysh",
+          "aliases": [
+            "Toqtamish"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Toghon Temür",
+          "aliases": [
+            "Ukhaantu Khan"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Dayan Khan",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Altan Khan",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Ligdan Khan",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a historical kingdom, empire or dynasty of Southeast Asia",
+      "answers": [
+        {
+          "text": "Khmer Empire",
+          "aliases": [
+            "Khmer",
+            "Angkor",
+            "Angkorian Empire"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Funan",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Champa",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Srivijaya",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Sailendra",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Majapahit",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Singhasari",
+          "aliases": [
+            "Singosari"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Kediri",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Mataram",
+          "aliases": [
+            "Mataram Sultanate"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Dvaravati",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Sukhothai",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Ayutthaya",
+          "aliases": [
+            "Ayutthaya Kingdom",
+            "Siam"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Rattanakosin",
+          "aliases": [
+            "Chakri dynasty",
+            "Chakri"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Lanna",
+          "aliases": [
+            "Lanna Kingdom"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Lan Xang",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Pyu",
+          "aliases": [
+            "Pyu city-states"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Pagan",
+          "aliases": [
+            "Bagan",
+            "Pagan Kingdom"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Toungoo",
+          "aliases": [
+            "Taungoo",
+            "Toungoo dynasty"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Konbaung",
+          "aliases": [
+            "Konbaung dynasty",
+            "Alaungpaya dynasty"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Văn Lang",
+          "aliases": [
+            "Hồng Bàng dynasty",
+            "Hồng Bàng"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Đại Việt",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Lý dynasty",
+          "aliases": [
+            "Lý"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Trần dynasty",
+          "aliases": [
+            "Trần"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Nguyễn dynasty",
+          "aliases": [
+            "Nguyễn"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Malacca Sultanate",
+          "aliases": [
+            "Malacca",
+            "Melaka",
+            "Melaka Sultanate"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Johor Sultanate",
+          "aliases": [
+            "Johor"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Aceh Sultanate",
+          "aliases": [
+            "Aceh"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Bruneian Empire",
+          "aliases": [
+            "Brunei Sultanate",
+            "Brunei"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Sultanate of Sulu",
+          "aliases": [
+            "Sulu"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Ternate",
+          "aliases": [
+            "Sultanate of Ternate"
+          ],
+          "commonness": 1
+        }
+      ]
+    }
+  ]
+}

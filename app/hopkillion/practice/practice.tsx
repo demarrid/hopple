@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
 
-import { Button, LoadingBar, Select, noAutofill } from "@/components/ui";
+import { Button, LoadingBar, Select, noAutofill, type Option } from "@/components/ui";
 import { api } from "@/lib/client";
 import { sfx } from "@/lib/sfx";
 
@@ -18,7 +18,7 @@ type Reveal = {
 
 const SECONDS = 25;
 
-export function Practice({ courses, initialCourse }: { courses: { id: string; name: string; code: string }[]; initialCourse: string }) {
+export function Practice({ options, initialCourse }: { options: Option<string>[]; initialCourse: string }) {
     const [course, setCourse] = useState(initialCourse);
     const [question, setQuestion] = useState<Question | null>(null);
     const [answer, setAnswer] = useState("");
@@ -114,7 +114,7 @@ export function Practice({ courses, initialCourse }: { courses: { id: string; na
                     value={course}
                     onChange={setCourse}
                     width={360}
-                    options={[{ value: "", label: "All courses" }, ...courses.map((c) => ({ value: c.id, label: c.name, hint: c.code || undefined }))]}
+                    options={options}
                 />
                 <span className="depth">
                     {total.count} answered · {total.points.toLocaleString()} pts

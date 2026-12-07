@@ -1,0 +1,1955 @@
+{
+  "course": {
+    "id": "geography",
+    "code": "",
+    "name": "Geography",
+    "year": "",
+    "department": "Geography"
+  },
+  "questions": [
+    {
+      "prompt": "Name a country (or territory) that borders Brazil",
+      "answers": [
+        {
+          "text": "Argentina",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Bolivia",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Colombia",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Paraguay",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Peru",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Uruguay",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Venezuela",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Guyana",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Suriname",
+          "aliases": [
+            "Surinam"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "French Guiana (France)",
+          "aliases": [
+            "French Guiana",
+            "France"
+          ],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a country that borders China by land",
+      "answers": [
+        {
+          "text": "Russia",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "India",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Mongolia",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "North Korea",
+          "aliases": [
+            "DPRK"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Vietnam",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Pakistan",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Nepal",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Bhutan",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Kazakhstan",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Laos",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Myanmar",
+          "aliases": [
+            "Burma"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Afghanistan",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Kyrgyzstan",
+          "aliases": [
+            "Kyrgyz Republic",
+            "Kirghizia"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Tajikistan",
+          "aliases": [],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a landlocked country in Africa",
+      "answers": [
+        {
+          "text": "Ethiopia",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Uganda",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Rwanda",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Mali",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Zambia",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Zimbabwe",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Botswana",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Chad",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Niger",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Burundi",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "South Sudan",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Central African Republic",
+          "aliases": [
+            "CAR"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Malawi",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Lesotho",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Eswatini",
+          "aliases": [
+            "Swaziland"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Burkina Faso",
+          "aliases": [
+            "Upper Volta"
+          ],
+          "commonness": 3
+        }
+      ]
+    },
+    {
+      "prompt": "Name a country the Danube flows through or along",
+      "answers": [
+        {
+          "text": "Austria",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Hungary",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Germany",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Romania",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Slovakia",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Serbia",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Bulgaria",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Croatia",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Ukraine",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Moldova",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a country in the Nile River basin",
+      "answers": [
+        {
+          "text": "Egypt",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Sudan",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Ethiopia",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Uganda",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "South Sudan",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Kenya",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Tanzania",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Rwanda",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Burundi",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Eritrea",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Democratic Republic of the Congo",
+          "aliases": [
+            "DRC",
+            "DR Congo",
+            "Congo-Kinshasa",
+            "Zaire",
+            "Democratic Republic of Congo",
+            "Congo"
+          ],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a mountain over 8,000 metres tall (an \"eight-thousander\")",
+      "answers": [
+        {
+          "text": "Mount Everest",
+          "aliases": [
+            "Everest",
+            "Sagarmatha",
+            "Chomolungma",
+            "Qomolangma"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "K2",
+          "aliases": [
+            "Mount Godwin-Austen",
+            "Chhogori"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Kangchenjunga",
+          "aliases": [
+            "Kanchenjunga",
+            "Kangchendzonga"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Nanga Parbat",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Annapurna",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Lhotse",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Makalu",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Cho Oyu",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Dhaulagiri",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Manaslu",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Gasherbrum I",
+          "aliases": [
+            "Hidden Peak",
+            "Gasherbrum"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Gasherbrum II",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Broad Peak",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Shishapangma",
+          "aliases": [
+            "Xixabangma"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name one of the Seven Summits (the highest mountain on each continent, under any common definition)",
+      "answers": [
+        {
+          "text": "Mount Everest",
+          "aliases": [
+            "Everest",
+            "Sagarmatha",
+            "Chomolungma"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Mount Kilimanjaro",
+          "aliases": [
+            "Kilimanjaro",
+            "Kibo"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Denali",
+          "aliases": [
+            "Mount McKinley",
+            "McKinley"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Aconcagua",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Mount Elbrus",
+          "aliases": [
+            "Elbrus"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Mont Blanc",
+          "aliases": [
+            "Monte Bianco"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Vinson Massif",
+          "aliases": [
+            "Mount Vinson",
+            "Vinson"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Mount Kosciuszko",
+          "aliases": [
+            "Kosciuszko",
+            "Kosciusko"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Puncak Jaya",
+          "aliases": [
+            "Carstensz Pyramid",
+            "Carstensz",
+            "Mount Carstensz"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a country with a coastline on the Mediterranean Sea",
+      "answers": [
+        {
+          "text": "Spain",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "France",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Italy",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Greece",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Turkey",
+          "aliases": [
+            "Türkiye"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Egypt",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Croatia",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Israel",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Lebanon",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Syria",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Cyprus",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Malta",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Libya",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Tunisia",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Algeria",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Morocco",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Monaco",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Albania",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Montenegro",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Slovenia",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Bosnia and Herzegovina",
+          "aliases": [
+            "Bosnia"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Palestine",
+          "aliases": [
+            "State of Palestine",
+            "Gaza",
+            "Gaza Strip"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "United Kingdom (Gibraltar)",
+          "aliases": [
+            "Gibraltar",
+            "United Kingdom",
+            "UK",
+            "Britain"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a Canadian province or territory",
+      "answers": [
+        {
+          "text": "Ontario",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Quebec",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "British Columbia",
+          "aliases": [
+            "BC"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Alberta",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Manitoba",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Saskatchewan",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Nova Scotia",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "New Brunswick",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Newfoundland and Labrador",
+          "aliases": [
+            "Newfoundland",
+            "Labrador"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Prince Edward Island",
+          "aliases": [
+            "PEI"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Yukon",
+          "aliases": [
+            "Yukon Territory"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Northwest Territories",
+          "aliases": [
+            "NWT"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Nunavut",
+          "aliases": [],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a sovereign country in Central America or the Caribbean",
+      "answers": [
+        {
+          "text": "Cuba",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Jamaica",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Guatemala",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Costa Rica",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Panama",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Haiti",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Dominican Republic",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Bahamas",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Honduras",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "El Salvador",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Nicaragua",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Barbados",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Trinidad and Tobago",
+          "aliases": [
+            "Trinidad"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Belize",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Grenada",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Dominica",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Saint Lucia",
+          "aliases": [
+            "St Lucia"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Antigua and Barbuda",
+          "aliases": [
+            "Antigua"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Saint Vincent and the Grenadines",
+          "aliases": [
+            "St Vincent and the Grenadines",
+            "Saint Vincent",
+            "St Vincent"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Saint Kitts and Nevis",
+          "aliases": [
+            "St Kitts and Nevis",
+            "Saint Kitts",
+            "St Kitts",
+            "Saint Christopher and Nevis"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a sovereign country in Oceania",
+      "answers": [
+        {
+          "text": "Australia",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "New Zealand",
+          "aliases": [
+            "NZ",
+            "Aotearoa"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Papua New Guinea",
+          "aliases": [
+            "PNG"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Fiji",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Samoa",
+          "aliases": [
+            "Western Samoa"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Tonga",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Solomon Islands",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Vanuatu",
+          "aliases": [
+            "New Hebrides"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Kiribati",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Tuvalu",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Nauru",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Palau",
+          "aliases": [
+            "Belau"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Marshall Islands",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Federated States of Micronesia",
+          "aliases": [
+            "Micronesia",
+            "FSM"
+          ],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a country or territory that the Sahara Desert extends into",
+      "answers": [
+        {
+          "text": "Egypt",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Algeria",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Libya",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Morocco",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Mali",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Niger",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Chad",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Mauritania",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Sudan",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Tunisia",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Western Sahara",
+          "aliases": [
+            "Sahrawi Republic",
+            "SADR"
+          ],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a country the equator passes through",
+      "answers": [
+        {
+          "text": "Ecuador",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Brazil",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Kenya",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Indonesia",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Colombia",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Gabon",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Uganda",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Somalia",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Democratic Republic of the Congo",
+          "aliases": [
+            "DRC",
+            "DR Congo",
+            "Congo-Kinshasa",
+            "Zaire",
+            "Democratic Republic of Congo"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Republic of the Congo",
+          "aliases": [
+            "Congo-Brazzaville",
+            "Congo Republic",
+            "Congo"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "São Tomé and Príncipe",
+          "aliases": [
+            "São Tomé"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Maldives",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Kiribati",
+          "aliases": [],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name a member state of the Arab League",
+      "answers": [
+        {
+          "text": "Saudi Arabia",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Egypt",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Iraq",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Syria",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Jordan",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Lebanon",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "United Arab Emirates",
+          "aliases": [
+            "UAE",
+            "Emirates"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Qatar",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Kuwait",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Yemen",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Bahrain",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Oman",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Palestine",
+          "aliases": [
+            "State of Palestine"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Libya",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Tunisia",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Algeria",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Morocco",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Sudan",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Mauritania",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Somalia",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Djibouti",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Comoros",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a country or territory where Spanish is an official language",
+      "answers": [
+        {
+          "text": "Spain",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Mexico",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Argentina",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Colombia",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Peru",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Chile",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Venezuela",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Cuba",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Ecuador",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Bolivia",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Guatemala",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Honduras",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "El Salvador",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Nicaragua",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Costa Rica",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Panama",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Dominican Republic",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Paraguay",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Uruguay",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Puerto Rico",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Equatorial Guinea",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a country in Southeast Asia",
+      "answers": [
+        {
+          "text": "Thailand",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Vietnam",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Indonesia",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Philippines",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Malaysia",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Singapore",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Cambodia",
+          "aliases": [
+            "Kampuchea"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Laos",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Myanmar",
+          "aliases": [
+            "Burma"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Brunei",
+          "aliases": [
+            "Brunei Darussalam"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "East Timor",
+          "aliases": [
+            "Timor-Leste",
+            "Timor"
+          ],
+          "commonness": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Name the capital city of a South American country",
+      "answers": [
+        {
+          "text": "Buenos Aires",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Brasília",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Lima",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Santiago",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Bogotá",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Caracas",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Quito",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Montevideo",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "La Paz",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Sucre",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Asunción",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Georgetown",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Paramaribo",
+          "aliases": [],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a landform created by glaciers",
+      "answers": [
+        {
+          "text": "Moraine",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Terminal moraine",
+          "aliases": [
+            "End moraine"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Lateral moraine",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Medial moraine",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Ground moraine",
+          "aliases": [
+            "Till plain"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "U-shaped valley",
+          "aliases": [
+            "Glacial trough",
+            "Glacial valley"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Fjord",
+          "aliases": [
+            "Fiord"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Drumlin",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Esker",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Kettle",
+          "aliases": [
+            "Kettle lake",
+            "Kettle hole"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Cirque",
+          "aliases": [
+            "Corrie",
+            "Cwm"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Arête",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Horn",
+          "aliases": [
+            "Pyramidal peak"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Glacial erratic",
+          "aliases": [
+            "Erratic"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Kame",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Hanging valley",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Tarn",
+          "aliases": [
+            "Cirque lake"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Outwash plain",
+          "aliases": [
+            "Sandur"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Roche moutonnée",
+          "aliases": [
+            "Sheepback"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Crag and tail",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Ribbon lake",
+          "aliases": [
+            "Finger lake",
+            "Trough lake"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Paternoster lakes",
+          "aliases": [
+            "Paternoster lake"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Truncated spur",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Glacial striations",
+          "aliases": [
+            "Striations",
+            "Glacial striae"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Kame terrace",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Col",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Proglacial lake",
+          "aliases": [
+            "Glacial lake"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a layer or boundary of Earth's atmosphere",
+      "answers": [
+        {
+          "text": "Troposphere",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Stratosphere",
+          "aliases": [],
+          "commonness": 5
+        },
+        {
+          "text": "Mesosphere",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Thermosphere",
+          "aliases": [],
+          "commonness": 4
+        },
+        {
+          "text": "Exosphere",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Ionosphere",
+          "aliases": [],
+          "commonness": 3
+        },
+        {
+          "text": "Ozone layer",
+          "aliases": [
+            "Ozonosphere"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Tropopause",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Kármán line",
+          "aliases": [],
+          "commonness": 2
+        },
+        {
+          "text": "Stratopause",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Mesopause",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Thermopause",
+          "aliases": [
+            "Exobase"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Homosphere",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Heterosphere",
+          "aliases": [],
+          "commonness": 1
+        },
+        {
+          "text": "Planetary boundary layer",
+          "aliases": [
+            "Atmospheric boundary layer",
+            "Boundary layer"
+          ],
+          "commonness": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Name a tectonic plate",
+      "answers": [
+        {
+          "text": "Pacific Plate",
+          "aliases": [
+            "Pacific"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "North American Plate",
+          "aliases": [
+            "North American"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "Eurasian Plate",
+          "aliases": [
+            "Eurasian"
+          ],
+          "commonness": 5
+        },
+        {
+          "text": "African Plate",
+          "aliases": [
+            "African",
+            "Nubian Plate",
+            "Nubian"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "South American Plate",
+          "aliases": [
+            "South American"
+          ],
+          "commonness": 4
+        },
+        {
+          "text": "Antarctic Plate",
+          "aliases": [
+            "Antarctic"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Indo-Australian Plate",
+          "aliases": [
+            "Indo-Australian"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Australian Plate",
+          "aliases": [
+            "Australian"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Indian Plate",
+          "aliases": [
+            "Indian"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Nazca Plate",
+          "aliases": [
+            "Nazca"
+          ],
+          "commonness": 3
+        },
+        {
+          "text": "Cocos Plate",
+          "aliases": [
+            "Cocos"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Caribbean Plate",
+          "aliases": [
+            "Caribbean"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Philippine Sea Plate",
+          "aliases": [
+            "Philippine Plate",
+            "Philippine"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Arabian Plate",
+          "aliases": [
+            "Arabian"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Juan de Fuca Plate",
+          "aliases": [
+            "Juan de Fuca"
+          ],
+          "commonness": 2
+        },
+        {
+          "text": "Scotia Plate",
+          "aliases": [
+            "Scotia"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Somali Plate",
+          "aliases": [
+            "Somali",
+            "Somalian Plate"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Anatolian Plate",
+          "aliases": [
+            "Anatolian",
+            "Turkish Plate"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Okhotsk Plate",
+          "aliases": [
+            "Okhotsk"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Amurian Plate",
+          "aliases": [
+            "Amur Plate",
+            "Amurian"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Sunda Plate",
+          "aliases": [
+            "Sunda"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Yangtze Plate",
+          "aliases": [
+            "South China Plate",
+            "Yangtze"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Burma Plate",
+          "aliases": [
+            "Burma"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Rivera Plate",
+          "aliases": [
+            "Rivera"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Caroline Plate",
+          "aliases": [
+            "Caroline"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Aegean Sea Plate",
+          "aliases": [
+            "Aegean Plate",
+            "Hellenic Plate",
+            "Aegean"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Iranian Plate",
+          "aliases": [
+            "Iranian",
+            "Persian Plate"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Gorda Plate",
+          "aliases": [
+            "Gorda"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Explorer Plate",
+          "aliases": [
+            "Explorer"
+          ],
+          "commonness": 1
+        },
+        {
+          "text": "Bismarck Plate",
+          "aliases": [
+            "Bismarck"
+          ],
+          "commonness": 1
+        }
+      ]
+    }
+  ]
+}
