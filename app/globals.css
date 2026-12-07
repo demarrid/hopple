@@ -99,7 +99,7 @@ strong { color: #fff; font-weight: 400; text-shadow: 0 0 8px rgba(77, 227, 255, 
 .account { display: flex; gap: 10px; align-items: center; font-size: 1.05rem; }
 .account .who { color: var(--ink); text-decoration: none; letter-spacing: 0.04em; }
 .account .mute { font-size: 1rem; padding: 4px 8px; }
-.game-card .pill { align-self: flex-start; }
+.game-card .pill { align-self: flex-start; margin-top: auto; } /* every card's tag sits on the same baseline, bottom left */
 @media (max-width: 640px) {
     .site-header .wrap { gap: 10px; }
     .nav { gap: 12px; }
@@ -268,6 +268,13 @@ details summary { cursor: pointer; color: var(--cyan); text-transform: uppercase
    page is the sky and you climb it. 1,000 m of altitude is one screen. */
 body:has(.sky) { background: none; }
 body:has(.sky) .site-header { background: rgba(5, 10, 20, 0.7); }
+/* A game screen, not a document: no footer, no scrollbar. Small screens can
+   still scroll if the panel is taller than they are, just without the bar. */
+body:has(.sky) .footer { display: none; }
+body:has(.sky) main { padding: 18px 0 20px; }
+html:has(.sky) { scrollbar-width: none; }
+html:has(.sky)::-webkit-scrollbar { display: none; }
+body:has(.sky) .climb-hud { margin-bottom: 14px; }
 .sky {
     --m: 0.1vh;              /* one metre of altitude */
     --ground: 24vh;          /* where the jay stands at 0 m */
@@ -399,21 +406,79 @@ body:has(.sky) .site-header { background: rgba(5, 10, 20, 0.7); }
 .guess-row .bar.cold { box-shadow: inset -3px 0 0 var(--pink); }
 
 /* Wormparty */
-.worm-stage { position: relative; min-height: 420px; display: grid; place-items: center; }
+/* The room is a game screen (app/wormparty/[code]/room.tsx): it fills the
+   window, the stage takes what's left, and only the feed scrolls. */
+.wrap.wide { width: min(1360px, 100% - 32px); }
+body:has(.wp-room) .footer { display: none; }
+body:has(.wp-room) main { padding: 16px 0; }
+html:has(.wp-room) { scrollbar-width: none; }
+html:has(.wp-room)::-webkit-scrollbar { display: none; }
+.wp-room { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 26px; height: calc(100dvh - 64px - 32px); min-height: 560px; }
+.wp-game {
+    position: relative; display: flex; flex-direction: column; min-height: 0; background-color: var(--deep); box-shadow: var(--frame);
+    background-image:
+        radial-gradient(ellipse at 50% 46%, rgba(77, 227, 255, 0.09), transparent 55%),
+        linear-gradient(rgba(255, 255, 255, 0.025) 2px, transparent 2px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.025) 2px, transparent 2px);
+    background-size: auto, 32px 32px, 32px 32px;
+}
+.wp-topbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; padding: 10px 16px; box-shadow: 0 2px 0 var(--edge); background: rgba(5, 10, 20, 0.35); }
+.wp-back { text-decoration: none; color: var(--muted); text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.95rem; }
+.wp-back:hover { color: var(--cyan); }
+.worm-stage { position: relative; flex: 1; min-height: 0; display: grid; place-items: center; }
 .seat-ring { position: absolute; inset: 0; }
-.seat { position: absolute; transform: translate(-50%, -50%); text-align: center; width: 130px; transition: transform 0.2s; }
-.seat .name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; letter-spacing: 0.04em; }
-.seat .typing { font-family: var(--mono); font-size: 1.05rem; min-height: 1.4em; color: var(--muted); word-break: break-all; }
-.seat.active .name { color: var(--cyan); text-shadow: 0 0 10px rgba(77, 227, 255, 0.6); }
+.seat { position: absolute; transform: translate(-50%, -50%); text-align: center; width: 190px; display: flex; flex-direction: column; align-items: center; gap: 2px; transition: transform 0.2s var(--ease), opacity 0.3s; }
+.seat .avatar {
+    width: 52px; height: 52px; margin-bottom: 4px; display: grid; place-items: center; background: var(--hue, var(--cyan)); color: var(--abyss);
+    font-family: var(--mono); font-size: 2.3rem; line-height: 1; padding-top: 4px; box-shadow: 0 0 0 2px var(--abyss), 0 0 0 4px var(--edge-2), 0 5px 0 4px #08101e;
+    transition: box-shadow 0.2s var(--ease);
+}
+.seat .name { max-width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; letter-spacing: 0.04em; }
+.seat .hearts { min-height: 1.2em; line-height: 1.2; }
+.seat .typing { max-width: 200px; min-height: 1.3em; font-family: var(--mono); font-size: 1.3rem; line-height: 1.2; color: #fff; text-transform: uppercase; letter-spacing: 0.06em; word-break: break-all; }
+.seat .typing.last { color: var(--muted); font-size: 1.05rem; }
+.seat .typing.error { color: var(--pink); }
+.seat .typing mark { background: none; color: var(--gold); text-shadow: 0 0 8px rgba(255, 211, 77, 0.6); }
+.seat .typing.last mark { color: #c9a94a; text-shadow: none; }
 .seat.active { transform: translate(-50%, -50%) scale(1.08); }
+.seat.active .avatar { box-shadow: 0 0 0 2px var(--abyss), 0 0 0 4px var(--cyan), 0 5px 0 4px #123048, 0 0 24px rgba(77, 227, 255, 0.55); }
+.seat.active .name { color: var(--cyan); text-shadow: 0 0 10px rgba(77, 227, 255, 0.6); }
 .seat.out { opacity: 0.35; }
+.seat.out .avatar { filter: grayscale(1); }
 .hearts { letter-spacing: 2px; color: var(--pink); }
 .center-prompt { text-align: center; z-index: 2; }
-.syllable { font-family: var(--mono); font-size: 3rem; letter-spacing: 0.12em; background: var(--deep); padding: 2px 18px 0; display: inline-block; color: #fff; box-shadow: var(--frame-lit); }
+/* The worm's burrow: a pixel octagon with the syllable in it */
+.wp-burrow { width: 176px; height: 176px; padding: 4px; background: var(--cyan-dim); clip-path: polygon(30% 0, 70% 0, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0 70%, 0 30%); filter: drop-shadow(0 0 18px rgba(77, 227, 255, 0.35)); }
+.wp-burrow-in { width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; background: radial-gradient(circle at 50% 60%, #050a14, #0d1830 70%); clip-path: inherit; }
+.syllable { font-family: var(--mono); font-size: 2.8rem; line-height: 1; letter-spacing: 0.12em; padding: 4px 10px 0 18px; color: #fff; background: var(--abyss); box-shadow: 0 0 0 2px var(--gold); text-shadow: 0 0 12px rgba(255, 211, 77, 0.55); }
 .worm { font-size: 3.4rem; display: block; margin: 0 auto; transition: opacity 0.4s linear, transform 0.5s ease-in; }
+.wp-burrow .worm { font-size: 2.6rem; line-height: 1; }
 .worm.gone { transform: translateY(26px) scaleY(0.2); transition: opacity 0.5s ease-in, transform 0.5s ease-in; }
 .turn-arrow { position: absolute; left: 50%; top: 50%; width: 0; height: 0; z-index: 1; transition: transform 0.7s cubic-bezier(0.65, 0, 0.35, 1); }
 .turn-arrow span { position: absolute; left: 0; top: -9px; width: 0; height: 0; border-left: 22px solid var(--cyan); border-top: 9px solid transparent; border-bottom: 9px solid transparent; filter: drop-shadow(0 0 6px rgba(77, 227, 255, 0.6)); transition: transform 0.7s cubic-bezier(0.65, 0, 0.35, 1); }
+/* The bar under the stage never changes height */
+.wp-bottom { position: relative; flex: none; height: 124px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 12px 16px; background: rgba(5, 10, 20, 0.5); box-shadow: 0 -2px 0 var(--edge); }
+.wp-entry { width: min(560px, 100%); display: flex; gap: 10px; align-items: center; }
+.wp-entry .field { flex: 1; }
+.wp-entry .input { width: 100%; }
+.wp-entry .answer-input { font-size: 1.5rem; padding: 8px 12px 6px; text-transform: uppercase; letter-spacing: 0.1em; }
+.wp-status { margin: 0; min-height: 52px; display: grid; place-items: center; color: var(--muted); text-transform: uppercase; letter-spacing: 0.14em; }
+.wp-flash {
+    position: absolute; bottom: calc(100% + 12px); left: 50%; z-index: 5; margin: 0; white-space: nowrap; pointer-events: none;
+    padding: 4px 14px 2px; background: #2a0f1d; color: #ffc2d4; box-shadow: 0 0 0 2px var(--pink), 0 0 18px rgba(255, 93, 143, 0.35);
+    animation: flash-life 2.6s both;
+}
+@keyframes flash-life { 0% { opacity: 0; transform: translate(-50%, 8px); } 8%, 82% { opacity: 1; transform: translate(-50%, 0); } 100% { opacity: 0; transform: translate(-50%, -6px); } }
+.wp-side { display: flex; flex-direction: column; gap: 26px; min-height: 0; }
+.wp-feed { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.wp-feed .log { flex: 1; min-height: 0; max-height: none; overflow: auto; list-style: none; padding: 0; margin: 0; scrollbar-width: thin; scrollbar-color: var(--edge-2) transparent; }
+@media (max-width: 900px) {
+    .wp-room { grid-template-columns: 1fr; height: auto; }
+    .worm-stage { min-height: 440px; flex: none; }
+    .wp-feed { max-height: 320px; }
+    .seat { width: 100px; font-size: 0.95rem; }
+    .seat .avatar { width: 40px; height: 40px; font-size: 1.3rem; }
+}
 .setting { flex-wrap: nowrap; }
 .setting > span { flex: 1; color: var(--ink); white-space: nowrap; }
 .join-form .field { flex: 1; max-width: 300px; }
@@ -422,6 +487,7 @@ body:has(.sky) .site-header { background: rgba(5, 10, 20, 0.7); }
 .answer-input.miss { border-color: var(--pink) !important; box-shadow: 0 0 18px rgba(255, 93, 143, 0.3) !important; }
 .miss-hint { min-height: 1.4em; margin: 0; color: var(--pink); font-size: 1rem; }
 .letters { display: flex; gap: 3px; flex-wrap: wrap; justify-content: center; }
+.letters.hidden { visibility: hidden; }
 .letters span { font-family: var(--mono); font-size: 0.95rem; width: 20px; height: 22px; display: grid; place-items: center; background: var(--abyss); color: #4f6488; box-shadow: 0 0 0 1px var(--edge); }
 .letters span.have { background: var(--gold); color: #2b2100; box-shadow: 0 0 8px rgba(255, 211, 77, 0.5); }
 .log { font-size: 1.05rem; max-height: 320px; overflow: auto; }
@@ -445,8 +511,7 @@ body:has(.sky) .site-header { background: rgba(5, 10, 20, 0.7); }
 .footer { color: var(--muted); font-size: 1rem; letter-spacing: 0.04em; box-shadow: 0 -2px 0 var(--edge); background: rgba(5, 10, 20, 0.6); padding: 18px 0 32px; }
 .footer a { color: var(--muted); }
 .footer a:hover { color: var(--cyan); }
-.room-grid { grid-template-columns: minmax(0, 2.2fr) minmax(360px, 1fr); align-items: start; }
-@media (max-width: 800px) { .room-grid { grid-template-columns: 1fr; } .seat { width: 96px; font-size: 0.95rem; } }
+
 
 /* Page transitions: the header holds still, the page glides, and the footer
    slides from where it was to where it lands instead of popping. */

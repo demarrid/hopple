@@ -18,7 +18,8 @@ export function Room({ code }: { code: string }) {
     const [missing, setMissing] = useState(false);
     const [name, setName] = useState("");
     const [word, setWord] = useState("");
-    const [flash, setFlash] = useState<string | null>(null);
+    const [flash, setFlash] = useState<{ id: number; text: string } | null>(null);
+    const [copied, setCopied] = useState(false);
     const [shake, setShake] = useState(0);
     const versionRef = useRef(-1);
     const inputRef = useRef<HTMLInputElement>(null);
@@ -179,12 +180,26 @@ export function Room({ code }: { code: string }) {
         if (typeTimer.current) clearTimeout(typeTimer.current);
         const r = await send({ type: "submit", word });
         if (r.error) {
-            setFlash(r.error);
+            setFlash({ id: Date.now(), text: r.error });
             setShake((s) => s + 1);
         } else {
             setFlash(null);
             setWord("");
         }
+    }
+
+    // Messages pop up over the input for a moment, then go.
+    useEffect(() => {
+        if (!flash) return;
+        const t = setTimeout(() => setFlash(null), 2600);
+        return () => clearTimeout(t);
+    }, [flash]);
+
+    function copyInvite() {
+        navigator.clipboard?.writeText(window.location.href).then(() => {
+            setCopied(true);
+            setTimeout(() => setCopied(false), 1600);
+        });
     }
 
     if (missing) {
@@ -204,79 +219,81 @@ export function Room({ code }: { code: string }) {
     const recentBoom = Boolean(lastBoom && view.status === "playing" && Date.now() + skew.current - lastBoom.at < BOOM_SHOW_MS);
     const age = wormAge(view, Date.now() + skew.current);
     const seatIndex = view.players.findIndex((p) => p.id === view.turn?.playerId);
+    const prompt = view.turn?.prompt ?? "";
+    // Each player's last word, shown under them between turns.
+    const lastWord = new Map<string, string>();
+    for (const e of view.log) if (e.kind === "word" && e.playerId) lastWord.set(e.playerId, e.word);
+
+    let status: React.ReactNode = null;
+    if (view.status === "playing") status = myTurn ? null : <>{holder?.name ?? "Someone"} is up…</>;
+    else if (view.status === "lobby") status = isHost ? "You're the host: change the settings, then start." : "Waiting for the host (★) to start.";
 
     return (
-        <div className="stack">
-            <div className="spread">
-                <div className="row">
-                    <Link href="/wormparty">Wormparty</Link>
-                    <span className="code-badge">{code}</span>
-                    <Button
-                        variant="ghost"
-                        size="sm"
-                        onClick={() => navigator.clipboard?.writeText(window.location.href).then(() => setFlash("Link copied."))}
-                    >
-                        Copy invite link
-                    </Button>
-                </div>
-                <span className="muted">{view.players.length} in room · {view.wordsPlayed} words</span>
-            </div>
+        <div className="wp-room">
+            <section className="wp-game">
+                <header className="wp-topbar">
+                    <div className="row">
+                        <Link href="/wormparty" className="wp-back">
+                            ← Wormparty
+                        </Link>
+                        <span className="code-badge">{code}</span>
+                        <Button variant="ghost" size="sm" onClick={copyInvite}>
+                            {copied ? "Copied!" : "Copy invite link"}
+                        </Button>
+                    </div>
+                    <span className="muted">
+                        {view.players.length} in room · {view.wordsPlayed} words
+                    </span>
+                </header>
 
-            {!me && (
-                <form className="card row join-form" onSubmit={join}>
-                    <TextField id="player-name" aria-label="Your name" placeholder="Your name" maxLength={20} value={name} onChange={(e) => setName(e.target.value)} autoFocus />
-                    <Button type="submit" disabled={!name.trim()}>
-                        {view.status === "playing" ? "Join (next game)" : "Join"}
-                    </Button>
-                </form>
-            )}
-
-            <div className="grid room-grid">
-                <div className="card">
-                    <div className="worm-stage" ref={stageRef}>
-                        {view.status === "playing" && seatIndex >= 0 && (
-                            <TurnArrow index={seatIndex} count={view.players.length} stage={stageSize} />
-                        )}
-                        <div className="seat-ring">
-                            {view.players.map((p, i) => {
-                                const angle = (i / Math.max(1, view.players.length)) * Math.PI * 2 - Math.PI / 2;
-                                const x = 50 + 40 * Math.cos(angle);
-                                const y = 50 + 40 * Math.sin(angle);
-                                const active = view.turn?.playerId === p.id;
-                                const out = view.status !== "lobby" && !p.alive;
-                                return (
-                                    <div key={p.id} className={`seat ${active ? "active" : ""} ${out ? "out" : ""}`} style={{ left: `${x}%`, top: `${y}%` }}>
-                                        <div className="name">
-                                            {p.name}
-                                            {p.id === view.hostId && " ★"}
-                                            {p.id === view.you && " (you)"}
-                                        </div>
-                                        <div className="hearts">{"♥".repeat(Math.max(0, p.lives))}{out && "💀"}</div>
-                                        <div className={`typing ${active && view.turn?.rejected ? "error" : ""}`}>
-                                            {active ? (view.turn?.typing || "…") : ""}
-                                        </div>
+                <div className="worm-stage" ref={stageRef}>
+                    {view.status === "playing" && seatIndex >= 0 && <TurnArrow index={seatIndex} count={view.players.length} stage={stageSize} />}
+                    <div className="seat-ring">
+                        {view.players.map((p, i) => {
+                            const angle = (i / Math.max(1, view.players.length)) * Math.PI * 2 - Math.PI / 2;
+                            const x = 50 + RING_X * 100 * Math.cos(angle);
+                            const y = 50 + RING_Y * 100 * Math.sin(angle);
+                            const active = view.turn?.playerId === p.id;
+                            const out = view.status !== "lobby" && !p.alive;
+                            const said = active ? view.turn?.typing ?? "" : (lastWord.get(p.id) ?? "");
+                            return (
+                                <div key={p.id} className={`seat ${active ? "active" : ""} ${out ? "out" : ""}`} style={{ left: `${x}%`, top: `${y}%` }}>
+                                    <div className="avatar" style={{ "--hue": hueFor(p.name) } as React.CSSProperties} aria-hidden>
+                                        {p.name.slice(0, 1).toUpperCase()}
                                     </div>
-                                );
-                            })}
-                        </div>
-                        <div className="center-prompt">
-                            {view.status === "lobby" && (
-                                <div className="stack">
-                                    <div className="worm" aria-hidden>🪱</div>
-                                    <p className="muted">
-                                        {view.players.length < 2 ? "Waiting for players — share the code." : `${view.players.length} players ready.`}
-                                    </p>
-                                    {isHost ? (
-                                        <Button size="lg" onClick={() => send({ type: "start" })} disabled={!me}>
-                                            {view.players.length === 1 ? "Start solo" : "Start game"}
-                                        </Button>
-                                    ) : (
-                                        <p className="muted">The host (★) starts the game.</p>
-                                    )}
+                                    <div className="name">
+                                        {p.name}
+                                        {p.id === view.hostId && " ★"}
+                                        {p.id === view.you && " (you)"}
+                                    </div>
+                                    <div className="hearts">
+                                        {view.status === "lobby" ? "" : "♥".repeat(Math.max(0, p.lives))}
+                                        {out && "💀"}
+                                    </div>
+                                    <div className={`typing ${active ? "" : "last"} ${active && view.turn?.rejected ? "error" : ""}`}>
+                                        <Highlighted text={said} part={active || view.status === "playing" ? prompt : ""} />
+                                    </div>
                                 </div>
-                            )}
-                            {view.status === "playing" && view.turn && (
-                                <div className="stack">
+                            );
+                        })}
+                    </div>
+                    <div className="center-prompt">
+                        {view.status === "lobby" && (
+                            <div className="stack">
+                                <div className="worm" aria-hidden>
+                                    🪱
+                                </div>
+                                <p className="muted">{view.players.length < 2 ? "Waiting for players — share the code." : `${view.players.length} players ready.`}</p>
+                                {isHost && (
+                                    <Button size="lg" onClick={() => send({ type: "start" })} disabled={!me}>
+                                        {view.players.length === 1 ? "Start solo" : "Start game"}
+                                    </Button>
+                                )}
+                            </div>
+                        )}
+                        {view.status === "playing" && view.turn && (
+                            <div className="wp-burrow">
+                                <div className="wp-burrow-in">
                                     <div
                                         className={`worm ${recentBoom ? "gone" : ""}`}
                                         aria-hidden
@@ -285,33 +302,51 @@ export function Room({ code }: { code: string }) {
                                         🪱
                                     </div>
                                     <div className="syllable">{view.turn.prompt.toUpperCase()}</div>
-                                    <div className="muted">{myTurn ? "Your turn!" : `${holder?.name ?? "?"}'s turn`}</div>
                                 </div>
-                            )}
-                            {view.status === "over" && (
-                                <div className="stack">
-                                    <div style={{ fontSize: "3rem" }} aria-hidden>🏆</div>
-                                    <h2>
-                                        {view.solo
-                                            ? `${view.wordsPlayed} ${view.wordsPlayed === 1 ? "word" : "words"} before the worm won`
-                                            : `${view.players.find((p) => p.id === view.winnerId)?.name ?? "Nobody"} wins!`}
-                                    </h2>
-                                    {isHost ? (
-                                        <Button size="lg" onClick={() => send({ type: "again" })}>Play again</Button>
-                                    ) : (
-                                        <p className="muted">Waiting for the host to start another round.</p>
-                                    )}
+                            </div>
+                        )}
+                        {view.status === "over" && (
+                            <div className="stack">
+                                <div style={{ fontSize: "3rem" }} aria-hidden>
+                                    🏆
                                 </div>
-                            )}
-                        </div>
+                                <h2>
+                                    {view.solo
+                                        ? `${view.wordsPlayed} ${view.wordsPlayed === 1 ? "word" : "words"} before the worm won`
+                                        : `${view.players.find((p) => p.id === view.winnerId)?.name ?? "Nobody"} wins!`}
+                                </h2>
+                                {isHost ? (
+                                    <Button size="lg" onClick={() => send({ type: "again" })}>
+                                        Play again
+                                    </Button>
+                                ) : (
+                                    <p className="muted">Waiting for the host to start another round.</p>
+                                )}
+                            </div>
+                        )}
                     </div>
+                </div>
 
-                    {myTurn && (
-                        <form onSubmit={submitWord} className="stack" style={{ marginTop: 10 }}>
+                {/* Fixed height: the input, messages and letters come and go without moving anything. */}
+                <footer className="wp-bottom">
+                    {flash && (
+                        <p key={flash.id} className="wp-flash" role="status">
+                            {flash.text}
+                        </p>
+                    )}
+                    {!me ? (
+                        <form className="wp-entry" onSubmit={join}>
+                            <TextField id="player-name" aria-label="Your name" placeholder="Your name" maxLength={20} value={name} onChange={(e) => setName(e.target.value)} autoFocus />
+                            <Button type="submit" disabled={!name.trim()}>
+                                {view.status === "playing" ? "Join next game" : "Join"}
+                            </Button>
+                        </form>
+                    ) : myTurn ? (
+                        <form className="wp-entry" onSubmit={submitWord}>
                             <input
                                 key={shake}
                                 ref={inputRef}
-                                className={`input answer-input ${shake ? "shake" : ""}`}
+                                className={`input answer-input ${shake ? "shake miss" : ""}`}
                                 type="text"
                                 {...noAutofill}
                                 autoCapitalize="off"
@@ -322,38 +357,61 @@ export function Room({ code }: { code: string }) {
                                 autoFocus
                             />
                         </form>
+                    ) : (
+                        <p className="wp-status">{status}</p>
                     )}
-                    {flash && <p className="center muted" style={{ marginTop: 8 }}>{flash}</p>}
-
-                    {me && view.status !== "lobby" && (
-                        <div style={{ marginTop: 14 }}>
-                            <div className="eyebrow center">Bonus letters — collect all for a life</div>
-                            <div className="letters" style={{ marginTop: 6 }}>
-                                {BONUS.map((ch) => (
-                                    <span key={ch} className={me.letters.includes(ch) ? "have" : ""}>{ch.toUpperCase()}</span>
-                                ))}
-                            </div>
-                        </div>
-                    )}
-                </div>
-
-                <div className="stack">
-                    {isHost && view.status !== "playing" && <Settings view={view} send={send} />}
-                    <div className="card">
-                        <h3>Feed</h3>
-                        <ul className="log" style={{ listStyle: "none", padding: 0, margin: 0 }}>
-                            {[...view.log].reverse().map((e, i) => (
-                                <li key={i}>{describe(e, view)}</li>
-                            ))}
-                        </ul>
+                    <div className={`letters ${me && view.status !== "lobby" ? "" : "hidden"}`} aria-label="Bonus letters: collect all for a life">
+                        {BONUS.map((ch) => (
+                            <span key={ch} className={me?.letters.includes(ch) ? "have" : ""}>
+                                {ch.toUpperCase()}
+                            </span>
+                        ))}
                     </div>
+                </footer>
+            </section>
+
+            <aside className="wp-side">
+                {isHost && view.status !== "playing" && <Settings view={view} send={send} />}
+                <div className="card wp-feed">
+                    <h3>Feed</h3>
+                    <ul className="log">
+                        {[...view.log].reverse().map((e, i) => (
+                            <li key={i}>{describe(e, view)}</li>
+                        ))}
+                    </ul>
                 </div>
-            </div>
+            </aside>
         </div>
     );
 }
 
+/** `text` with the first `part` in it picked out, the way the syllable shows inside a word. */
+function Highlighted({ text, part }: { text: string; part: string }) {
+    const at = part ? text.toLowerCase().indexOf(part.toLowerCase()) : -1;
+    if (at < 0) return <>{text}</>;
+    return (
+        <>
+            {text.slice(0, at)}
+            <mark>{text.slice(at, at + part.length)}</mark>
+            {text.slice(at + part.length)}
+        </>
+    );
+}
+
+const HUES = ["#4de3ff", "#ff5d8f", "#ffd34d", "#5cf29a", "#ffa64d", "#b48cff", "#7fb2ff"];
+
+/** A steady colour per name, so a player keeps theirs from game to game. */
+function hueFor(name: string) {
+    let h = 0;
+    for (const ch of name) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+    return HUES[h % HUES.length];
+}
+
 const BOOM_SHOW_MS = 1_800;
+
+/** Seats sit on an ellipse this far from the middle, as a share of the stage's width and height. */
+const RING_X = 0.38;
+const RING_Y = 0.32;
 
 /**
  * How far along the current worm is, 0..1, measured against the slowest fuse the
@@ -372,9 +430,8 @@ function wormAge(view: View, serverNow: number): number | null {
  */
 function TurnArrow({ index, count, stage }: { index: number; count: number; stage: { w: number; h: number } }) {
     const a = (index / Math.max(1, count)) * Math.PI * 2 - Math.PI / 2;
-    // Seats sit at 40% of the stage's width and height from the middle.
-    const dx = 0.4 * Math.cos(a) * stage.w;
-    const dy = 0.4 * Math.sin(a) * stage.h;
+    const dx = RING_X * Math.cos(a) * stage.w;
+    const dy = RING_Y * Math.sin(a) * stage.h;
     const target = (Math.atan2(dy, dx) * 180) / Math.PI;
     const angle = useRef<number | null>(null);
     // Always turn the short way round, keeping a running angle so it never spins back through 360.

@@ -77,6 +77,13 @@ export const sfx = {
     tone(f, 0.025, { type: "square", gain: 0.06 + urgency * 0.06 });
     noise(0.03, { gain: 0.12 + urgency * 0.1, lowpass: tock ? 2500 : 3500 });
   },
+  /** a Hopple guess: higher and brighter the closer it is (`closeness` 0..1) */
+  guess(closeness = 0) {
+    const f = 240 + closeness * 720;
+    tone(f, 0.1, { type: "triangle", gain: 0.16, to: f * 1.12 });
+    if (closeness > 0.6) tone(f * 1.5, 0.12, { at: 0.08, type: "triangle", gain: 0.12 });
+    if (closeness > 0.85) tone(f * 2, 0.16, { at: 0.17, type: "triangle", gain: 0.1 });
+  },
   /** rising to the next prompt */
   ascend() {
     tone(180, 0.45, { to: 520, type: "sine", gain: 0.12 });

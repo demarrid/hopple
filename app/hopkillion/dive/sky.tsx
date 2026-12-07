@@ -57,6 +57,12 @@ function useCountUp(target: number, ms = 2200) {
     const [shown, setShown] = useState(0);
     const from = useRef(0);
     useEffect(() => {
+        if (document.hidden) {
+            // No frames in a background tab: just show where you are.
+            from.current = target;
+            setShown(target);
+            return;
+        }
         const start = performance.now();
         const begin = from.current;
         let frame = 0;
@@ -92,8 +98,9 @@ export function SkyClimb({
     const [settled, setSettled] = useState(false);
     useEffect(() => {
         setMounted(true);
-        const t = requestAnimationFrame(() => requestAnimationFrame(() => setSettled(true)));
-        return () => cancelAnimationFrame(t);
+        // A timer, not an animation frame: frames pause in background tabs and the jay would stay grounded.
+        const t = setTimeout(() => setSettled(true), 80);
+        return () => clearTimeout(t);
     }, []);
 
     const metres = climbed.reduce((s, c) => s + c.points, 0) * METRES_PER_POINT;

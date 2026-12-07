@@ -6,6 +6,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 
 import { Button, Combobox, ConfirmButton, LoadingBar } from "@/components/ui";
 import { api } from "@/lib/client";
+import { sfx } from "@/lib/sfx";
 
 type Guess = { name: string; rank: number; kind: string; hint?: boolean };
 type Answer = { name: string; kind: string; description: string; campus: string; closest: Guess[] };
@@ -23,9 +24,13 @@ function tone(rank: number, total: number) {
     return "cold";
 }
 
+/** 0 (far) to 1 (the answer), on a log scale so 3 vs 12 matters as much as 100 vs 400. */
+function closeness(rank: number, total: number) {
+    return 1 - Math.log(rank) / Math.log(total + 1);
+}
+
 function barWidth(rank: number, total: number) {
-    // Log scale, so the difference between 3 and 12 is as visible as 100 and 400.
-    return Math.max(4, 100 * (1 - Math.log(rank) / Math.log(total + 1)));
+    return Math.max(4, 100 * closeness(rank, total));
 }
 
 export function HoppleGame({
@@ -104,15 +109,19 @@ export function HoppleGame({
         setBusy(false);
         inputRef.current?.focus();
         if (r.error) {
+            sfx.wrong();
             setMessage(r.error);
             return;
         }
         setInput("");
         setLatest(r.result.name);
         if (saved.guesses.some((g) => g.name === r.result.name)) {
+            sfx.used();
             setMessage(`Already guessed ${r.result.name}.`);
             return;
         }
+        if (r.solved) sfx.win();
+        else sfx.guess(closeness(r.result.rank, total));
         let answer: Answer | null = null;
         if (r.solved) {
             const a = await api<{ answer: Answer }>("/api/hopple", { body: { action: "giveup", day } });
@@ -126,14 +135,21 @@ export function HoppleGame({
     async function hint() {
         const best = sorted.length ? sorted[0]!.rank : null;
         const r = await api<{ result: Guess }>("/api/hopple", { body: { action: "hint", best, seen: saved.guesses.map((g) => g.name), day } });
-        if (r.error) return setMessage(r.error);
+        if (r.error) {
+            sfx.wrong();
+            return setMessage(r.error);
+        }
+        sfx.reveal();
         setLatest(r.result.name);
         setSaved((s) => ({ ...s, guesses: [...s.guesses, { ...r.result, hint: true }] }));
     }
 
     async function giveUp() {
         const r = await api<{ answer: Answer }>("/api/hopple", { body: { action: "giveup", day } });
-        if (r.answer) setSaved((s) => ({ ...s, gaveUp: !s.solved, answer: r.answer }));
+        if (r.answer) {
+            sfx.timeUp();
+            setSaved((s) => ({ ...s, gaveUp: !s.solved, answer: r.answer }));
+        }
     }
 
     if (!loaded) return <div className="card"><LoadingBar label="Loading today's puzzle…" /></div>;
