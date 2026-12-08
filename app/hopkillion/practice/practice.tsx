@@ -3,8 +3,10 @@
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
 
-import { Button, LoadingBar, Select, noAutofill, type Option } from "@/components/ui";
+import { ScopePicker } from "@/components/scope-picker";
+import { Button, LoadingBar, noAutofill } from "@/components/ui";
 import { api } from "@/lib/client";
+import type { ScopeChoices } from "@/lib/hopkillion/subjects";
 import { sfx } from "@/lib/sfx";
 
 type Question = { id: string; prompt: string; courseName: string; courseCode: string };
@@ -18,7 +20,7 @@ type Reveal = {
 
 const SECONDS = 25;
 
-export function Practice({ options, initialCourse }: { options: Option<string>[]; initialCourse: string }) {
+export function Practice({ choices, initialCourse }: { choices: ScopeChoices; initialCourse: string }) {
     const [course, setCourse] = useState(initialCourse);
     const [question, setQuestion] = useState<Question | null>(null);
     const [answer, setAnswer] = useState("");
@@ -36,11 +38,18 @@ export function Practice({ options, initialCourse }: { options: Option<string>[]
     const questionRef = useRef<Question | null>(null);
     questionRef.current = question;
     const busy = useRef(false);
+    const requestId = useRef(0);
 
     const load = useCallback(
         async (courseId: string, exclude: string[]) => {
+            const id = ++requestId.current;
+            busy.current = true;
+            setQuestion(null);
+            setReveal(null);
             const params = new URLSearchParams({ course: courseId, exclude: exclude.slice(-150).join(",") });
             const r = await api<{ question: Question | null }>(`/api/hopkillion/practice?${params}`);
+            if (id !== requestId.current) return;
+            busy.current = false;
             setReveal(null);
             setAnswer("");
             setMiss(null);
@@ -62,15 +71,27 @@ export function Practice({ options, initialCourse }: { options: Option<string>[]
 
     useEffect(() => {
         void load(course, []);
+        return () => { requestId.current++; };
     }, [course, load]);
+
+    // Keep the pick in the address bar, so a link or a reload lands on the same subject.
+    function pickCourse(value: string) {
+        setCourse(value);
+        const url = new URL(window.location.href);
+        if (value) url.searchParams.set("course", value);
+        else url.searchParams.delete("course");
+        window.history.replaceState(null, "", url);
+    }
 
     const submit = useCallback(async (final = false) => {
         const q = questionRef.current;
         if (!q || busy.current) return;
+        const id = requestId.current;
         busy.current = true;
         const r = await api<Reveal & { retry?: boolean }>("/api/hopkillion/practice", {
             body: { questionId: q.id, answer: answerRef.current, final },
         });
+        if (id !== requestId.current) return;
         if (r.error) {
             busy.current = false;
             return;
@@ -109,17 +130,11 @@ export function Practice({ options, initialCourse }: { options: Option<string>[]
 
     return (
         <div className="card stack">
-            <div className="spread">
-                <Select
-                    value={course}
-                    onChange={setCourse}
-                    width={360}
-                    options={options}
-                />
+            <ScopePicker value={course} choices={choices} onChange={pickCourse}>
                 <span className="depth">
                     {total.count} answered · {total.points.toLocaleString()} pts
                 </span>
-            </div>
+            </ScopePicker>
 
             {empty && (
                 <p className="muted">

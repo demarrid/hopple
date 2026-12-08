@@ -6,6 +6,8 @@ import { courses, questions, type Answer } from "@/lib/schema";
 import { hashString } from "@/lib/rng";
 import { slugify } from "@/lib/text";
 
+const BATCH = 250;
+
 type Seed = {
     hash: string;
     courses: { id: string; code: string; name: string; year: string; department: string }[];
@@ -23,31 +25,47 @@ export async function syncSeed(database: DB, query: <T>(sql: string, params?: un
     const [current] = await query<{ value: string }>("SELECT value FROM meta WHERE key = 'hopkillion_seed'");
     if (current?.value === data.hash) return;
 
-    for (const course of data.courses) {
-        await database
-            .insert(courses)
-            .values(course)
-            .onConflictDoUpdate({
-                target: courses.id,
-                set: { code: course.code, name: course.name, year: course.year, department: course.department },
-            });
-    }
+    // A few hundred rows per statement instead of one round trip each, and a
+    // row that already matches is left alone rather than rewritten.
+    if (data.courses.length) await database
+        .insert(courses)
+        .values(data.courses)
+        .onConflictDoUpdate({
+            target: courses.id,
+            set: {
+                code: sql`excluded.code`,
+                name: sql`excluded.name`,
+                year: sql`excluded.year`,
+                department: sql`excluded.department`,
+            },
+            setWhere: sql`(${courses.code}, ${courses.name}, ${courses.year}, ${courses.department})
+                IS DISTINCT FROM (excluded.code, excluded.name, excluded.year, excluded.department)`,
+        });
 
+    // Keyed by seed key, last one winning, as the old row-by-row upsert did: one
+    // statement may not touch the same row twice.
+    const bySeedKey = new Map<string, typeof questions.$inferInsert>();
     for (const question of data.questions) {
         const seedKey = `${question.courseId}:${slugify(question.prompt)}`;
+        bySeedKey.set(seedKey, {
+            id: `seed-${hashString(seedKey).toString(36)}-${slugify(question.prompt).slice(0, 24)}`,
+            courseId: question.courseId,
+            prompt: question.prompt,
+            answers: question.answers,
+            source: "seed",
+            seedKey,
+        });
+    }
+    const rows = [...bySeedKey.values()];
+    for (let i = 0; i < rows.length; i += BATCH) {
         await database
             .insert(questions)
-            .values({
-                id: `seed-${hashString(seedKey).toString(36)}-${slugify(question.prompt).slice(0, 24)}`,
-                courseId: question.courseId,
-                prompt: question.prompt,
-                answers: question.answers,
-                source: "seed",
-                seedKey,
-            })
+            .values(rows.slice(i, i + BATCH))
             .onConflictDoUpdate({
                 target: questions.seedKey,
-                set: { prompt: question.prompt, answers: question.answers, courseId: question.courseId },
+                set: { prompt: sql`excluded.prompt`, answers: sql`excluded.answers`, courseId: sql`excluded.course_id` },
+                setWhere: sql`(${questions.prompt}, ${questions.answers}, ${questions.courseId})
+                    IS DISTINCT FROM (excluded.prompt, excluded.answers, excluded.course_id)`,
             });
     }
 

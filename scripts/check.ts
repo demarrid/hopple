@@ -5,7 +5,7 @@ import assert from "node:assert/strict";
 import seed from "@/lib/generated/hopkillion-seed.json";
 import { answerKey, matchAnswer, parseAnswerLines, pointsFor, rarity } from "@/lib/hopkillion/rules";
 import { isSubjectBank, parseScope, SUBJECTS, subjectOf } from "@/lib/hopkillion/subjects";
-import { ENTITY_COUNT, findEntity, guess, hint, secretFor, vocabulary } from "@/lib/hopple/game";
+import { ENTITY_COUNT, findEntity, guess, hint, mergeGuestGame, secretFor, vocabulary } from "@/lib/hopple/game";
 import { mulberry32 } from "@/lib/rng";
 import type { Answer } from "@/lib/schema";
 import { normalize } from "@/lib/text";
@@ -92,11 +92,12 @@ test("seed bank: \"hashtable\" counts wherever a hash table is a fair answer", (
     }
 });
 
-test("subjects: every subject has questions and every course's department is a subject or deliberate", () => {
+test("subjects: every subject has at least 200 questions and every course's department is a subject or deliberate", () => {
     const data = seed as { courses: { id: string; department: string }[]; questions: { courseId: string }[] };
     for (const s of SUBJECTS) {
         const ids = new Set(data.courses.filter((c) => c.id === s.id || subjectOf(c.department)?.id === s.id).map((c) => c.id));
-        assert.ok(data.questions.some((q) => ids.has(q.courseId)), `${s.name} has no questions`);
+        const n = data.questions.filter((q) => ids.has(q.courseId)).length;
+        assert.ok(n >= 200, `${s.name} has only ${n} questions`);
     }
     const loose = data.courses.filter((c) => !subjectOf(c.department) && !isSubjectBank(c.id)).map((c) => c.id);
     assert.deepEqual(loose, ["first-year-chinese"]);
@@ -120,6 +121,17 @@ test("seed bank: no question has two answers that normalise the same", () => {
         }
     }
     assert.deepEqual(problems, []);
+});
+
+test("seed bank: no prompt appears twice", () => {
+    const seen = new Set<string>();
+    const repeats: string[] = [];
+    for (const q of (seed as { questions: { prompt: string }[] }).questions) {
+        const key = normalize(q.prompt);
+        if (seen.has(key)) repeats.push(q.prompt);
+        seen.add(key);
+    }
+    assert.deepEqual(repeats, []);
 });
 
 // --- wormparty --------------------------------------------------------------
@@ -237,6 +249,32 @@ test("hopple: every name finds itself, the secret ranks first, ranks are a permu
     assert.ok(h && h.rank > 1);
     assert.notEqual(secretFor("2026-12-06"), secretFor("2026-12-07"));
     assert.equal(findEntity("zzzz not a place"), null);
+});
+
+test("hopple: a signed-out game merges into the account's, without duplicates or moves after the win", () => {
+    const day = "2026-12-07";
+    const byRank = vocabulary().map((v) => guess(day, v.name)!).sort((a, b) => a.rank - b.rank);
+    const [answer, near, mid, far] = [byRank[0]!, byRank[5]!, byRank[40]!, byRank[300]!];
+    const empty = { guesses: [], hints: [], solved: false, gaveUp: false };
+
+    // Finished in a signed-out browser, one stray guess already on the account.
+    const merged = mergeGuestGame(day, { ...empty, guesses: [far] }, { guesses: [mid.name, near.name, answer.name], hints: [], gaveUp: false })!;
+    assert.deepEqual(merged.guesses.map((g) => g.name), [mid.name, near.name, answer.name]);
+    assert.equal(merged.solved, true);
+
+    // Unfinished on both: the union, guest moves first, ranks recomputed.
+    const both = mergeGuestGame(day, { ...empty, guesses: [far, near] }, { guesses: [near.name, mid.name], hints: [far.name], gaveUp: false })!;
+    assert.deepEqual(both.guesses.map((g) => g.name), [near.name, mid.name, far.name]);
+    assert.deepEqual(both.hints, []);
+    assert.equal(both.guesses[1]!.rank, mid.rank);
+
+    // Nothing new, an account game already over, and unknown names: no change.
+    assert.equal(mergeGuestGame(day, { ...empty, guesses: [near] }, { guesses: [near.name], hints: [], gaveUp: false }), null);
+    assert.equal(mergeGuestGame(day, { ...empty, guesses: [answer], solved: true }, { guesses: [far.name], hints: [], gaveUp: false }), null);
+    assert.equal(mergeGuestGame(day, empty, { guesses: ["not a hopkins place"], hints: [], gaveUp: false }), null);
+
+    // Gave up signed out.
+    assert.equal(mergeGuestGame(day, empty, { guesses: [far.name], hints: [], gaveUp: true })!.gaveUp, true);
 });
 
 console.log(`${passed} checks passed`);

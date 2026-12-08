@@ -212,6 +212,39 @@ export function reveal(day: string) {
     return { name: e.name, kind: e.kind, description: e.description ?? "", campus: e.campus ?? "", closest };
 }
 
+export type Played = { guesses: GuessResult[]; hints: GuessResult[]; solved: boolean; gaveUp: boolean };
+export type GuestGame = { guesses: string[]; hints: string[]; gaveUp: boolean };
+
+/**
+ * Folds a game played signed out (kept only in that browser) into the
+ * account's game for the same day, so it follows the player to other
+ * devices. Ranks are worked out again here rather than taken from the
+ * browser. The guest game's moves come first, since they were made before
+ * the player signed in; nothing after the winning guess counts. Returns null
+ * when the account's game is already over or nothing would change.
+ */
+export function mergeGuestGame(day: string, saved: Played, local: GuestGame): Played | null {
+    if (saved.solved || saved.gaveUp) return null;
+    const resolve = (names: string[]) =>
+        names.slice(0, 500).map((n) => guess(day, n)).filter((g): g is GuessResult => g !== null);
+    const unique = (list: GuessResult[], skip = new Set<string>()) =>
+        list.filter((g) => !skip.has(g.name) && (skip.add(g.name), true));
+
+    let guesses = unique([...resolve(local.guesses), ...saved.guesses]);
+    const win = guesses.findIndex((g) => g.rank === 1);
+    if (win >= 0) guesses = guesses.slice(0, win + 1);
+    const hints = unique([...resolve(local.hints), ...saved.hints], new Set(guesses.map((g) => g.name)));
+    const solved = win >= 0;
+    const merged = { guesses, hints, solved, gaveUp: !solved && Boolean(local.gaveUp) };
+
+    const same =
+        merged.guesses.length === saved.guesses.length &&
+        merged.hints.length === saved.hints.length &&
+        merged.solved === saved.solved &&
+        merged.gaveUp === saved.gaveUp;
+    return same ? null : merged;
+}
+
 /** Names and aliases for the guess box's suggestions. */
 export function vocabulary(): { name: string; aliases: string[]; kind: string }[] {
     return ENTITIES.map((e) => ({ name: e.name, aliases: e.aliases ?? [], kind: e.kind })).sort((a, b) =>

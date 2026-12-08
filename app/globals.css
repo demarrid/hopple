@@ -227,6 +227,26 @@ label { font-size: 0.95rem; display: block; color: var(--muted); text-transform:
 .select-menu li.active::before { visibility: visible; }
 .select-menu li.divider { margin-top: 5px; position: relative; }
 .select-menu li.divider::after { content: ""; position: absolute; left: 6px; right: 6px; top: -3px; height: 2px; background: var(--edge); pointer-events: none; }
+
+/* Subject-or-course picker: subjects as buttons up front, one course in a small dropdown below. */
+.scope-picker { display: flex; flex-direction: column; gap: 14px; }
+.subject-chips { display: flex; flex-wrap: wrap; gap: 10px; }
+.chip {
+    display: inline-flex; align-items: baseline; gap: 8px; padding: 6px 12px 4px; font-size: 1.05rem; text-transform: uppercase; letter-spacing: 0.08em;
+    background: rgba(11, 21, 38, 0.85); color: var(--muted); box-shadow: 0 0 0 1px var(--edge);
+    transition: color 0.15s var(--ease), box-shadow 0.15s var(--ease), background-color 0.15s var(--ease);
+}
+.chip small { font-size: 0.8rem; color: #4f6488; letter-spacing: 0.04em; }
+.chip:hover { color: var(--ink); box-shadow: 0 0 0 1px var(--cyan-dim); }
+.chip:focus-visible { outline: 2px dashed var(--gold); outline-offset: 4px; }
+.chip.on { background: var(--panel); color: var(--ink); box-shadow: 0 0 0 2px var(--cyan), 0 0 16px rgba(77, 227, 255, 0.3); }
+.chip.on small { color: var(--cyan); }
+/* The subject a picked course sits under. */
+.chip.parent { color: var(--ink); box-shadow: 0 0 0 1px var(--cyan-dim); }
+.scope-quiet { font-size: 0.95rem; }
+.scope-quiet { flex-wrap: wrap; }
+.course-pick { width: 280px; max-width: 100%; margin-left: auto; }
+.course-pick .select-trigger { font-size: 0.95rem; padding: 4px 10px 2px; border-width: 1px; border-color: var(--edge); }
 .select-menu li[aria-selected="true"] { color: var(--cyan); }
 .select-check { color: var(--cyan); }
 
@@ -476,7 +496,36 @@ html:has(.wp-room)::-webkit-scrollbar { display: none; }
 .syllable { font-family: var(--mono); font-size: 2.8rem; line-height: 1; letter-spacing: 0.12em; padding: 4px 10px 0 18px; color: #fff; background: var(--abyss); box-shadow: 0 0 0 2px var(--gold); text-shadow: 0 0 12px rgba(255, 211, 77, 0.55); }
 .worm { font-size: 3.4rem; display: block; margin: 0 auto; transition: opacity 0.4s linear, transform 0.5s ease-in; }
 .wp-burrow .worm { font-size: 2.6rem; line-height: 1; }
-.worm.gone { transform: translateY(26px) scaleY(0.2); transition: opacity 0.5s ease-in, transform 0.5s ease-in; }
+/* The worm escapes: a wriggle, then down the hole, timed so it's gone just as the jay arrives */
+.worm.gone { animation: worm-burrow 0.75s ease-in both; }
+@keyframes worm-burrow {
+    0% { transform: none; opacity: 1; }
+    14% { transform: translateX(-3px) rotate(-10deg); }
+    28% { transform: translateX(3px) rotate(10deg); }
+    42% { transform: translateY(2px) rotate(-4deg); opacity: 1; }
+    100% { transform: translateY(40px) scaleY(0.15); opacity: 0; }
+}
+.wp-pit { position: relative; }
+.wp-escape { height: 72px; }
+.wp-escape .worm.gone { animation-duration: 0.6s; }
+/* The jay comes in from the upper left, snaps at the empty hole and climbs away to the right */
+.jay-swoop {
+    position: absolute; left: 50%; top: 50%; width: 64px; height: 60px; margin: -30px 0 0 -32px; z-index: 3; pointer-events: none;
+    animation: jay-swoop 1.4s cubic-bezier(0.45, 0, 0.55, 1) both;
+}
+.jay-swoop .wing { animation-duration: 0.14s; }
+@keyframes jay-swoop {
+    0% { transform: translate(-210px, -170px) rotate(24deg); opacity: 0; }
+    10% { opacity: 1; }
+    48% { transform: translate(-34px, -52px) rotate(30deg); }
+    60% { transform: translate(4px, -44px) rotate(0deg); }
+    90% { opacity: 1; }
+    100% { transform: translate(220px, -190px) rotate(-24deg); opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .worm.gone { animation: none; opacity: 0; }
+    .jay-swoop { display: none; }
+}
 .turn-arrow { position: absolute; left: 50%; top: 50%; width: 0; height: 0; z-index: 1; transition: transform 0.7s cubic-bezier(0.65, 0, 0.35, 1); }
 .turn-arrow span { position: absolute; left: 0; top: -9px; width: 0; height: 0; border-left: 22px solid var(--cyan); border-top: 9px solid transparent; border-bottom: 9px solid transparent; filter: drop-shadow(0 0 6px rgba(77, 227, 255, 0.6)); transition: transform 0.7s cubic-bezier(0.65, 0, 0.35, 1); }
 /* The bar under the stage never changes height */

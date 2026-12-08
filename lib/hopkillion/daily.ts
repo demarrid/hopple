@@ -32,7 +32,23 @@ type QuestionRow = typeof questions.$inferSelect;
  * well-voted questions, at most two per course, skipping anything used in the
  * last month while the pool allows it.
  */
+// A day's dive never changes once chosen, so each process keeps the ids it has
+// seen instead of reading them back on every prompt and answer.
+const diveCache = (globalThis as unknown as { hoppleDives?: Map<string, string[]> }).hoppleDives ?? new Map<string, string[]>();
+(globalThis as unknown as { hoppleDives?: Map<string, string[]> }).hoppleDives = diveCache;
+
 export async function diveQuestionIds(day: string): Promise<string[]> {
+    const cached = diveCache.get(day);
+    if (cached) return cached;
+    const ids = await chooseDive(day);
+    if (ids.length) {
+        if (diveCache.size > 60) diveCache.clear();
+        diveCache.set(day, ids);
+    }
+    return ids;
+}
+
+async function chooseDive(day: string): Promise<string[]> {
     const database = await db();
     const [existing] = await database.select().from(dailyDives).where(eq(dailyDives.day, day)).limit(1);
     if (existing) return existing.questionIds;
@@ -78,7 +94,13 @@ export async function diveQuestionIds(day: string): Promise<string[]> {
     }
 
     if (picked.length === 0) return [];
-    await database.insert(dailyDives).values({ day, questionIds: picked }).onConflictDoNothing();
+    const [created] = await database
+        .insert(dailyDives)
+        .values({ day, questionIds: picked })
+        .onConflictDoNothing()
+        .returning({ questionIds: dailyDives.questionIds });
+    if (created) return created.questionIds;
+    // Somebody else's request fixed the day first: theirs stands.
     const [row] = await database.select().from(dailyDives).where(eq(dailyDives.day, day)).limit(1);
     return row!.questionIds;
 }
@@ -235,8 +257,8 @@ export async function nextPrompt(userId: string): Promise<{ ok: true; prompt: Pr
 
     let play = await playFor(userId, day);
     if (!play) {
-        await database.insert(divePlays).values({ id: newId(), day, userId }).onConflictDoNothing();
-        play = await playFor(userId, day);
+        const [created] = await database.insert(divePlays).values({ id: newId(), day, userId }).onConflictDoNothing().returning();
+        play = created ?? (await playFor(userId, day));
     }
     if (!play) return { ok: false, error: "Could not start the dive." };
     if (play.finishedAt) return { ok: true, prompt: null, skipped: null };
@@ -355,7 +377,10 @@ export type Reveal = {
 };
 
 export async function diveReveal(day: string, userId: string | null): Promise<Reveal[]> {
-    const ids = (await db().then((d) => d.select().from(dailyDives).where(eq(dailyDives.day, day)).limit(1)))[0]?.questionIds ?? [];
+    const ids =
+        diveCache.get(day) ??
+        (await db().then((d) => d.select().from(dailyDives).where(eq(dailyDives.day, day)).limit(1)))[0]?.questionIds ??
+        [];
     if (!ids.length) return [];
     const qs = await loadQuestions(ids);
     const counts = await dayCounts(day);

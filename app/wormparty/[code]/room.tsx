@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
 
+import { BlueJay } from "@/components/blue-jay";
 import { api } from "@/lib/client";
 import { sfx } from "@/lib/sfx";
 import type { RoomView } from "@/lib/wormparty/engine";
@@ -171,7 +172,8 @@ export function Room({ code }: { code: string }) {
         const clean = text.toLowerCase().replace(/[^a-z]/g, "");
         setWord(clean);
         if (typeTimer.current) clearTimeout(typeTimer.current);
-        typeTimer.current = setTimeout(() => void send({ type: "type", text: clean }), 90);
+        // Each send is a database write, so let a burst of keys settle first.
+        typeTimer.current = setTimeout(() => void send({ type: "type", text: clean }), 150);
     }
 
     async function submitWord(event: React.FormEvent) {
@@ -295,27 +297,46 @@ export function Room({ code }: { code: string }) {
                             </div>
                         )}
                         {view.status === "playing" && view.turn && (
-                            <div className="wp-burrow">
-                                <div className="wp-burrow-in">
-                                    <div
-                                        className={`worm ${recentBoom ? "gone" : ""}`}
-                                        aria-hidden
-                                        style={{ opacity: recentBoom ? 0 : age === null ? 1 : 1 - 0.82 * age }}
-                                    >
-                                        🪱
+                            <div className="wp-pit">
+                                <div className="wp-burrow">
+                                    <div className="wp-burrow-in">
+                                        <div
+                                            key={recentBoom ? lastBoom?.at : "out"}
+                                            className={`worm ${recentBoom ? "gone" : ""}`}
+                                            aria-hidden
+                                            style={recentBoom ? undefined : { opacity: age === null ? 1 : 1 - 0.82 * age }}
+                                        >
+                                            🪱
+                                        </div>
+                                        <div className="syllable">{view.turn.prompt.toUpperCase()}</div>
                                     </div>
-                                    <div className="syllable">{view.turn.prompt.toUpperCase()}</div>
                                 </div>
+                                {/* The worm escapes: a jay swoops for it just as it burrows, and pulls up empty-beaked. */}
+                                {recentBoom && (
+                                    <div className="jay-swoop" key={lastBoom?.at} aria-hidden>
+                                        <BlueJay />
+                                    </div>
+                                )}
                             </div>
                         )}
                         {view.status === "over" && (
                             <div className="stack">
-                                <div style={{ fontSize: "3rem" }} aria-hidden>
-                                    🏆
-                                </div>
+                                {view.solo ? (
+                                    // The last escape, played once: the worm dives and the jay comes up empty.
+                                    <div className="wp-pit wp-escape" aria-hidden>
+                                        <div className="worm gone">🪱</div>
+                                        <div className="jay-swoop">
+                                            <BlueJay />
+                                        </div>
+                                    </div>
+                                ) : (
+                                    <div style={{ fontSize: "3rem" }} aria-hidden>
+                                        🏆
+                                    </div>
+                                )}
                                 <h2>
                                     {view.solo
-                                        ? `${view.wordsPlayed} ${view.wordsPlayed === 1 ? "word" : "words"} before the worm won`
+                                        ? `${view.wordsPlayed} ${view.wordsPlayed === 1 ? "word" : "words"} before the worm escaped`
                                         : `${view.players.find((p) => p.id === view.winnerId)?.name ?? "Nobody"} wins!`}
                                 </h2>
                                 {isHost ? (

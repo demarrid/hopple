@@ -27,7 +27,6 @@ export function MuteButton() {
             className="mute"
             onClick={() => setMuted(!muted)}
             aria-label={muted ? "Turn sound on" : "Turn sound off"}
-            title={muted ? "Sound off" : "Sound on"}
         >
             {muted ? "🔇" : "🔊"}
         </Button>

@@ -1,6 +1,7 @@
 import { createHmac, randomBytes, randomInt, timingSafeEqual } from "node:crypto";
 import { and, eq, gt } from "drizzle-orm";
 import { cookies } from "next/headers";
+import { cache } from "react";
 
 import { db } from "@/lib/db";
 import { rateLimited } from "@/lib/rate-limit";
@@ -171,7 +172,11 @@ export async function verifyLoginCode(email: string, code: string, client: strin
 
 export type Viewer = { id: string; displayName: string; isModerator: boolean };
 
-export async function currentUser(): Promise<Viewer | null> {
+/**
+ * The signed-in viewer. Memoised per render, so the layout and the page (and
+ * anything else on the same request) share one session lookup.
+ */
+export const currentUser = cache(async (): Promise<Viewer | null> => {
     const store = await cookies();
     const token = store.get(COOKIE_NAME)?.value;
     if (!token) return null;
@@ -183,7 +188,7 @@ export async function currentUser(): Promise<Viewer | null> {
         .where(eq(sessions.tokenHash, hashToken(token)))
         .limit(1);
     return row ?? null;
-}
+});
 
 export async function signOut(): Promise<void> {
     const store = await cookies();

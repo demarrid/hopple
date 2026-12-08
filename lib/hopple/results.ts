@@ -1,7 +1,7 @@
 import { and, eq } from "drizzle-orm";
 
 import { db, query } from "@/lib/db";
-import { guess, hint, reveal, type GuessResult } from "@/lib/hopple/game";
+import { guess, hint, mergeGuestGame, reveal, type GuestGame, type GuessResult } from "@/lib/hopple/game";
 import { hoppleResults } from "@/lib/schema";
 
 /**
@@ -22,10 +22,24 @@ async function load(day: string, userId: string): Promise<Row | null> {
     return row ?? null;
 }
 
+/** The player's row for the day, made on first use. One read once it exists, which is almost always. */
 async function ensure(day: string, userId: string): Promise<Row> {
+    const existing = await load(day, userId);
+    if (existing) return existing;
     const database = await db();
-    await database.insert(hoppleResults).values({ day, userId }).onConflictDoNothing();
-    return (await load(day, userId))!;
+    const [created] = await database.insert(hoppleResults).values({ day, userId }).onConflictDoNothing().returning();
+    return created ?? (await load(day, userId))!;
+}
+
+function toState(day: string, row: Pick<Row, "guesses" | "hints" | "solvedAt" | "gaveUp"> | null): HoppleState {
+    const done = Boolean(row?.solvedAt || row?.gaveUp);
+    return {
+        guesses: (row?.guesses ?? []) as GuessResult[],
+        hints: (row?.hints ?? []) as GuessResult[],
+        solved: Boolean(row?.solvedAt),
+        gaveUp: Boolean(row?.gaveUp),
+        answer: done ? reveal(day) : null,
+    };
 }
 
 export type HoppleState = {
@@ -37,15 +51,7 @@ export type HoppleState = {
 };
 
 export async function stateFor(day: string, userId: string): Promise<HoppleState> {
-    const row = await load(day, userId);
-    const done = Boolean(row?.solvedAt || row?.gaveUp);
-    return {
-        guesses: (row?.guesses ?? []) as GuessResult[],
-        hints: (row?.hints ?? []) as GuessResult[],
-        solved: Boolean(row?.solvedAt),
-        gaveUp: Boolean(row?.gaveUp),
-        answer: done ? reveal(day) : null,
-    };
+    return toState(day, await load(day, userId));
 }
 
 export async function recordGuess(day: string, userId: string | null, raw: string) {
@@ -83,10 +89,33 @@ export async function recordHint(day: string, userId: string | null, best: numbe
     return result;
 }
 
+/** Moves a game played signed out on some browser into the account, then returns the account's game. */
+export async function importGuestGame(day: string, userId: string, local: GuestGame): Promise<HoppleState> {
+    const row = await ensure(day, userId);
+    const merged = mergeGuestGame(
+        day,
+        { guesses: row.guesses as GuessResult[], hints: row.hints as GuessResult[], solved: Boolean(row.solvedAt), gaveUp: row.gaveUp },
+        local,
+    );
+    if (!merged) return toState(day, row);
+    const update = {
+        guesses: merged.guesses,
+        hints: merged.hints,
+        gaveUp: merged.gaveUp,
+        ...(merged.solved ? { solvedAt: new Date() } : {}),
+    };
+    const database = await db();
+    await database
+        .update(hoppleResults)
+        .set(update)
+        .where(and(eq(hoppleResults.day, day), eq(hoppleResults.userId, userId)));
+    return toState(day, { ...row, ...update });
+}
+
 export async function giveUp(day: string, userId: string | null) {
     if (userId) {
         const row = await ensure(day, userId);
-        if (!row.solvedAt) {
+        if (!row.solvedAt && !row.gaveUp) {
             const database = await db();
             await database
                 .update(hoppleResults)

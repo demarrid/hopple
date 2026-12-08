@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 import { listCourses } from "@/lib/hopkillion/community";
-import { scopeOptions } from "@/lib/hopkillion/subjects";
+import { scopeChoices } from "@/lib/hopkillion/subjects";
 import { Practice } from "./practice";
 
 export const metadata: Metadata = { title: "Practice · Hopkillion" };
@@ -21,7 +21,7 @@ export default async function PracticePage({ searchParams }: PageProps<"/hopkill
                 </p>
             </div>
             <Practice
-                options={scopeOptions(courses)}
+                choices={scopeChoices(courses)}
                 initialCourse={typeof course === "string" ? course : ""}
             />
         </div>

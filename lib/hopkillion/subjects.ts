@@ -64,19 +64,25 @@ function subjectRank(department: string): number {
     return subject ? SUBJECTS.indexOf(subject) : SUBJECTS.length;
 }
 
-export type PickerCourse = { id: string; name: string; code: string; department: string };
+export type PickerCourse = { id: string; name: string; code: string; department: string; questionCount?: number };
 
-/**
- * Options for a subject-or-course picker: everything, then the subjects, then
- * each course on its own (its subject as the hint).
- */
-export function scopeOptions(list: PickerCourse[], allLabel = "All subjects") {
-    return [
-        { value: "", label: allLabel },
-        ...SUBJECTS.map((s, i) => ({ value: `subject:${s.id}`, label: s.name, divider: i === 0 })),
-        ...list
-            .filter((c) => !isSubjectBank(c.id))
+/** What a subject-or-course picker shows: the subjects up front, single courses tucked away. Plain data, so it can go to the client. */
+export type ScopeChoices = {
+    subjects: { id: string; name: string; count: number }[];
+    courses: { value: string; label: string; hint?: string }[];
+    /** Course id → the id of the subject it sits under. */
+    courseSubject: Record<string, string>;
+};
+
+export function scopeChoices(list: PickerCourse[]): ScopeChoices {
+    const count = (s: Subject) =>
+        list.filter((c) => c.id === s.id || subjectOf(c.department)?.id === s.id).reduce((n, c) => n + (c.questionCount ?? 0), 0);
+    const courses = list.filter((c) => !isSubjectBank(c.id));
+    return {
+        subjects: SUBJECTS.map((s) => ({ id: s.id, name: s.name, count: count(s) })),
+        courses: courses
             .sort((a, b) => subjectRank(a.department) - subjectRank(b.department) || a.name.localeCompare(b.name))
-            .map((c, i) => ({ value: c.id, label: c.name, hint: c.code || subjectOf(c.department)?.name || undefined, divider: i === 0 })),
-    ];
+            .map((c) => ({ value: c.id, label: c.name, hint: c.code || subjectOf(c.department)?.name || undefined })),
+        courseSubject: Object.fromEntries(courses.flatMap((c) => (subjectOf(c.department) ? [[c.id, subjectOf(c.department)!.id]] : []))),
+    };
 }

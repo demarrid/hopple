@@ -4,9 +4,10 @@ import Link from "next/link";
 import { currentUser } from "@/lib/auth";
 import { listCourses, listQuestions } from "@/lib/hopkillion/community";
 import { COMMUNITY_POOL_THRESHOLD } from "@/lib/hopkillion/rules";
-import { scopeOptions } from "@/lib/hopkillion/subjects";
+import { scopeChoices } from "@/lib/hopkillion/subjects";
+import { ScopeFilter } from "./scope-filter";
 import { VoteButtons } from "./vote-buttons";
-import { ButtonLink, Select } from "@/components/ui";
+import { ButtonLink } from "@/components/ui";
 
 export const metadata: Metadata = { title: "Questions · Hopkillion" };
 export const dynamic = "force-dynamic";
@@ -45,23 +46,13 @@ export default async function QuestionsPage({ searchParams }: PageProps<"/hopkil
             </div>
 
             <div className="card">
-                <form className="row" action="/hopkillion/questions">
-                    <Select
-                        name="course"
-                        value={course ?? ""}
-                        submitOnChange
-                        width={320}
-                        options={scopeOptions(courses)}
-                    />
-                    <input type="hidden" name="sort" value={sort} />
-                    <input type="hidden" name="source" value={source} />
-                    <span style={{ flex: 1 }} />
+                <ScopeFilter value={course} choices={scopeChoices(courses)}>
                     <Link href={href({ sort: "top" })} className={sort === "top" ? "pill" : ""}>Top</Link>
                     <Link href={href({ sort: "new" })} className={sort === "new" ? "pill" : ""}>New</Link>
                     <span className="muted">·</span>
                     <Link href={href({ source: "community" })} className={source === "community" ? "pill" : ""}>Community</Link>
                     <Link href={href({ source: "all" })} className={source === "all" ? "pill" : ""}>Include seed</Link>
-                </form>
+                </ScopeFilter>
 
                 {!items.length && (
                     <p className="muted" style={{ marginTop: 16 }}>

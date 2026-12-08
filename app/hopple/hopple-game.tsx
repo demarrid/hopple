@@ -57,7 +57,36 @@ export function HoppleGame({
     useEffect(() => {
         (async () => {
             if (signedIn) {
-                const r = await api<{ state: { guesses: Guess[]; hints: Guess[]; solved: boolean; gaveUp: boolean; answer: Answer | null } | null }>("/api/hopple");
+                type State = { guesses: Guess[]; hints: Guess[]; solved: boolean; gaveUp: boolean; answer: Answer | null };
+                // A game this browser played signed out goes to the account,
+                // so it shows up on every device signed in to it.
+                let guest: Saved | null = null;
+                try {
+                    const local = localStorage.getItem(storageKey);
+                    if (local) guest = JSON.parse(local) as Saved;
+                } catch {}
+                let r: { state?: State | null; error?: string };
+                if (guest && (guest.guesses?.length || guest.gaveUp)) {
+                    r = await api<{ state: State }>("/api/hopple", {
+                        body: {
+                            action: "import",
+                            day,
+                            guesses: guest.guesses.filter((g) => !g.hint).map((g) => g.name),
+                            hints: guest.guesses.filter((g) => g.hint).map((g) => g.name),
+                            gaveUp: Boolean(guest.gaveUp),
+                        },
+                    });
+                    if (!r.error) {
+                        localStorage.removeItem(storageKey);
+                        // The solvers table was drawn before this game reached the account.
+                        if (r.state?.solved) router.refresh();
+                    } else r = await api<{ state: State | null }>("/api/hopple");
+                } else if (guest) {
+                    localStorage.removeItem(storageKey);
+                    r = await api<{ state: State | null }>("/api/hopple");
+                } else {
+                    r = await api<{ state: State | null }>("/api/hopple");
+                }
                 if (r.state) {
                     setSaved({
                         guesses: [...r.state.guesses, ...r.state.hints.map((h) => ({ ...h, hint: true }))],
@@ -74,7 +103,7 @@ export function HoppleGame({
             }
             setLoaded(true);
         })();
-    }, [signedIn, storageKey]);
+    }, [signedIn, storageKey, day, router]);
 
     useEffect(() => {
         if (loaded && !signedIn) localStorage.setItem(storageKey, JSON.stringify(saved));
@@ -169,7 +198,8 @@ export function HoppleGame({
                     {!signedIn && (
                         <p style={{ margin: "8px 0 0" }}>
                             <small>
-                                <Link href="/signin?next=/hopple">Sign in</Link> tomorrow to get on the leaderboard.
+                                You&apos;re not signed in, so this game is only saved in this browser.{" "}
+                                <Link href="/signin?next=/hopple">Sign in</Link> to keep it on your account and get on the leaderboard.
                             </small>
                         </p>
                     )}

@@ -17,6 +17,12 @@
       "port": 3000
     },
     {
+      "name": "hopple-verify",
+      "runtimeExecutable": "wsl",
+      "runtimeArgs": ["-d", "kali-linux", "--", "bash", "-lc", "cd ~/hopple-verify && source ~/.nvm/nvm.sh; npm run dev -- -p 3005"],
+      "port": 3005
+    },
+    {
       "name": "hopple-mac",
       "runtimeExecutable": "npm",
       "runtimeArgs": [
