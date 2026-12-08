@@ -256,6 +256,15 @@ label { font-size: 0.95rem; display: block; color: var(--muted); text-transform:
 @keyframes fill-up { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
 @keyframes loading { from { transform: translateX(-100%); } to { transform: translateX(340%); } }
 .loading-label { margin: 0; color: var(--muted); font-size: 1rem; text-transform: uppercase; letter-spacing: 0.16em; }
+/* A full-screen dim with a progress bar, for waits that might be a server cold start */
+.loading-overlay { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; background: rgba(5, 10, 20, 0.72); backdrop-filter: blur(2px); animation: overlay-in 0.2s ease-out both; }
+.loading-overlay-box { width: min(420px, 100% - 48px); display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 26px 24px 20px; background: var(--deep); box-shadow: var(--frame-lit); }
+.loading-overlay .loading-bar { width: 100%; height: 14px; }
+.loading-bar.progress span { animation: creep 14s cubic-bezier(0.08, 0.8, 0.2, 1) both; }
+.loading-note { margin: 0; min-height: 2.6em; color: var(--muted); font-size: 0.95rem; text-align: center; transition: opacity 0.4s; }
+.loading-note.hidden { opacity: 0; }
+@keyframes creep { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 6% 0 0); } }
+@keyframes overlay-in { from { opacity: 0; } }
 /* Thin bar across the top while a link's page is on its way (components/pending-bar.tsx) */
 .route-loading { position: fixed; top: 0; left: 0; right: 0; height: 4px; z-index: 300; overflow: hidden; pointer-events: none; animation: page-fade 0.2s 80ms both; }
 .route-loading span { position: absolute; inset: 0 auto 0 0; width: 30%; background: repeating-linear-gradient(90deg, var(--cyan) 0 8px, transparent 8px 10px); box-shadow: 0 0 10px var(--cyan); animation: loading 0.9s steps(18) infinite; }
@@ -494,8 +503,8 @@ html:has(.wp-room)::-webkit-scrollbar { display: none; }
 .wp-burrow { width: 176px; height: 176px; padding: 4px; background: var(--cyan-dim); clip-path: polygon(30% 0, 70% 0, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0 70%, 0 30%); filter: drop-shadow(0 0 18px rgba(77, 227, 255, 0.35)); }
 .wp-burrow-in { width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; background: radial-gradient(circle at 50% 60%, #050a14, #0d1830 70%); clip-path: inherit; }
 .syllable { font-family: var(--mono); font-size: 2.8rem; line-height: 1; letter-spacing: 0.12em; padding: 4px 10px 0 18px; color: #fff; background: var(--abyss); box-shadow: 0 0 0 2px var(--gold); text-shadow: 0 0 12px rgba(255, 211, 77, 0.55); }
-.worm { font-size: 3.4rem; display: block; margin: 0 auto; transition: opacity 0.4s linear, transform 0.5s ease-in; }
-.wp-burrow .worm { font-size: 2.6rem; line-height: 1; }
+.worm { display: block; width: fit-content; margin: 0 auto; line-height: 0; transition: opacity 0.4s linear, transform 0.5s ease-in; }
+.wp-feed .pixel-worm { vertical-align: -3px; }
 /* The worm escapes: a wriggle, then down the hole, timed so it's gone just as the jay arrives */
 .worm.gone { animation: worm-burrow 0.75s ease-in both; }
 @keyframes worm-burrow {

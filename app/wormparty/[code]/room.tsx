@@ -4,10 +4,11 @@ import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
 
 import { BlueJay } from "@/components/blue-jay";
+import { PixelWorm } from "@/components/pixel-worm";
 import { api } from "@/lib/client";
 import { sfx } from "@/lib/sfx";
 import type { RoomView } from "@/lib/wormparty/engine";
-import { Button, ButtonLink, LoadingBar, Select, TextField, noAutofill } from "@/components/ui";
+import { Button, ButtonLink, LoadingBar, LoadingOverlay, Select, TextField, noAutofill } from "@/components/ui";
 
 type View = RoomView & { suggestedName?: string | null; error?: string | null };
 
@@ -22,6 +23,7 @@ export function Room({ code }: { code: string }) {
     const [flash, setFlash] = useState<{ id: number; text: string } | null>(null);
     const [copied, setCopied] = useState(false);
     const [shake, setShake] = useState(0);
+    const [starting, setStarting] = useState(false);
     const versionRef = useRef(-1);
     const inputRef = useRef<HTMLInputElement>(null);
     const typeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -162,6 +164,17 @@ export function Room({ code }: { code: string }) {
         return r;
     }
 
+    /** Start (or restart) the game behind a dimmed screen, so a slow server reads as loading, not a dead button. */
+    async function start(type: "start" | "again") {
+        setStarting(true);
+        try {
+            const r = await send({ type });
+            if (r.error) setFlash({ id: Date.now(), text: r.error });
+        } finally {
+            setStarting(false);
+        }
+    }
+
     async function join(event: React.FormEvent) {
         event.preventDefault();
         localStorage.setItem(NAME_KEY, name);
@@ -232,6 +245,7 @@ export function Room({ code }: { code: string }) {
 
     return (
         <div className="wp-room">
+            {starting && <LoadingOverlay label="Starting the game…" />}
             <section className="wp-game">
                 <header className="wp-topbar">
                     <div className="row">
@@ -286,11 +300,11 @@ export function Room({ code }: { code: string }) {
                         {view.status === "lobby" && (
                             <div className="stack">
                                 <div className="worm" aria-hidden>
-                                    🪱
+                                    <PixelWorm size={72} />
                                 </div>
                                 <p className="muted">{view.players.length < 2 ? "Waiting for players — share the code." : `${view.players.length} players ready.`}</p>
                                 {isHost && (
-                                    <Button size="lg" onClick={() => send({ type: "start" })} disabled={!me}>
+                                    <Button size="lg" onClick={() => start("start")} disabled={!me || starting}>
                                         {view.players.length === 1 ? "Start solo" : "Start game"}
                                     </Button>
                                 )}
@@ -306,7 +320,7 @@ export function Room({ code }: { code: string }) {
                                             aria-hidden
                                             style={recentBoom ? undefined : { opacity: age === null ? 1 : 1 - 0.82 * age }}
                                         >
-                                            🪱
+                                            <PixelWorm size={60} />
                                         </div>
                                         <div className="syllable">{view.turn.prompt.toUpperCase()}</div>
                                     </div>
@@ -324,7 +338,9 @@ export function Room({ code }: { code: string }) {
                                 {view.solo ? (
                                     // The last escape, played once: the worm dives and the jay comes up empty.
                                     <div className="wp-pit wp-escape" aria-hidden>
-                                        <div className="worm gone">🪱</div>
+                                        <div className="worm gone">
+                                            <PixelWorm size={64} />
+                                        </div>
                                         <div className="jay-swoop">
                                             <BlueJay />
                                         </div>
@@ -340,7 +356,7 @@ export function Room({ code }: { code: string }) {
                                         : `${view.players.find((p) => p.id === view.winnerId)?.name ?? "Nobody"} wins!`}
                                 </h2>
                                 {isHost ? (
-                                    <Button size="lg" onClick={() => send({ type: "again" })}>
+                                    <Button size="lg" onClick={() => start("again")} disabled={starting}>
                                         Play again
                                     </Button>
                                 ) : (
@@ -486,7 +502,7 @@ function describe(e: View["log"][number], view: View) {
         case "boom":
             return (
                 <>
-                    🪱 got <strong>{nameOf(view, e.playerId)}</strong> on {e.prompt.toUpperCase()}
+                    <PixelWorm size={20} /> got <strong>{nameOf(view, e.playerId)}</strong> on {e.prompt.toUpperCase()}
                     {e.out ? " — out!" : ""}
                     {e.examples.length > 0 && <small> (try: {e.examples.join(", ")})</small>}
                 </>

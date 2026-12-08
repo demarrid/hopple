@@ -3,6 +3,8 @@
 import Link from "next/link";
 import { useEffect, useId, useRef, useState, type ComponentProps, type ReactNode, type Ref } from "react";
 
+import { createPortal } from "react-dom";
+
 import { PendingBar } from "@/components/pending-bar";
 
 /**
@@ -370,6 +372,36 @@ export function LoadingBar({ label, className }: { label?: ReactNode; className?
             </div>
             {label && <p className="loading-label">{label}</p>}
         </div>
+    );
+}
+
+const COLD_START_NOTE = "First game in a while? The server is waking up, which can take a few seconds.";
+
+/**
+ * Dims the whole screen with a progress bar over it, for a wait the player
+ * should notice: the bar creeps most of the way, and after a moment a note
+ * says why it might be slow (a server waking from a cold start).
+ */
+export function LoadingOverlay({ label, slowNote = COLD_START_NOTE }: { label: ReactNode; slowNote?: ReactNode }) {
+    const [mounted, setMounted] = useState(false);
+    const [slow, setSlow] = useState(false);
+    useEffect(() => {
+        setMounted(true);
+        const t = setTimeout(() => setSlow(true), 2500);
+        return () => clearTimeout(t);
+    }, []);
+    if (!mounted) return null;
+    return createPortal(
+        <div className="loading-overlay" role="status" aria-live="polite">
+            <div className="loading-overlay-box">
+                <p className="loading-label">{label}</p>
+                <div className="loading-bar progress">
+                    <span />
+                </div>
+                <p className={`loading-note ${slow && slowNote ? "" : "hidden"}`}>{slowNote}</p>
+            </div>
+        </div>,
+        document.body,
     );
 }
 

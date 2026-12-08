@@ -3,7 +3,7 @@
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 
-import { Button, noAutofill } from "@/components/ui";
+import { Button, LoadingOverlay, noAutofill } from "@/components/ui";
 import { api } from "@/lib/client";
 
 export function Lobby() {
@@ -24,6 +24,7 @@ export function Lobby() {
 
     return (
         <div className="grid grid-2 reveal">
+            {busy && <LoadingOverlay label="Opening a room…" />}
             <div className="card stack center">
                 <h2>Start a room</h2>
                 <p className="muted">You&apos;ll get a code to share. Start alone to practise against the worm.</p>

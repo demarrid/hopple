@@ -182,20 +182,22 @@ export function tick(input: RoomState, now: number, random: () => number = Math.
         if (victim) victim.lives = Math.max(0, victim.lives - 1);
         const out = !victim || victim.lives === 0;
         if (out) state.alive = state.alive.filter((id) => id !== turn.playerId);
+        const failedBy = [...new Set([...(turn.failedBy ?? []), turn.playerId])];
+        // Everyone still in has had a go at these letters and nobody found a word: new letters.
+        const stumped = state.alive.every((id) => failedBy.includes(id));
+        const decided = state.alive.length === 0 || (state.alive.length === 1 && !state.solo);
         push(state, {
             at: boomAt,
             kind: "boom",
             playerId: turn.playerId,
             prompt: turn.prompt,
-            examples: examplesFor(turn.prompt, new Set(state.used)),
+            // Only give answers away once nobody has to play these letters any more.
+            examples: stumped || decided ? examplesFor(turn.prompt, new Set(state.used)) : [],
             out,
         });
         if (endIfDecided(state, boomAt)) break;
 
         const next = nextAlive(state, turn.playerId)!;
-        const failedBy = [...new Set([...(turn.failedBy ?? []), turn.playerId])];
-        // Everyone still in has had a go at these letters and nobody found a word: new letters.
-        const stumped = state.alive.every((id) => failedBy.includes(id));
         const startsAt = boomAt + BOOM_PAUSE_MS;
         state.turn = {
             playerId: next,

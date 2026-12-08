@@ -203,6 +203,28 @@ test("a two-player game: words pass the worm, fuses take lives, last one wins", 
     assert.ok(s.log.some((e) => e.kind === "boom"));
 });
 
+test("misses only show example words once nobody has to play those letters", () => {
+    const random = mulberry32(11);
+    let t = 6_000_000;
+    let s = newRoom("TRIO", "a", t);
+    for (const [id, name] of [["a", "Ada"], ["b", "Bo"], ["c", "Cy"]] as const) s = apply(s, id, { type: "join", name }, t, random).state;
+    s = apply(s, "a", { type: "start" }, t, random).state;
+    const prompt = s.turn!.prompt;
+    const booms = () => s.log.filter((e) => e.kind === "boom");
+    for (let i = 0; i < 2; i++) {
+        t = s.turn!.fuseEndsAt + 1;
+        s = tick(s, t, random).state;
+        const boom = booms().at(-1)!;
+        assert.equal(boom.kind === "boom" && boom.examples.length, 0, "letters still in play: no answers");
+        assert.equal(s.turn!.prompt, prompt);
+    }
+    // The third miss stumps everyone, so the letters change and the answers come out.
+    t = s.turn!.fuseEndsAt + 1;
+    s = tick(s, t, random).state;
+    const last = booms().at(-1)!;
+    assert.ok(last.kind === "boom" && last.examples.length > 0);
+});
+
 test("solo games run until the player is out", () => {
     const random = mulberry32(7);
     let t = 5_000_000;
