@@ -1,10 +1,14 @@
 import Link from "next/link";
 
 import { PendingBar } from "@/components/pending-bar";
+import { PixelWorm } from "@/components/pixel-worm";
+import { currentUser } from "@/lib/auth";
 import { formatDay, today } from "@/lib/day";
 
-export default function Home() {
+export default async function Home() {
     const day = today();
+    // Shared with the layout's lookup, so this costs nothing extra.
+    const user = await currentUser().catch(() => null);
     return (
         <div className="wrap">
             <section className="hero">
@@ -12,7 +16,7 @@ export default function Home() {
                 <h1>Games for Hopkins.</h1>
                 <p>
                     A daily guess-the-place puzzle that only makes sense if you go here, a trivia dive through the
-                    courses you&apos;ve actually taken, and a word game to play with your floor.
+                    courses you&apos;ve actually taken, and a word game to play with your nest.
                 </p>
                 <div className="waterline" aria-hidden />
             </section>
@@ -33,16 +37,17 @@ export default function Home() {
                 </Link>
                 <Link href="/hopkillion" className="card game-card">
                     <div className="art" aria-hidden>
-                        <span className="tile" style={{ background: "#4de3ff" }}>7</span>
+                        {/* Real scores: 100 for the most common answer, nearly 1000 for one nobody else said, × for a miss */}
+                        <span className="tile" style={{ background: "#4de3ff" }}>100</span>
                         <span className="tile" style={{ background: "#ff5d8f" }}>×</span>
-                        <span className="tile" style={{ background: "#ffd34d" }}>25</span>
+                        <span className="tile" style={{ background: "#ffd34d" }}>940</span>
                     </div>
                     <h2>Hopkillion</h2>
                     <p className="muted">
                         Seven trivia prompts, 25 seconds each. Name something right — and the fewer people who said it,
                         the more it&apos;s worth. Daily leaderboard; questions written and voted on by students.
                     </p>
-                    <span className="pill">Daily · sign in to rank</span>
+                    <span className="pill">{user ? "Daily" : "Daily · sign in to rank"}</span>
                     <PendingBar />
                 </Link>
                 <Link href="/wormparty" className="card game-card">
@@ -52,7 +57,7 @@ export default function Home() {
                                 {letter}
                             </span>
                         ))}
-                        <span className="worm" style={{ fontSize: "2.2rem", margin: 0 }}>🪱</span>
+                        <PixelWorm />
                     </div>
                     <h2>Wormparty</h2>
                     <p className="muted">

@@ -23,7 +23,7 @@ Without `DATABASE_URL`, development uses an embedded PGlite database in `./.pgli
 
 ## Data
 
-- `data/hopkillion/<course>.json`: the starter question bank, one file per course. `scripts/build-data.mjs` bundles it into `lib/generated/` before dev and build. Edited seed questions keep their votes and play history.
+- `data/hopkillion/<course>.json`: the starter question bank, one file per course. `scripts/build-data.mjs` bundles it into `lib/generated/` before dev and build. Edited seed questions keep their votes and play history, and a prompt taken out of the bank is retired from play rather than deleted.
   - A course belongs to the subject its `department` names (see `lib/hopkillion/subjects.ts`). A file whose course `id` is a subject's id (`biology.json`, `world-history.json`, …) is that subject's general bank, so pickers show it as the subject and not as a course.
   - To add a subject, add it to `SUBJECTS` and give it a bank or a course with that department. `npm run check` fails if any subject has fewer than 200 questions, or if a prompt appears twice anywhere in the bank.
   - Answer matching ignores case, accents, punctuation and spacing ("hashtable" is "Hash table") and forgives a typo or two on longer answers, so aliases are only for genuinely different names.

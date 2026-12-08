@@ -18,7 +18,8 @@ type Seed = {
  * Bring the seed question bank (data/hopkillion, gathered by
  * scripts/build-data.mjs) into the database. Runs on startup and does nothing
  * unless the bank changed. Seed questions are matched by course and prompt;
- * their votes, status and play history are kept when their answers change.
+ * their votes, status and play history are kept when their answers change,
+ * and one dropped from the bank is retired rather than deleted.
  */
 export async function syncSeed(database: DB, query: <T>(sql: string, params?: unknown[]) => Promise<T[]>) {
     const data = seed as Seed;
@@ -63,10 +64,27 @@ export async function syncSeed(database: DB, query: <T>(sql: string, params?: un
             .values(rows.slice(i, i + BATCH))
             .onConflictDoUpdate({
                 target: questions.seedKey,
-                set: { prompt: sql`excluded.prompt`, answers: sql`excluded.answers`, courseId: sql`excluded.course_id` },
+                set: {
+                    prompt: sql`excluded.prompt`,
+                    answers: sql`excluded.answers`,
+                    courseId: sql`excluded.course_id`,
+                    // A prompt that comes back to the bank comes back to play.
+                    status: sql`CASE WHEN ${questions.status} = 'retired' THEN 'active' ELSE ${questions.status} END`,
+                },
                 setWhere: sql`(${questions.prompt}, ${questions.answers}, ${questions.courseId})
-                    IS DISTINCT FROM (excluded.prompt, excluded.answers, excluded.course_id)`,
+                    IS DISTINCT FROM (excluded.prompt, excluded.answers, excluded.course_id)
+                    OR ${questions.status} = 'retired'`,
             });
+    }
+
+    // A seed prompt taken out of the bank leaves play but keeps its row, so its
+    // votes and past dives stay intact. Moderator removals are left as they are.
+    if (rows.length) {
+        await database.execute(
+            sql`UPDATE questions SET status = 'retired'
+                WHERE source = 'seed' AND status = 'active'
+                AND seed_key NOT IN (SELECT jsonb_array_elements_text(${JSON.stringify(rows.map((r) => r.seedKey))}::jsonb))`,
+        );
     }
 
     await database.execute(

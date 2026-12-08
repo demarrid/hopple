@@ -82,7 +82,7 @@ export const questions = pgTable(
         source: text("source").notNull().default("community"),
         seedKey: text("seed_key").unique(),
         authorId: text("author_id").references(() => users.id, { onDelete: "set null" }),
-        // "active" | "removed"
+        // "active" | "removed" (by a moderator) | "retired" (a seed prompt no longer in the bank)
         status: text("status").notNull().default("active"),
         score: integer("score").notNull().default(0),
         createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
