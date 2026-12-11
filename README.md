@@ -27,6 +27,7 @@ Without `DATABASE_URL`, development uses an embedded PGlite database in `./.pgli
   - A course belongs to the subject its `department` names (see `lib/hopkillion/subjects.ts`). A file whose course `id` is a subject's id (`biology.json`, `world-history.json`, …) is that subject's general bank, so pickers show it as the subject and not as a course.
   - To add a subject, add it to `SUBJECTS` and give it a bank or a course with that department. `npm run check` fails if any subject has fewer than 200 questions, or if a prompt appears twice anywhere in the bank.
   - Answer matching ignores case, accents, punctuation and spacing ("hashtable" is "Hash table") and forgives a typo or two on longer answers, so aliases are only for genuinely different names.
+  - An answer that still isn't on the list is checked by an AI model (`lib/hopkillion/judge.ts`, using `AI_PROVIDER`, `AI_API_KEY` and `AI_MODEL` as jhusga does) before it counts as wrong. A correct one scores: a new answer counts as a rare one, and another name for a listed answer counts as that answer. Each verdict is stored in `answer_checks` and joins the question's answers when it loads, so the same answer is looked up only once and a seed re-sync doesn't drop it.
 - `data/hopple/entities.json`: the hopple vocabulary. Entries marked `daily: true` are candidates for the secret. Similarity is calculated in `lib/hopple/game.ts` from kind, tags, campus, `related` links, distance and description overlap.
 
 ## Deploy (Vercel)

@@ -15,6 +15,7 @@ import {
     SECONDS_PER_PROMPT,
     type Rarity,
 } from "@/lib/hopkillion/rules";
+import { checkAnswer, learnedFor, mergeLearned } from "@/lib/hopkillion/judge";
 import { scopeFilter } from "@/lib/hopkillion/subjects";
 import { seeded } from "@/lib/rng";
 import { courses, dailyDives, divePlays, questions, responses, type Answer } from "@/lib/schema";
@@ -113,7 +114,13 @@ async function loadQuestions(ids: string[]): Promise<Map<string, QuestionRow & {
         .from(questions)
         .innerJoin(courses, eq(courses.id, questions.courseId))
         .where(inArray(questions.id, ids));
-    return new Map(rows.map((r) => [r.q.id, { ...r.q, courseName: r.courseName, courseCode: r.courseCode }]));
+    const learned = await learnedFor(ids);
+    return new Map(
+        rows.map((r) => [
+            r.q.id,
+            { ...r.q, answers: mergeLearned(r.q.answers, learned.get(r.q.id) ?? []), courseName: r.courseName, courseCode: r.courseCode },
+        ]),
+    );
 }
 
 /** Counts of each matched answer among the day's divers, per question. */
@@ -326,8 +333,9 @@ export async function recordAnswer(
 
     const late = expired || Date.now() > play.servedAt.getTime() + (SECONDS_PER_PROMPT + GRACE_SECONDS) * 1000;
     const raw = typed.trim().slice(0, 120);
-    const match = late ? null : matchAnswer(raw, q.answers, q.prompt);
+    const match = late ? null : matchAnswer(raw, q.answers, q.prompt) ?? (raw ? await checkAnswer(q, raw, userId) : null);
     if (!match && !late && !final && raw) return { ok: true, retry: true, typed: raw };
+    const answers = withAnswer(q.answers, match);
     const key = match ? answerKey(match) : null;
     const position = play.current;
     const finished = position + 1 >= ids.length;
@@ -345,7 +353,7 @@ export async function recordAnswer(
         .set({ current: position + 1, servedAt: null, finishedAt: finished ? new Date() : null })
         .where(eq(divePlays.id, play.id));
 
-    const r = rarity(q.answers, await questionCounts(questionId, day));
+    const r = rarity(answers, await questionCounts(questionId, day));
     return {
         ok: true,
         result: {
@@ -496,13 +504,18 @@ export async function practiceQuestion(scope: string | null, exclude: string[] =
     return pool[Math.floor(Math.random() * pool.length)]!;
 }
 
-export async function practiceAnswer(questionId: string, typed: string, userId: string | null, final = false) {
+/** The answers, plus `match` if the AI just found it and it isn't among them yet. */
+function withAnswer(answers: Answer[], match: Answer | null): Answer[] {
+    return match && !answers.includes(match) && !answers.some((a) => answerKey(a) === answerKey(match)) ? [...answers, match] : answers;
+}
+
+export async function practiceAnswer(questionId: string, typed: string, userId: string | null, final = false, who = "anonymous") {
     const todays = new Set(await diveQuestionIds(today()));
     if (todays.has(questionId)) return null;
     const q = (await loadQuestions([questionId])).get(questionId);
     if (!q) return null;
     const raw = typed.trim().slice(0, 120);
-    const match = matchAnswer(raw, q.answers, q.prompt);
+    const match = matchAnswer(raw, q.answers, q.prompt) ?? (raw ? await checkAnswer(q, raw, userId ?? who) : null);
     // Not on the list: shake it off and keep going until the clock runs out.
     if (!match && raw && !final) return { retry: true as const, typed: raw };
     const key = match ? answerKey(match) : null;
@@ -510,13 +523,14 @@ export async function practiceAnswer(questionId: string, typed: string, userId: 
     if (raw) {
         await database.insert(responses).values({ id: newId(), questionId, userId, raw, answerKey: key });
     }
-    const r = rarity(q.answers, await questionCounts(questionId, null));
+    const answers = withAnswer(q.answers, match);
+    const r = rarity(answers, await questionCounts(questionId, null));
     return {
         typed: raw,
         matched: match?.text ?? null,
         points: pointsFor(key, r),
         percent: key ? percentSaid(key, r) : 0,
-        answers: q.answers
+        answers: answers
             .map((a) => {
                 const k = answerKey(a);
                 return { text: a.text, percent: percentSaid(k, r), points: pointsFor(k, r), count: r.counts.get(k) ?? 0 };

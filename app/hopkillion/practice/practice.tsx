@@ -88,11 +88,15 @@ export function Practice({ choices, initialCourse }: { choices: ScopeChoices; in
         if (!q || busy.current) return;
         const id = requestId.current;
         busy.current = true;
+        // An answer that isn't on the list gets looked up, which takes a moment.
+        const checking = setTimeout(() => setMiss("Checking that one…"), 350);
         const r = await api<Reveal & { retry?: boolean }>("/api/hopkillion/practice", {
             body: { questionId: q.id, answer: answerRef.current, final },
         });
+        clearTimeout(checking);
         if (id !== requestId.current) return;
         if (r.error) {
+            setMiss(null);
             busy.current = false;
             return;
         }
@@ -102,8 +106,11 @@ export function Practice({ choices, initialCourse }: { choices: ScopeChoices; in
             setMiss(`“${r.typed}” isn’t on the list. Try another.`);
             setAnswer("");
             busy.current = false;
+            // The clock ran out while that was being checked: end the question now.
+            if (deadline.current <= Date.now()) void submit(true);
             return;
         }
+        setMiss(null);
         if (r.matched) sfx.correct(Math.min(5, 1 + Math.floor(r.points / 220)));
         else sfx.timeUp();
         setReveal(r);

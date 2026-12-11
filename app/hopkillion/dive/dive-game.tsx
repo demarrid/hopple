@@ -68,10 +68,14 @@ export function DiveGame() {
     const submit = useCallback(async (final = false) => {
         if (submitting.current) return;
         submitting.current = true;
+        // An answer that isn't on the list gets looked up, which takes a moment.
+        const checking = setTimeout(() => setMiss("Checking that one…"), 350);
         const r = await api<{ ok: boolean; result?: Result; retry?: boolean; typed?: string }>("/api/hopkillion/daily/answer", {
             body: { answer: answerRef.current, final },
         });
+        clearTimeout(checking);
         if (!r.ok) {
+            setMiss(null);
             setError(r.error ?? "Could not submit.");
             submitting.current = false;
             return;
@@ -83,8 +87,11 @@ export function DiveGame() {
             setMiss(`“${r.typed ?? answerRef.current}” isn’t on the list. Try another.`);
             setAnswer("");
             submitting.current = false;
+            // The clock ran out while that was being checked: end the prompt now.
+            if (deadline.current <= Date.now()) void submit(true);
             return;
         }
+        setMiss(null);
         const result = r.result;
         if (result.matched) sfx.correct(Math.min(5, 1 + Math.floor(result.points / 220)));
         else sfx.timeUp();

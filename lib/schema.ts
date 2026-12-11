@@ -69,6 +69,8 @@ export type Answer = {
     aliases: string[];
     /** 1 (deep cut) to 5 (everyone says it): the prior for rarity before play data exists. */
     commonness: number;
+    /** Set on answers the AI accepted that the list didn't have. */
+    learned?: boolean;
 };
 
 export const questions = pgTable(
@@ -98,6 +100,24 @@ export const questionVotes = pgTable(
         value: integer("value").notNull(),
     },
     (t) => [primaryKey({ columns: [t.questionId, t.userId] })],
+);
+
+// What the AI said about a typed answer that wasn't on a question's list, so
+// each distinct answer is looked up once. Accepted ones join the question's
+// answers when it is loaded (see lib/hopkillion/judge.ts); they live here, not
+// in `questions.answers`, so a seed re-sync can't wipe them.
+export const answerChecks = pgTable(
+    "answer_checks",
+    {
+        questionId: text("question_id").notNull().references(() => questions.id, { onDelete: "cascade" }),
+        typedKey: text("typed_key").notNull(),
+        raw: text("raw").notNull(),
+        accepted: boolean("accepted").notNull(),
+        // The accepted answer's display text: an existing answer's, or a new one.
+        answerText: text("answer_text"),
+        createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+    },
+    (t) => [primaryKey({ columns: [t.questionId, t.typedKey] })],
 );
 
 // The seven prompts for a day, fixed the first time anyone asks for them.

@@ -3,6 +3,7 @@
 import assert from "node:assert/strict";
 
 import seed from "@/lib/generated/hopkillion-seed.json";
+import { mergeLearned, parseVerdict } from "@/lib/hopkillion/judge";
 import { answerKey, matchAnswer, parseAnswerLines, pointsFor, rarity } from "@/lib/hopkillion/rules";
 import { isSubjectBank, parseScope, SUBJECTS, subjectOf } from "@/lib/hopkillion/subjects";
 import { ENTITY_COUNT, findEntity, guess, hint, mergeGuestGame, secretFor, vocabulary } from "@/lib/hopple/game";
@@ -132,6 +133,29 @@ test("seed bank: no prompt appears twice", () => {
         seen.add(key);
     }
     assert.deepEqual(repeats, []);
+});
+
+test("AI verdicts: listed, new, wrong and garbage", () => {
+    assert.deepEqual(parseVerdict('{"verdict":"listed","number":2}', sorts), { accepted: true, text: "Merge sort" });
+    assert.deepEqual(parseVerdict('Sure: {"verdict":"new","name":"Timsort"}', sorts), { accepted: true, text: "Timsort" });
+    assert.deepEqual(parseVerdict('{"verdict":"new","name":"quick sort"}', sorts), { accepted: true, text: "Quicksort" });
+    assert.deepEqual(parseVerdict('{"verdict":"wrong"}', sorts), { accepted: false });
+    assert.equal(parseVerdict('{"verdict":"listed","number":99}', sorts), null);
+    assert.equal(parseVerdict("no idea", sorts), null);
+});
+
+test("AI-accepted answers join the list and then match without asking", () => {
+    const merged = mergeLearned(sorts, [
+        { raw: "tim sort", answerText: "Timsort" },
+        { raw: "qsort", answerText: "Quicksort" },
+    ]);
+    assert.equal(merged.length, sorts.length + 1);
+    assert.equal(sorts[0]!.aliases.includes("qsort"), false, "the original list is untouched");
+    assert.equal(matchAnswer("qsort", merged)?.text, "Quicksort");
+    const tim = matchAnswer("timsort", merged);
+    assert.equal(tim?.text, "Timsort");
+    assert.equal(tim?.learned, true);
+    assert.equal(tim?.commonness, 1);
 });
 
 // --- wormparty --------------------------------------------------------------

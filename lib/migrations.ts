@@ -113,4 +113,15 @@ CREATE TABLE meta (
     value text NOT NULL
 );
 `,
+    /* 2: AI verdicts on answers that weren't on the list */ `
+CREATE TABLE answer_checks (
+    question_id text NOT NULL REFERENCES questions(id) ON DELETE CASCADE,
+    typed_key text NOT NULL,
+    raw text NOT NULL,
+    accepted boolean NOT NULL,
+    answer_text text,
+    created_at timestamptz NOT NULL DEFAULT now(),
+    PRIMARY KEY (question_id, typed_key)
+);
+`,
 ];
