@@ -72,7 +72,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
                         <span>hopple · games for Hopkins · new puzzles at midnight Eastern</span>
                         <span className="row" style={{ gap: 14 }}>
                             <span>
-                                Part of <a href="https://jhusga.org">jhusga.org</a> · Not affiliated with Johns Hopkins University.
+                                Part of <a href="https://sgaarchives.org">sgaarchives.org</a> · Not affiliated with Johns Hopkins University.
                             </span>
                             <a className="gh" href="https://github.com/demarrid/hopple" aria-label="hopple on GitHub" title="hopple on GitHub">
                                 <svg viewBox="0 0 16 16" width="20" height="20" aria-hidden fill="currentColor">
